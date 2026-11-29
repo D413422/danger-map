@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T23:44:29.077Z",
+  "generatedAt": "2026-11-29T07:32:57.337Z",
   "windowDays": 7,
   "note": "Неофіційні сигнали з публічних сторінок. Кожен запис має мітку «неперевірений сигнал». Текст — уривок джерела, не переказ.",
   "sources": [
@@ -7,7 +7,7 @@
       "name": "Telegram @suspilnenews",
       "platform": "telegram",
       "ok": true,
-      "received": 3,
+      "received": 2,
       "error": null
     },
     {
@@ -105,7 +105,7 @@
       "name": "Telegram @bbcrussian",
       "platform": "telegram",
       "ok": true,
-      "received": 1,
+      "received": 0,
       "error": null
     },
     {
@@ -140,7 +140,7 @@
       "name": "Telegram @rian_ru",
       "platform": "telegram",
       "ok": true,
-      "received": 3,
+      "received": 2,
       "error": null
     },
     {
@@ -182,7 +182,7 @@
       "name": "Mastodon #explosion",
       "platform": "mastodon",
       "ok": true,
-      "received": 39,
+      "received": 40,
       "error": null
     },
     {
@@ -196,7 +196,7 @@
       "name": "Mastodon #ukraine",
       "platform": "mastodon",
       "ok": true,
-      "received": 4,
+      "received": 11,
       "error": null
     },
     {
@@ -237,29 +237,12 @@
   ],
   "items": [
     {
-      "id": "s-dbde9d39bfd8",
-      "text": "📰 Death toll in Kyiv attack rises to one, with five injured 🔗 https://www. ukrinform.net/rubric-ato/41896 40-death-toll-in-kyiv-attack-rises-to-one-with-five-injured.html # News # RussianInvasion # RussianWar # Ukraine",
-      "url": "https://masto.ai/@ukraine/117696699030597590",
+      "id": "s-629d2ce3170c",
+      "text": "Day 1,740 of the full scale invasion of # Ukraine , yesterday: 131 combat engagements in 24 hours. Heaviest fighting was in the east and south — Kostiantynivka (12 attacks), Huliaipole (11 repelled), Pokrovsk (8 repelled), and Sloviansk (7) — with activity also in Kupiansk, Lyman, and Kramatorsk quiet. Rrssia lost 2,479 personnel, plus 1,547 drones, 43 artillery systems and nine armoured vehicles.",
+      "url": "https://mastodon.ie/@EugeneMcParland/117698557371888486",
       "platform": "mastodon",
-      "author": "ukraine@masto.ai",
-      "published": "2026-11-28T23:38:23.000Z",
-      "date": "2026-11-29",
-      "geocode": {
-        "lat": 50.4501,
-        "lon": 30.5234,
-        "place": "Київ",
-        "country": "UA",
-        "precision": "місто"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-67edd17fd62c",
-      "text": "At Least Ten Killed in Russian Drone Attacks Across Ukraine Ukraine/Russia # Ukraine # Russia # Breaking # OSINT https://www. globalsconflicts.com/reports/2 02611282243-ukraine-krieg-mindestens-zehn-tote-russischen-drohnenangriffen-ukraine-4669b44bfe/",
-      "url": "https://mastodon.social/@globalsconflicts/117696633178238058",
-      "platform": "mastodon",
-      "author": "globalsconflicts",
-      "published": "2026-11-28T23:21:39.035Z",
+      "author": "EugeneMcParland@mastodon.ie",
+      "published": "2026-11-29T07:30:59.000Z",
       "date": "2026-11-29",
       "geocode": {
         "lat": 49.16,
@@ -271,6 +254,296 @@
       "confidence": "неперевірений сигнал"
     },
     {
+      "id": "s-58712fffc017",
+      "text": "У Фастові на Київщині після ранкової атаки РФ виникла пожежа на ринку У Фастові Київської області вранці 29 листопада внаслідок російської атаки БПЛА виникла пожежа на ринку, пошкоджені магазин, заклад харчування та торговельні приміщення. ukrinform.ua/rubric-regions/4189711-u-fastovi-na-kiivsini-pisla-rankovoi-ataki-rf-vinikla-pozeza-na-rinku.html #Ukraine #Україна #News #Новини",
+      "url": "https://www.ukrinform.ua/rubric-regions/4189711-u-fastovi-na-kiivsini-pisla-rankovoi-ataki-rf-vinikla-pozeza-na-rinku.html",
+      "platform": "mastodon",
+      "author": "ukrinform_ua@rss.anyfeed.cc",
+      "published": "2026-11-29T07:27:00.000Z",
+      "date": "2026-11-29",
+      "geocode": {
+        "lat": 49.16,
+        "lon": 31.253,
+        "place": "Україна",
+        "country": "UA",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-f48a6581bf5a",
+      "text": "Katastrofen i Gyttorp 1964 En dubbelexplosion vid Nitroglycerin AB i Gyttorp den 29 oktober 1964, krävde åtta dödsoffer. Tjugoen personer fick föras till lasaretten i Örebro, Nora och Lindesberg. Ungefär tre ton dynamit och nitroglycerin exploderade vid gamla dynamitfabriken. https:// fed.brid.gy/r/https://blog.zar amis.se/2026/11/29/katastrofen-i-gyttorp-1964/",
+      "url": "https://fed.brid.gy/r/https://blog.zaramis.se/2026/11/29/katastrofen-i-gyttorp-1964/",
+      "platform": "mastodon",
+      "author": "svensson.bsky.social@bsky.brid.gy",
+      "published": "2026-11-29T07:26:21.000Z",
+      "date": "2026-11-29",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-87c7ae46e289",
+      "text": "Katastrofen i Gyttorp 1964 En dubbelexplosion vid Nitroglycerin AB i Gyttorp den 29 oktober 1964, krävde åtta dödsoffer. Tjugoen personer fick föras till lasaretten i Örebro, Nora och Lindesberg. Ungefär tre ton dynamit och... https://blog.zaramis.se/2026/11/29/katastrofen-i-gyttorp-1964/",
+      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:pizww5qdgw6kno3aggnu7afe/post/3n3gouybyemzk",
+      "platform": "mastodon",
+      "author": "svensson.bsky.social@bsky.brid.gy",
+      "published": "2026-11-29T07:26:21.000Z",
+      "date": "2026-11-29",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-7928211924b6",
+      "text": "🔥 Gewalt bei Protest gegen rechtes Festbankett in Biarritz In Biarritz im Südwesten Frankreichs haben Hunderte Menschen gegen eine Veranstaltung rechter Gruppen protestiert. Am Rande der Demonstration kam es zu gewaltsamen Auseinandersetzungen mit der Polizei. Die Kundgebung richtete sich gegen ein Festbankett rechter Kreise in der Stadt. # Biarritz # Protest # Frankreich # Rechtsextremismus # Po",
+      "url": "https://mastodon.social/@notexx/117698516032014362",
+      "platform": "mastodon",
+      "author": "notexx",
+      "published": "2026-11-29T07:20:29.105Z",
+      "date": "2026-11-29",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-46ba2cafb17d",
+      "text": "On the night of 29 November (from 18:00 on 28 November), the enemy launched an attack using 140 Shahed-type strike UAVs (93 of which were rocket-powered), Gerber UAVs, and ‘Parody’-type decoy drones Preliminary data, as of 07:30, # Ukraine air defences had shot down or neutralised 101 enemy UAVs of the Shahed type (55 of which were jet-powered), Gerber drones and other types of drones.",
+      "url": "https://mastodon.ie/@EugeneMcParland/117698499724499072",
+      "platform": "mastodon",
+      "author": "EugeneMcParland@mastodon.ie",
+      "published": "2026-11-29T07:16:20.000Z",
+      "date": "2026-11-29",
+      "geocode": {
+        "lat": 49.16,
+        "lon": 31.253,
+        "place": "Україна",
+        "country": "UA",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-4a7edf0676a9",
+      "text": "📰 Russian attack on Zaporizhzhia kills 1, injures 2, including child 🔗 https:// kyivindependent.com/russian-at tack-on-zaporizhzhia-kills-1-injures-2-including-child/ # News # RussianInvasion # RussianWar # Ukraine",
+      "url": "https://masto.ai/@ukraine/117698486710418775",
+      "platform": "mastodon",
+      "author": "ukraine@masto.ai",
+      "published": "2026-11-29T07:13:01.000Z",
+      "date": "2026-11-29",
+      "geocode": {
+        "lat": 49.16,
+        "lon": 31.253,
+        "place": "Україна",
+        "country": "UA",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-1a7899708928",
+      "text": "🔴 AirAlert_Sumy | 9/10 🇺🇦 Air alert in Sumy region - Russian drones inbound Russian drones detected en route to Sumy region. Active threat to civilian population. # OSINT # NewsGroup # Ukraine # Sumy # AirAlert # DroneAttack",
+      "url": "https://social.vir.group/@analytics/117698479876025224",
+      "platform": "mastodon",
+      "author": "analytics@social.vir.group",
+      "published": "2026-11-29T07:11:17.000Z",
+      "date": "2026-11-29",
+      "geocode": {
+        "lat": 49.16,
+        "lon": 31.253,
+        "place": "Україна",
+        "country": "UA",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-9e9e4b7d3da5",
+      "text": "🔴 AirAlert_DroneAttack | 10/10 🇺🇦 Mass Russian drone attack on Ukraine - air alerts across 6 regions Russian drones attacking Odesa, Kirovohrad, Dnipropetrovsk, Zaporizhzhia, Kharkiv, and Sumy regions. Confirmed drone routes toward Pivdenne, Haiveron, Oleksandriia, Znamyanka, Solone, Dnipro, Vilnyansky, and Sakhnovshchyna. # OSINT # NewsGroup # Ukraine # AirAlert # DroneAttack # RussianMissiles",
+      "url": "https://social.vir.group/@analytics/117698479795295124",
+      "platform": "mastodon",
+      "author": "analytics@social.vir.group",
+      "published": "2026-11-29T07:11:16.000Z",
+      "date": "2026-11-29",
+      "geocode": {
+        "lat": 49.9935,
+        "lon": 36.2304,
+        "place": "Харків",
+        "country": "UA",
+        "precision": "місто"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-72225ea82684",
+      "text": "За останні 2 роки росіяни залучили до терактів та злочинів 365 неповнолітніх українців. Це становить 26,4 відсотка від загальної кількості завербованих.&nbsp; Найчастіше молодь залучають до підпалів та вироблення саморобних вибухівок. У більшості випадків їх мотивують грошима, а також можуть шантажувати та погрожувати. Вербування відбувається дистанційно через соцмережі, зокрема Telegram, а також ",
+      "url": "https://tg.anyfeed.cc/post/dw_ukraina-52162",
+      "platform": "mastodon",
+      "author": "dw_ukraina@tg.anyfeed.cc",
+      "published": "2026-11-29T07:10:16.000Z",
+      "date": "2026-11-29",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-408fc5ac074f",
+      "text": "There are 709 days until the next theoretical Presidential Election and 783 days until the next optional Inauguration Day. Presidency/Regime progress: ████▒▒▒▒▒▒ 48% Until Next Inauguration : ████▒▒▒▒▒▒ 46% #protest Trump Action Tracker | Keeping...",
+      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:r73kjlwfdyge5x2laitip3pc/post/3n3gnlb64a72h",
+      "platform": "mastodon",
+      "author": "uspol.skyfleet.blue@bsky.brid.gy",
+      "published": "2026-11-29T07:03:03.960Z",
+      "date": "2026-11-29",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-3fe2688cab98",
+      "text": "У Фастові на Київщині після атаки дрона горить ринок Внаслідок атаки російських ударних дронів вранці у неділю, 29 листопада, у Фастові Київської області загорівся ринок. Також після ночі є пошкодження у Вишгородському районі, повідомив вранці голова Київської обласної військової адміністрації Тимур Ткаченко. Вибухи у Фастові пролунали близько 6:30 ранку, невдовзі після того, як в районі оголосили",
+      "url": "https://zn.ua/ukr/UKRAINE/u-fastovi-na-kijivshchini-pislja-ataki-drona-horit-rinok.html",
+      "platform": "mastodon",
+      "author": "zn_ua@rss.anyfeed.cc",
+      "published": "2026-11-29T06:59:53.000Z",
+      "date": "2026-11-29",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-3e201c4e601f",
+      "text": "У Вінниці внаслідок нічної атаки зруйновані склади та гаражі У Вінниці унаслідок нічної атаки росіян зруйновано 10 гаражів та складське приміщення, пошкоджено та знищено 17 автомобілів. ukrinform.ua/rubric-regions/4189710-u-vinnici-vnaslidok-nicnoi-ataki-zrujnovani-skladi-ta-garazi.html #Ukraine #Україна #News #Новини",
+      "url": "https://www.ukrinform.ua/rubric-regions/4189710-u-vinnici-vnaslidok-nicnoi-ataki-zrujnovani-skladi-ta-garazi.html",
+      "platform": "mastodon",
+      "author": "ukrinform_ua@rss.anyfeed.cc",
+      "published": "2026-11-29T06:58:00.000Z",
+      "date": "2026-11-29",
+      "geocode": {
+        "lat": 49.16,
+        "lon": 31.253,
+        "place": "Україна",
+        "country": "UA",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-80f8b0327711",
+      "text": "У Сумах пролунав вибух, повідомляють кореспонденти Суспільного.",
+      "url": "https://t.me/suspilnenews/80047",
+      "platform": "telegram",
+      "author": "СУСПІЛЬНЕ НОВИНИ",
+      "published": "2026-11-29T06:19:39.000Z",
+      "date": "2026-11-29",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-4a6e3c3ab752",
+      "text": "Proteste in Georgien # schnellinformiert # Protest # Georgien # EU # Tiflis Proteste in Georgien",
+      "url": "https://friendicadev.sekretaerbaer.de/display/faccf368-f13e4dae-1dbe316a1206c22c",
+      "platform": "mastodon",
+      "author": "tageschau@friendicadev.sekretaerbaer.de",
+      "published": "2026-11-29T06:15:35.000Z",
+      "date": "2026-11-29",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-da319c22e338",
+      "text": "«Вспышки на Солнце — это электрические взрывы». Они похожи на те, которые случаются в неисправных трансформаторах или лампочках, только намного мощнее, рассказал РИА Новости руководитель Лаборатории солнечной астрономии ИКИ РАН Сергей Богачев. По его словам, активные области на Солнце можно сравнить с клубками проводов без изоляции, где «токи текут прямо в плазме, как Гольфстрим в океане». Вспышки",
+      "url": "https://t.me/rian_ru/350643",
+      "platform": "telegram",
+      "author": "РИА Новости",
+      "published": "2026-11-29T05:16:44.000Z",
+      "date": "2026-11-29",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-5c7e2062b15c",
+      "text": "There are 709 days until the next theoretical Presidential Election and 783 days until the next optional Inauguration Day. Presidency/Regime progress: ████▒▒▒▒▒▒ 48% Until Next Inauguration : ████▒▒▒▒▒▒ 46% #protest Trump Action Tracker | Keeping...",
+      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:r73kjlwfdyge5x2laitip3pc/post/3n3ga63vnum2h",
+      "platform": "mastodon",
+      "author": "uspol.skyfleet.blue@bsky.brid.gy",
+      "published": "2026-11-29T03:03:03.587Z",
+      "date": "2026-11-29",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-6b132e40f0aa",
+      "text": "Russia strikes Zaporizhzhia with guided aerial bombs: woman killed, child rescued from rubble A woman has been reported killed in a Russian attack on the city of Zaporizhzhia early on Sunday 29 November. A child who was rescued from under the rubble is among those injured. Source: Mykhailo Semikin , Head of Zaporizhzhia Oblast Military Administration; Ivan Fedorov , co-chair of Zaporizhzhia Oblast",
+      "url": "https://www.pravda.com.ua/eng/news/2026/11/29/8065171/",
+      "platform": "mastodon",
+      "author": "pravda_english@rss.anyfeed.cc",
+      "published": "2026-11-29T02:42:00.000Z",
+      "date": "2026-11-29",
+      "geocode": {
+        "lat": 61.699,
+        "lon": 99.728,
+        "place": "Росія",
+        "country": "RU",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-9caa589d866b",
+      "text": "66625 Nohfelden (ots) - Am 28.11.2026 um 19:00 Uhr kam es in der Primstaler Straße zu einem Verkehrsunfall. Hierbei fuhr ein dunkler SUV aus einer privaten Hofeinfahrt rückwärts auf die Straße und kollidierte dort mit einem am Fahrbahnrand ... https://www. presseportal.de/blaulicht/pm/1 38505/6399774 # Explosion # Fahrzeugbeleuchtung # Personenkraftwagen # SportUtilityVehicle # Transport # Verkehr",
+      "url": "https://freie-re.de/@blaulicht/117697118583927401",
+      "platform": "mastodon",
+      "author": "blaulicht@freie-re.de",
+      "published": "2026-11-29T01:25:05.000Z",
+      "date": "2026-11-29",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-5a6763da9c72",
+      "text": "Russian attack on Odesa kills woman, injures others and damages apartment block Russian occupation forces attacked Odesa on the night of 28-29 November, damaging a high-rise residential building, killing a woman and injuring several people. Source: Serhii Lysak , Head of Odesa City Military Administration Quote from Lysak: \"People have been injured in an enemy strike on a high-rise residential bui",
+      "url": "https://www.pravda.com.ua/eng/news/2026/11/29/8065169/",
+      "platform": "mastodon",
+      "author": "pravda_english@rss.anyfeed.cc",
+      "published": "2026-11-29T01:16:00.000Z",
+      "date": "2026-11-29",
+      "geocode": {
+        "lat": 46.4825,
+        "lon": 30.7233,
+        "place": "Одеса",
+        "country": "UA",
+        "precision": "місто"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-2f7d050aac21",
+      "text": "In case anyone was wondering about the US # government truthfulness about air quality after the # lead azide # explosion , the Bush administration flat out lied about the air quality after 9/11. # trump https://www. bbc.com/news/articles/cjdvyk3p m27o",
+      "url": "https://mstdn.social/@MatthewChat/117697001267336969",
+      "platform": "mastodon",
+      "author": "MatthewChat@mstdn.social",
+      "published": "2026-11-29T00:55:15.000Z",
+      "date": "2026-11-29",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-fc3e3b176dcd",
+      "text": "Here is my article about the 2025 Festival. https:// jasonbeets.blogspot.com/2025/0 5/little-apple-pride-2025.html 11/x # Trans # Transgender # Genderfluid # Philadelphia # Gay # Demisexual # Indivisible # Kansas # Protest # Parade",
+      "url": "https://newsie.social/@jasonbeets/117696814824767648",
+      "platform": "mastodon",
+      "author": "jasonbeets@newsie.social",
+      "published": "2026-11-29T00:07:50.000Z",
+      "date": "2026-11-29",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-0660d595a0f7",
+      "text": "Added this to the site. This is Fortunate Son by Creedence Clearwater Revival. Harmonize along here. Get it here: https:// chordyes.com/chord/creedence-c learwater-revival-fortunate-son # guitarstrings # guitarpick # american # protest # malevocalist # classicrock # antiwar",
+      "url": "https://mastodon.social/@chordyes/117696772459200677",
+      "platform": "mastodon",
+      "author": "chordyes",
+      "published": "2026-11-28T23:57:04.305Z",
+      "date": "2026-11-29",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
       "id": "s-6a1b3efdcc7d",
       "text": "There are 710 days until the next theoretical Presidential Election and 784 days until the next optional Inauguration Day. Presidency/Regime progress: ████▒▒▒▒▒▒ 48% Until Next Inauguration : ████▒▒▒▒▒▒ 46% #protest Trump Action Tracker | Keeping...",
       "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:r73kjlwfdyge5x2laitip3pc/post/3n3fsqxquze2h",
@@ -279,23 +552,6 @@
       "published": "2026-11-28T23:03:04.387Z",
       "date": "2026-11-29",
       "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-812d194fad55",
-      "text": "🔴 DroneAttack | 9/10 🇺🇦 🇷🇺 Mass Russian drone attack on Ukraine Russian reactive drones reported attacking multiple locations across Ukraine: Chernihiv region (Slavutych), Dnipropetrovsk region (Magdalynivka, Chutovo, Kremenchuk, Yuriivka, Samara), Poltava, Kharkiv (Zachepylivka), Odesa (Karolino-Bugaz), and Kyiv region (Chornobyl). Active air alerts ongoing. # OSINT # NewsGroup # Ukraine # R",
-      "url": "https://social.vir.group/@analytics/117696445873326544",
-      "platform": "mastodon",
-      "author": "analytics@social.vir.group",
-      "published": "2026-11-28T22:34:00.000Z",
-      "date": "2026-11-28",
-      "geocode": {
-        "lat": 49.9935,
-        "lon": 36.2304,
-        "place": "Харків",
-        "country": "UA",
-        "precision": "місто"
-      },
       "confidence": "неперевірений сигнал"
     },
     {
@@ -428,23 +684,6 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-4a0b2934ae4a",
-      "text": "Russian drone attack seriously injures two teenagers in Synelnykove In the town of Synelnykove, in the Dnipropetrovsk region, two 17-year-old boys were seriously injured as a result of a Russian drone strike and have been hospitalised. ukrinform.net/rubric-ato/4189666-russian-drone-attack-seriously-injures-two-teenagers-in-synelnykove.html #Ukraine #News #UkraineWar",
-      "url": "https://www.ukrinform.net/rubric-ato/4189666-russian-drone-attack-seriously-injures-two-teenagers-in-synelnykove.html",
-      "platform": "mastodon",
-      "author": "Ukrinform@rss.anyfeed.cc",
-      "published": "2026-11-28T21:02:00.000Z",
-      "date": "2026-11-28",
-      "geocode": {
-        "lat": 49.16,
-        "lon": 31.253,
-        "place": "Україна",
-        "country": "UA",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
       "id": "s-39355f509e47",
       "text": "📰 Agenten bekogeld met stenen en vuurwerk bij protesten in Albanië https:// nieuwsjunkies.nl/artikel/1YQL 🕙 21:53 | RTL Nieuws 🔸 # Protest # Vuurwerk # Demonstratie # Bekogelen # Waterkanon",
       "url": "https://mastodon.social/@NieuwsJunkies/117696062584825647",
@@ -495,17 +734,6 @@
       "platform": "telegram",
       "author": "СУСПІЛЬНЕ НОВИНИ",
       "published": "2026-11-28T19:56:44.000Z",
-      "date": "2026-11-28",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-39bf5c92bc88",
-      "text": "На протестах в День флага Албании пострадали 35 человек, сообщают СМИ. Среди них девять полицейских, 12 демонстрантов, шестеро журналистов (включая иностранца) и трое случайных прохожих. 🔹 Подписаться / Мы в \"Максе \"",
-      "url": "https://t.me/rian_ru/350625",
-      "platform": "telegram",
-      "author": "РИА Новости",
-      "published": "2026-11-28T19:28:24.000Z",
       "date": "2026-11-28",
       "geocode": null,
       "confidence": "неперевірений сигнал"
@@ -567,17 +795,6 @@
       "platform": "mastodon",
       "author": "blaulicht@freie-re.de",
       "published": "2026-11-28T18:32:06.000Z",
-      "date": "2026-11-28",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-e70322bc1e66",
-      "text": "Вночі Сили оборони уразили три нафтові об’єкти в РФ : 🔹 Уражено станцію «Самара» в Самарській області. Спалахнула пожежа. Через станцію проходить до половини нафтового експорту РФ. 🔹 У Башкортостані уразили станцію «Нурліно», розташовану за понад 1200 км від кордону з Україною. 🔹 У Ростовській області уразили Новошахтинський НПЗ. Там зафіксували вибухи та пожежу. Завод може переробляти до 7,5 м",
-      "url": "https://t.me/suspilnenews/80026",
-      "platform": "telegram",
-      "author": "СУСПІЛЬНЕ НОВИНИ",
-      "published": "2026-11-28T18:18:36.000Z",
       "date": "2026-11-28",
       "geocode": null,
       "confidence": "неперевірений сигнал"
@@ -757,23 +974,6 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-f131ba1a6f2c",
-      "text": "Вибухи в Києві, повідомляють наші кореспонденти.",
-      "url": "https://t.me/suspilnenews/80021",
-      "platform": "telegram",
-      "author": "СУСПІЛЬНЕ НОВИНИ",
-      "published": "2026-11-28T16:16:14.000Z",
-      "date": "2026-11-28",
-      "geocode": {
-        "lat": 50.4501,
-        "lon": 30.5234,
-        "place": "Київ",
-        "country": "UA",
-        "precision": "місто"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
       "id": "s-f9b9adbcd49b",
       "text": "Ukrainian forces hit Russian oil refining and logistics facilities. The Novoshakhtinsk refinery in Rostov region was attacked for the second time in five days. Explosions and a fire were recorded. It makes diesel, gasoline and jet fuel for the Russian occupiers' army. A fire was recorded in the tank farm of the Samara oil pumping station in Samara region. This logistics hub connects the trunk pipe",
       "url": "https://t.me/wartranslated/20660",
@@ -892,17 +1092,6 @@
       "platform": "mastodon",
       "author": "klabastern.wordpress.com@klabastern.wordpress.com",
       "published": "2026-11-28T15:39:55.000Z",
-      "date": "2026-11-28",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-01f9a73d3d3a",
-      "text": "Франция продлила ограничения на пиротехнику до 12 декабря. Власти страны запретили продажу и использование таких изделий на фоне продолжающихся протестов. 🔹 Подписаться / Мы в \"Максе\"",
-      "url": "https://t.me/rian_ru/350614",
-      "platform": "telegram",
-      "author": "РИА Новости",
-      "published": "2026-11-28T15:32:41.000Z",
       "date": "2026-11-28",
       "geocode": null,
       "confidence": "неперевірений сигнал"
@@ -1093,51 +1282,6 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-a01f62253c98",
-      "text": "2/3 Gdy miliony ludzi na całym świecie stoją w kolejkach po fikcyjne okazje, a wielkie biznesy liczą zyski, dla naszej planety to naprawdę czarny dzień, w którym jak w soczewce skupia się wszystko, co najgorsze w kapitalizmie: nadprodukcja śmieci, ogromne emisje CO2, wyzysk pracowników i eksploatacja zasobów naturalnych. # Warszawa # fastfashion # blackfriday # protest",
-      "url": "https://social.rebellion.global/@XRPolska/117694061913055673",
-      "platform": "mastodon",
-      "author": "XRPolska@social.rebellion.global",
-      "published": "2026-11-28T12:27:44.000Z",
-      "date": "2026-11-28",
-      "geocode": {
-        "lat": 52.2297,
-        "lon": 21.0122,
-        "place": "Варшава",
-        "country": "PL",
-        "precision": "місто"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-3f5aa0619908",
-      "text": "1/3 Powracamy! W czarny piątek Extinction Rebellion Polska ruszyło z CIUCHOŻERCĄ do centrum Warszawy. Aktywistki, jak co roku, bojkotowały święto kapitalizmu w śmieciówkach odzieżowych. W towarzystwie potwora szybkiej mody ruszyły do centrum miasta, żeby zwrócić uwagę na problem prawdziwych, ukrytych kosztów wielkich przecen i zakupowego szału. # Warszawa # fastfashion # blackfriday # protest",
-      "url": "https://social.rebellion.global/@XRPolska/117694039019555798",
-      "platform": "mastodon",
-      "author": "XRPolska@social.rebellion.global",
-      "published": "2026-11-28T12:21:55.000Z",
-      "date": "2026-11-28",
-      "geocode": {
-        "lat": 52.2297,
-        "lon": 21.0122,
-        "place": "Варшава",
-        "country": "PL",
-        "precision": "місто"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-b1f4e2ed5c8e",
-      "text": "The protestors peacefully started slowly marching down the street from Skanderbeg Square at 12:37 pm. The cops very soon deployed the water cannons and tear gas against them, for no reason. When the international press says \"violent protest\", make sure you read that as \"state violence\" because that's who the perpetrators are. It's Albanian Independence Day and the cops have decided to celebrate it",
-      "url": "https://eldritch.cafe/@ml/117693956311483293",
-      "platform": "mastodon",
-      "author": "ml@eldritch.cafe",
-      "published": "2026-11-28T12:00:53.000Z",
-      "date": "2026-11-28",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
       "id": "s-d565c029c4be",
       "text": "🔴 BREAKING: An explosion at an explosives depot near a school in Afghanistan has killed 10 students and injured more than 100, officials say. The interior ministry blamed the blast on careless handling of the depot. 🕐 12:00 UTC Read more: https:// rawfeednews.com/post/mx0cze6m. html # Afghanistan # Explosion # Kills",
       "url": "https://mastodon.world/@rawfeednews/117693956290190842",
@@ -1161,17 +1305,6 @@
       "platform": "telegram",
       "author": "Медуза — LIVE",
       "published": "2026-11-28T11:43:01.000Z",
-      "date": "2026-11-28",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-395ec52f3d6c",
-      "text": "Here's the stripped-down arrangement. Changing to เจ้าหน้าที่ (officer) by BOMB AT TRACK. Check the chorus. Score: https:// chordyes.com/chord/bomb-at-tra ck-officer # guitarinspiration # guitarmotivation # thai # political # rap # malevocalist # protest",
-      "url": "https://mastodon.social/@chordyes/117693870552880283",
-      "platform": "mastodon",
-      "author": "chordyes",
-      "published": "2026-11-28T11:39:04.719Z",
       "date": "2026-11-28",
       "geocode": null,
       "confidence": "неперевірений сигнал"
@@ -1219,40 +1352,6 @@
       "published": "2026-11-28T11:17:14.000Z",
       "date": "2026-11-28",
       "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-52cbcfa8fce8",
-      "text": "Народне ополчення Білорусі у повній бойовій готовності #Protest #Belarus #News",
-      "url": "https://uk.tg.anyfeed.cc/post/worldprotest-68843",
-      "platform": "mastodon",
-      "author": "worldprotest@uk.tg.anyfeed.cc",
-      "published": "2026-11-28T11:13:57.000Z",
-      "date": "2026-11-28",
-      "geocode": {
-        "lat": 53.531,
-        "lon": 28.033,
-        "place": "Білорусь",
-        "country": "BY",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-7bc4c2784b4d",
-      "text": "Народное ополчение Беларуси в полной боевой готовности #Protest #Belarus #News",
-      "url": "https://tg.anyfeed.cc/post/worldprotest-68843",
-      "platform": "mastodon",
-      "author": "worldprotest@tg.anyfeed.cc",
-      "published": "2026-11-28T11:13:57.000Z",
-      "date": "2026-11-28",
-      "geocode": {
-        "lat": 53.531,
-        "lon": 28.033,
-        "place": "Білорусь",
-        "country": "BY",
-        "precision": "країна"
-      },
       "confidence": "неперевірений сигнал"
     },
     {
@@ -1518,56 +1617,6 @@
       "platform": "mastodon",
       "author": "blaulicht@freie-re.de",
       "published": "2026-11-28T05:40:05.000Z",
-      "date": "2026-11-28",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-d010c8ea82cf",
-      "text": "Worms (ots) - Am frühen Freitagabend (27.11.2026) kam es auf der B9 bei Osthofen zu einem Verkehrsunfall mit drei beteiligten Pkw. Bei dem Unfall wurden insgesamt drei Personen verletzt. Zwei Beteiligte erlitten leichte Verletzungen, eine weitere ... https://www. presseportal.de/blaulicht/pm/1 17702/6399607 # B9 # Explosion # Gesetz # Invalidität # Personenkraftwagen # Personenschaden # Transport ",
-      "url": "https://freie-re.de/@blaulicht/117692430499594691",
-      "platform": "mastodon",
-      "author": "blaulicht@freie-re.de",
-      "published": "2026-11-28T05:32:51.000Z",
-      "date": "2026-11-28",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-045d6b06bd30",
-      "text": "Восемь военных погибли при крушении вертолета в отдаленном районе Перу, где выращивают коку &nbsp; По данным властей, крушение произошло недалеко от населенного пункта Санабамба во время операции по эвакуации армейского патруля. &nbsp; Этот район, который часто называют «кокаиновой долиной», — крупнейшая в стране зона выращивания коки. Здесь действуют преступные группировки, а также остатки повста",
-      "url": "https://t.me/bbcrussian/101919",
-      "platform": "telegram",
-      "author": "BBC News Russian",
-      "published": "2026-11-28T04:45:48.000Z",
-      "date": "2026-11-28",
-      "geocode": {
-        "lat": -9.153,
-        "lon": -74.382,
-        "place": "Перу",
-        "country": "PE",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-1d249d036b25",
-      "text": "Höheinöd (ots) - Am Dienstag, den 24.11.2026 zwischen 16:50 Uhr und 18:10 Uhr kam es in der Ottmar-Mattil-Straße in Höheinöd zu einer Verkehrsunfallflucht. Ein unbekannter Verkehrsteilnehmer touchierte beim Vorbeifahren den ordnungsgemäß am ... https://www. presseportal.de/blaulicht/pm/1 78883/6399595 # Explosion # Transport # Verkehrsteilnehmer # Verkehrsunfallflucht # Verkehrsunglück",
-      "url": "https://freie-re.de/@blaulicht/117691204727226417",
-      "platform": "mastodon",
-      "author": "blaulicht@freie-re.de",
-      "published": "2026-11-28T00:21:07.000Z",
-      "date": "2026-11-28",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-601e062c4025",
-      "text": "Höheinöd (ots) - Am Dienstag, den 24.11.2026 zwischen 16:50 Uhr und 18:10 Uhr kam es in der Ottmar-Mattil-Straße in Höheinöd zu einer Verkehrsunfallflucht. Ein unbekannter Verkehrsteilnehmer touchierte beim Vorbeifahren den ordnungsgemäß am ... https://www. presseportal.de/blaulicht/pm/1 78883/6399595 # Explosion # Transport # Verkehrsteilnehmer # Verkehrsunfallflucht # Verkehrsunglück",
-      "url": "https://freie-re.de/@blaulicht/117691161399717039",
-      "platform": "mastodon",
-      "author": "blaulicht@freie-re.de",
-      "published": "2026-11-28T00:10:06.000Z",
       "date": "2026-11-28",
       "geocode": null,
       "confidence": "неперевірений сигнал"
