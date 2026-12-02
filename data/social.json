@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T16:11:31.359Z",
+  "generatedAt": "2026-12-02T15:11:20.369Z",
   "windowDays": 7,
   "note": "Неофіційні сигнали з публічних сторінок. Кожен запис має мітку «неперевірений сигнал». Текст — уривок джерела, не переказ.",
   "sources": [
@@ -7,7 +7,7 @@
       "name": "Telegram @suspilnenews",
       "platform": "telegram",
       "ok": true,
-      "received": 2,
+      "received": 3,
       "error": null
     },
     {
@@ -119,21 +119,21 @@
       "name": "Telegram @meduzalive",
       "platform": "telegram",
       "ok": true,
-      "received": 0,
+      "received": 1,
       "error": null
     },
     {
       "name": "Telegram @radiosvoboda",
       "platform": "telegram",
       "ok": true,
-      "received": 2,
+      "received": 1,
       "error": null
     },
     {
       "name": "Telegram @wartranslated",
       "platform": "telegram",
       "ok": true,
-      "received": 5,
+      "received": 4,
       "error": null
     },
     {
@@ -189,21 +189,21 @@
       "name": "Mastodon #protest",
       "platform": "mastodon",
       "ok": true,
-      "received": 40,
+      "received": 38,
       "error": null
     },
     {
       "name": "Mastodon #ukraine",
       "platform": "mastodon",
       "ok": true,
-      "received": 6,
+      "received": 9,
       "error": null
     },
     {
       "name": "Mastodon #krakow",
       "platform": "mastodon",
       "ok": true,
-      "received": 5,
+      "received": 4,
       "error": null
     },
     {
@@ -237,47 +237,216 @@
   ],
   "items": [
     {
-      "id": "s-2b9d7cfcb0bd",
-      "text": "У Полтаві вибуховою хвилею пошкоджені 12 будинків У Полтавській громаді внаслідок вибуху БпЛА пошкоджені 11 багатоквартирних і один приватний будинок. ukrinform.ua/rubric-regions/4190576-u-poltavi-vibuhovou-hvileu-poskodzeni-12-budinkiv.html #Ukraine #Україна #News #Новини",
-      "url": "https://www.ukrinform.ua/rubric-regions/4190576-u-poltavi-vibuhovou-hvileu-poskodzeni-12-budinkiv.html",
+      "id": "s-352047ac092e",
+      "text": "A car is on fire in Kyiv city center after a Russian attack #Ukraine A car is on fire in Kyiv city ...",
+      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:yx2nfpytmmze4fau2qxw2c5a/post/3wfm3ixjvb2wq",
       "platform": "mastodon",
-      "author": "ukrinform_ua@rss.anyfeed.cc",
-      "published": "2026-12-01T16:06:37.000Z",
-      "date": "2026-12-01",
+      "author": "amplifyukraine.eu@bsky.brid.gy",
+      "published": "2026-12-02T15:04:54.874Z",
+      "date": "2026-12-02",
       "geocode": {
-        "lat": 49.16,
-        "lon": 31.253,
-        "place": "Україна",
+        "lat": 50.4501,
+        "lon": 30.5234,
+        "place": "Київ",
         "country": "UA",
-        "precision": "країна"
+        "precision": "місто"
       },
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-1c6732ccb950",
-      "text": "Життя без світла, води та ліків: Україна готує нову евакуацію з Херсонщини та Запоріжжя Україна хоче провести нові гуманітарні місії на тимчасово окупованих територіях Херсонської та Запорізької областей – за прикладом Олешок , звідки раніше вдалося організувати виїзд майже 800 мешканців. Володимир Зеленський назвав 15 населених пунктів , з яких можуть евакуювати українців цього разу, якщо домовле",
-      "url": "https://www.pravda.com.ua/articles/2026/12/01/8065512/",
+      "id": "s-c814565e034b",
+      "text": "There are 706 days until the next theoretical Presidential Election and 780 days until the next optional Inauguration Day. Presidency/Regime progress: ████▒▒▒▒▒▒ 49% Until Next Inauguration : ████▒▒▒▒▒▒ 46% #protest Trump Action Tracker | Keeping...",
+      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:r73kjlwfdyge5x2laitip3pc/post/3n3ozsbw7so26",
       "platform": "mastodon",
-      "author": "ukrpravda@rss.anyfeed.cc",
-      "published": "2026-12-01T16:00:00.000Z",
-      "date": "2026-12-01",
+      "author": "uspol.skyfleet.blue@bsky.brid.gy",
+      "published": "2026-12-02T15:03:02.441Z",
+      "date": "2026-12-02",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-9572a844d309",
+      "text": "Primo piano ANSA - ANSA.it: Ucraina, il sindaco di Kiev: '4 morti e 17 feriti dopo un attacco con droni'. Per la prima volta in azione un sistema laser ucraino Rutte: 'Dalla Russia azioni sempre più pericolose contro di noi'. Rubio: 'Segnali pericolosi che la guerra si sta espandendo' Ukraine, Kyiv mayor: '4 dead and 17 injured after drone attack'. First time Ukrainian laser system in action Rutte",
+      "url": "https://mastodon.ozioso.online/@ItalianNews/117717315964757893",
+      "platform": "mastodon",
+      "author": "ItalianNews@mastodon.ozioso.online",
+      "published": "2026-12-02T15:01:33.000Z",
+      "date": "2026-12-02",
       "geocode": {
-        "lat": 49.16,
-        "lon": 31.253,
-        "place": "Україна",
+        "lat": 50.4501,
+        "lon": 30.5234,
+        "place": "Київ",
         "country": "UA",
-        "precision": "країна"
+        "precision": "місто"
       },
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-47fba6ea023b",
-      "text": "📰 Russian attack damages educational facility and apartment building in Kyiv’s Obolon district, injures one 🔗 https://www. ukrinform.net/rubric-ato/41903 97-russian-attack-damages-educational-facility-and-apartment-building-in-kyivs-obolon-district-injures-one.html # News # RussianInvasion # RussianWar # Ukraine",
-      "url": "https://masto.ai/@ukraine/117711829582674515",
+      "id": "s-f132cf9806bf",
+      "text": "A Russian cruise missile strikes a bus station during morning rush hour in Kharkiv, # Ukraine killing six people and wounding 13 others. https:// en-wp.org/wiki/Kharkiv_strikes _(2022–present) https:// en-wp.org/wiki/Russian_attacks _on_civilians_in_the_Russo-Ukrainian_war_(2022–present) https:// en-wp.org/wiki/Russo-Ukrainian _war_(2022–present) https:// newsasfacts.com/news/164798",
+      "url": "https://mastodon.world/@unofficialnewsasfacts/117717310470761366",
+      "platform": "mastodon",
+      "author": "unofficialnewsasfacts@mastodon.world",
+      "published": "2026-12-02T15:00:09.000Z",
+      "date": "2026-12-02",
+      "geocode": {
+        "lat": 49.9935,
+        "lon": 36.2304,
+        "place": "Харків",
+        "country": "UA",
+        "precision": "місто"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-7ef267e9aa24",
+      "text": "The German Embassy in Kyiv has sustained damage during Russia's ongoing drone attack, with windows shattered by a strike near the National Opera House. Radio Svoboda footage shows burning vehicles in the city center. Casualties have been reported. # Ukraine",
+      "url": "https://mstdn.social/@noelreports/117717309311642106",
+      "platform": "mastodon",
+      "author": "noelreports@mstdn.social",
+      "published": "2026-12-02T14:59:51.000Z",
+      "date": "2026-12-02",
+      "geocode": {
+        "lat": 50.4501,
+        "lon": 30.5234,
+        "place": "Київ",
+        "country": "UA",
+        "precision": "місто"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-a9712ef5c5de",
+      "text": "Россия выразила «решительный» протест Албании и Ливии после украинской атаки на корвет «Меркурий» МИД РФ заявил, что безэкипажные катера запустили с побережья Албании, а прямо перед атакой ими управляли украинские военные, дислоцированные на западе Ливии вместе с контингентами стран НАТО. Москва потребовала от Тираны и Триполи объяснений и гарантий, что такие атаки не повторятся. В результате атак",
+      "url": "https://t.me/meduzalive/151401",
+      "platform": "telegram",
+      "author": "Медуза — LIVE",
+      "published": "2026-12-02T14:58:22.000Z",
+      "date": "2026-12-02",
+      "geocode": {
+        "lat": 55.7558,
+        "lon": 37.6173,
+        "place": "Москва",
+        "country": "RU",
+        "precision": "місто"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-650dcf72e14a",
+      "text": "Показуємо наслідки російського удару в Оболонському районі Києва, де через падіння дрона загорілися автівки. Тим часом у столиці знову лунають вибухи, повідомляють кореспонденти Суспільного. За словами міського голови Кличка, у середмісті працює ППО.",
+      "url": "https://t.me/suspilnenews/80276",
+      "platform": "telegram",
+      "author": "СУСПІЛЬНЕ НОВИНИ",
+      "published": "2026-12-02T14:58:13.000Z",
+      "date": "2026-12-02",
+      "geocode": {
+        "lat": 50.4501,
+        "lon": 30.5234,
+        "place": "Київ",
+        "country": "UA",
+        "precision": "місто"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-9f73e05d9b3e",
+      "text": "Показуємо наслідки російського удару в Оболонському районі Києва, де через падіння дрона загорілися автівки. Тим часом у столиці знову лунають вибухи, повідомляють кореспонденти Суспільного. За словами міського голови Кличка, у середмісті працює ППО. #Ukraine #Україна #News #Новини",
+      "url": "https://tg.anyfeed.cc/post/suspilnenews-80276",
+      "platform": "mastodon",
+      "author": "suspilnenews@tg.anyfeed.cc",
+      "published": "2026-12-02T14:58:13.000Z",
+      "date": "2026-12-02",
+      "geocode": {
+        "lat": 50.4501,
+        "lon": 30.5234,
+        "place": "Київ",
+        "country": "UA",
+        "precision": "місто"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-94cb1b7a2693",
+      "text": "Russian forces attacked Kyiv during the day. Around a dozen cars were burning right in the center of the capital.",
+      "url": "https://t.me/wartranslated/20746",
+      "platform": "telegram",
+      "author": "WarTranslated",
+      "published": "2026-12-02T14:56:23.000Z",
+      "date": "2026-12-02",
+      "geocode": {
+        "lat": 50.4501,
+        "lon": 30.5234,
+        "place": "Київ",
+        "country": "UA",
+        "precision": "місто"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-b408e4cb52e2",
+      "text": "Russia hit a Kharkiv bus station this morning, when people were waiting to travel. Six killed, 13 injured. Zelensky called it \"terror for the sake of terror.\" A day earlier, a daytime attack on Kyiv killed five and injured 63. Of the four ballistic missiles fired, none were reported intercepted. Across Ukraine, 10 people were killed and 107 injured in a single day. Ukraine is short of air defense,",
+      "url": "https://epsilon.social/@AutokratDaily/117717285958315960",
+      "platform": "mastodon",
+      "author": "AutokratDaily@epsilon.social",
+      "published": "2026-12-02T14:53:55.000Z",
+      "date": "2026-12-02",
+      "geocode": {
+        "lat": 49.9935,
+        "lon": 36.2304,
+        "place": "Харків",
+        "country": "UA",
+        "precision": "місто"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-91d5cd122ca0",
+      "text": "Kaiserslautern (ots) - Am Dienstag gegen 9 Uhr ereignete sich auf dem Parkplatz des Supermarktes in der Königstraße eine Fahrerflucht. Der Unfallverursacher kollidierte beim Ein- oder Ausparken mit einem geparkten Pkw. Hierbei entstand ... https://www. presseportal.de/blaulicht/pm/1 17679/6402455 # Explosion # Parkplatz # Personenkraftwagen # Transport # Unfall # Unfallflucht",
+      "url": "https://freie-re.de/@blaulicht/117717283300087905",
+      "platform": "mastodon",
+      "author": "blaulicht@freie-re.de",
+      "published": "2026-12-02T14:53:14.000Z",
+      "date": "2026-12-02",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-8ad61ca22033",
+      "text": "📰 Russia attacked gas station in the Poltava region: preliminary reports indicate one person killed and others injured 🔗 https:// censor.net/en/news/4036634/rus sia-attacked-gas-station-in-the-poltava-region-preliminary-reports-indicate-one-person-killed # News # RussianInvasion # RussianWar # Ukraine",
+      "url": "https://masto.ai/@ukraine/117717282321372315",
       "platform": "mastodon",
       "author": "ukraine@masto.ai",
-      "published": "2026-12-01T15:46:17.000Z",
-      "date": "2026-12-01",
+      "published": "2026-12-02T14:52:59.000Z",
+      "date": "2026-12-02",
+      "geocode": {
+        "lat": 49.16,
+        "lon": 31.253,
+        "place": "Україна",
+        "country": "UA",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-68f49d9b87ee",
+      "text": "🇦🇱 🇱🇾 🇷🇺 МИД России утверждает, что морские беспилотники, которые атаковали российский военный корабль и грузовое судно в порту ливийского города Бенгази 22 ноября, были запущены с побережья Албании Как говорится в заявлении МИД, опубликованном 2 декабря, в последние дни в российское внешнеполитическое ведомство были вызваны послы Албании и Ливии. Им заявили \"решительный протест\" в связи с а",
+      "url": "https://t.me/radiosvoboda/107703",
+      "platform": "telegram",
+      "author": "Radio Svoboda",
+      "published": "2026-12-02T14:50:08.000Z",
+      "date": "2026-12-02",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-422336751f4b",
+      "text": "National Opera of Ukraine damaged in Russian attack in Kyiv – video The building of the Taras Shevchenko National Opera of Ukraine was damaged by falling debris during a massive Russian attack in Kyiv on 2 December. Source: Ukrainska Pravda.Kultura (Culture) correspondent; Kyiv Mayor Vitali Klitschko Details: The extent of possible damage and information on casualties are being clarified. Quote fr",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/02/8065686/",
+      "platform": "mastodon",
+      "author": "pravda_english@rss.anyfeed.cc",
+      "published": "2026-12-02T14:32:00.000Z",
+      "date": "2026-12-02",
       "geocode": {
         "lat": 50.4501,
         "lon": 30.5234,
@@ -288,13 +457,57 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-b3ad45101fab",
-      "text": "Russian morning attack damages educational institutions in Kyiv and Cherkasy In Cherkasy, an explosion damaged a kindergarten and three colleges. In Kyiv, one person was killed near the Borys Grinchenko Kyiv Metropolitan University, and a kindergarten was also damaged in the attack. ukrinform.net/rubric-ato/4190545-russian-morning-attack-damages-educational-institutions-in-kyiv-and-cherkasy.html #",
-      "url": "https://www.ukrinform.net/rubric-ato/4190545-russian-morning-attack-damages-educational-institutions-in-kyiv-and-cherkasy.html",
+      "id": "s-01fd0a9252aa",
+      "text": "Erfurt (ots) - Gestern Morgen (01.12.2026) wurden zwei Personen bei einem Verkehrsunfall in Erfurt verletzt. Ein 51-jähriger VW-Fahrer war gegen 06:45 Uhr auf der Weimarischen Straße in Fahrtrichtung stadtauswärts unterwegs gewesen. Nach ersten ... https://www. presseportal.de/blaulicht/pm/1 26719/6402420 # Explosion # Invalidität # Krankenhäuser # LPI -EF # Personen # Transport # Unfall # VW # Ve",
+      "url": "https://freie-re.de/@blaulicht/117717197608570805",
       "platform": "mastodon",
-      "author": "Ukrinform@rss.anyfeed.cc",
-      "published": "2026-12-01T15:35:00.000Z",
-      "date": "2026-12-01",
+      "author": "blaulicht@freie-re.de",
+      "published": "2026-12-02T14:31:27.000Z",
+      "date": "2026-12-02",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-ef6598aca4c2",
+      "text": "Erfurt (ots) - Gestern Morgen (01.12.2026) wurden zwei Personen bei einem Verkehrsunfall in Erfurt verletzt. Ein 51-jähriger VW-Fahrer war gegen 06:45 Uhr auf der Weimarischen Straße in Fahrtrichtung stadtauswärts unterwegs gewesen. Nach ersten ... https://www. presseportal.de/blaulicht/pm/1 26719/6402420 # Explosion # Invalidität # Krankenhäuser # LPIEF # Personen # Transport # Unfall # VW # Verk",
+      "url": "https://freie-re.de/@blaulicht/117717181474524167",
+      "platform": "mastodon",
+      "author": "blaulicht@freie-re.de",
+      "published": "2026-12-02T14:27:21.000Z",
+      "date": "2026-12-02",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-d0848ec76779",
+      "text": "Wilhelmshaven (ots) - Im Zeitraum vom 29.11.26, 18.00 Uhr, bis 30.11.26, 19.30 Uhr, kam es in der Schillerstraße, Höhe Haus Nr. 8, zu einem Verkehrsunfall. Ein dort abgestellter schwarzer Kia wurde vermutlich beim Ein- oder Ausparken durch ein ... https://www. presseportal.de/blaulicht/pm/6 8442/6402409 # Explosion # Fahrzeug # Transport # Unfallflucht # Verkehrsbericht # Verkehrsunfall # Verkehrs",
+      "url": "https://freie-re.de/@blaulicht/117717149815077542",
+      "platform": "mastodon",
+      "author": "blaulicht@freie-re.de",
+      "published": "2026-12-02T14:19:18.000Z",
+      "date": "2026-12-02",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-dc22cf17def9",
+      "text": "https://www. youtube.com/shorts/ONozq3OXwjI # Corruption # Corporatocracy # EatTheRich # Activism # Boycott # Protest # Democrats",
+      "url": "https://mastodon.social/@donhawkins/117717114386674964",
+      "platform": "mastodon",
+      "author": "donhawkins",
+      "published": "2026-12-02T14:10:17.493Z",
+      "date": "2026-12-02",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-fa6b2a93a3c5",
+      "text": "Russian drone strikes near entrance to German Embassy in central Kyiv – video A Russian drone struck a car park near the entrance to the building of the Embassy of Germany in Kyiv at around 16:00 on 2 December. Source: Ukrainska Pravda correspondents; Kyiv Mayor Vitali Klitschko Details: There is currently no information on casualties or damage to the diplomatic mission building. The chancellery o",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/02/8065684/",
+      "platform": "mastodon",
+      "author": "pravda_english@rss.anyfeed.cc",
+      "published": "2026-12-02T14:10:00.000Z",
+      "date": "2026-12-02",
       "geocode": {
         "lat": 50.4501,
         "lon": 30.5234,
@@ -302,6 +515,640 @@
         "country": "UA",
         "precision": "місто"
       },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-d466a384ba9b",
+      "text": "Added this deep cut. Studying อเมริโกย (america, The Greedy) by คาราบาว. Great dynamics. See how it's played. Arrangement: https:// chordyes.com/chord/america-the -greedy # guitarstand # guitartuner # thai # band # rock # socialcommentary # protest",
+      "url": "https://mastodon.social/@chordyes/117717094761655694",
+      "platform": "mastodon",
+      "author": "chordyes",
+      "published": "2026-12-02T14:05:18.028Z",
+      "date": "2026-12-02",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-6225a0a334f5",
+      "text": "Just dropped these chords. Diving into อเมริโกย (america, The Greedy) by คาราบาว. Get your breath ready. Chart: https:// chordyes.com/chord/america-the -greedy # acousticguitar # learnmusic # thai # band # rock # socialcommentary # protest",
+      "url": "https://mastodon.social/@chordyes/117717089780829393",
+      "platform": "mastodon",
+      "author": "chordyes",
+      "published": "2026-12-02T14:04:02.018Z",
+      "date": "2026-12-02",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-27828de0f1fe",
+      "text": "Mannheim (ots) - Am Montagmittag verursachte eine bislang unbekannte Person mit einem Kleintransporter einen Verkehrsunfall und entfernte sich anschließend von der Unfallstelle. Nach bisherigen Erkenntnissen war der weiße Kleintransporter gegen 13 ... https://www. presseportal.de/blaulicht/pm/1 4915/6402381 # Baum # Explosion # Fahrzeug # Invalidität # Kleintransporter # Toyota # Transport # Unfal",
+      "url": "https://freie-re.de/@blaulicht/117717086645732526",
+      "platform": "mastodon",
+      "author": "blaulicht@freie-re.de",
+      "published": "2026-12-02T14:03:14.000Z",
+      "date": "2026-12-02",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-5a7d142ec8d6",
+      "text": "March against the machines \"From misinformation and surveillance, from environmental impacts to the rapid expansion of data centres, AI is already having significant effects on our lives, our communities, our democracy, and our environment.\" When? Saturday 5 December What time? 12-4pm Where? Starting point is BBC Portland Place, W1A 1AA https:// pulltheplug.uk/ # NoAi # protest",
+      "url": "https://sciences.social/@Research_FTW/117717083824242105",
+      "platform": "mastodon",
+      "author": "Research_FTW@sciences.social",
+      "published": "2026-12-02T14:02:31.000Z",
+      "date": "2026-12-02",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-3e73de7e5558",
+      "text": "Послам Албании и Ливии заявили протест в связи с тем, что киевский режим использовал территории этих стран для атак порта Бенгази и находившихся там транзитом российских судов, сообщил МИД. Главное: 🔹 Участвовавшие в нападении безэкипажные катера запущены с албанского побережья. 🔹 На завершающем отрезке пути БЭКами управляли украинские боевики, которые находились на западе Ливии вместе с континг",
+      "url": "https://t.me/rian_ru/350865",
+      "platform": "telegram",
+      "author": "РИА Новости",
+      "published": "2026-12-02T14:02:13.000Z",
+      "date": "2026-12-02",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-0a42970337e3",
+      "text": "Oldenburg (ots) - Bei einem Verkehrsunfall im Einmündungsbereich der Ofener Straße und der Peterstraße wurde am heutigen Morgen ein Autofahrer leicht verletzt. Nach bisherigen Erkenntnissen befuhr gegen 6 Uhr ein 48-jähriger Oldenburger mit ... https://www. presseportal.de/blaulicht/pm/6 8440/6402373 # Autofahrer # Dacia # Ermittlungsverfahren # Explosion # Hyundai # Invalidität # Körperverletzung",
+      "url": "https://freie-re.de/@blaulicht/117717062857489673",
+      "platform": "mastodon",
+      "author": "blaulicht@freie-re.de",
+      "published": "2026-12-02T13:57:11.000Z",
+      "date": "2026-12-02",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-1279d32ed874",
+      "text": "У Києві було чутно вибухи, повідомляють кореспонденти Суспільного.",
+      "url": "https://t.me/suspilnenews/80266",
+      "platform": "telegram",
+      "author": "СУСПІЛЬНЕ НОВИНИ",
+      "published": "2026-12-02T13:52:29.000Z",
+      "date": "2026-12-02",
+      "geocode": {
+        "lat": 50.4501,
+        "lon": 30.5234,
+        "place": "Київ",
+        "country": "UA",
+        "precision": "місто"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-026bc1848318",
+      "text": "📹 Два года назад решение властей Грузии приостановить продвижение к переговорам о вступлении в Евросоюз вызвало массовые протесты в центре Тбилиси. За это время менялись масштабы акций, ужесточались законы о митингах, а многие их участники столкнулись с арестами и судебным преследованием. Однако протесты не прекращались ни на один вечер. 🔗 Сайт без VPN | YouTube | Рассылка | Что делать, если не ",
+      "url": "https://t.me/bbcrussian/102044",
+      "platform": "telegram",
+      "author": "BBC News Russian",
+      "published": "2026-12-02T13:45:10.000Z",
+      "date": "2026-12-02",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-ecc41e9c12c8",
+      "text": "In case you're in # Brussels and want to support public interest # journalism and informational freedoms: # Protest # FOI # FreeExpression",
+      "url": "https://eupolicy.social/@ilumium/117716917748254884",
+      "platform": "mastodon",
+      "author": "ilumium@eupolicy.social",
+      "published": "2026-12-02T13:20:17.000Z",
+      "date": "2026-12-02",
+      "geocode": {
+        "lat": 50.8503,
+        "lon": 4.3517,
+        "place": "Брюссель",
+        "country": "BE",
+        "precision": "місто"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-2fc28f783856",
+      "text": "У Києві чутно повторні вибухи, інформують кореспонденти Суспільного. У місті триває повітряна тривога через дронову загрозу.",
+      "url": "https://t.me/suspilnenews/80259",
+      "platform": "telegram",
+      "author": "СУСПІЛЬНЕ НОВИНИ",
+      "published": "2026-12-02T13:08:16.000Z",
+      "date": "2026-12-02",
+      "geocode": {
+        "lat": 50.4501,
+        "lon": 30.5234,
+        "place": "Київ",
+        "country": "UA",
+        "precision": "місто"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-3eff9578f3a9",
+      "text": "Зранку 2 грудня Польща перехопила російський розвідувальний літак над Балтійським морем. «Сьогодні вранці приблизно за 40 кілометрів на північ від Леби, у міжнародних водах, наша пара винищувачів, піднята з авіабази в Мальборку, перехопила черговий російський літак Іл-20. Він виконував політ з вимкненим транспондером та без поданого плану польоту, створюючи загрозу для інших повітряних суден» #Pro",
+      "url": "https://uk.tg.anyfeed.cc/post/worldprotest-68853",
+      "platform": "mastodon",
+      "author": "worldprotest@uk.tg.anyfeed.cc",
+      "published": "2026-12-02T12:47:49.000Z",
+      "date": "2026-12-02",
+      "geocode": {
+        "lat": 52.128,
+        "lon": 19.39,
+        "place": "Польща",
+        "country": "PL",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-bc644cc098c2",
+      "text": "Утром 2 декабря Польша перехватила российский разведывательный самолет над Балтийским морем. «Сегодня утром примерно в 40 километрах к северу от Лебы, в международных водах, наша пара истребителей, поднятая с авиабазы в Мальборке, перехватила очередной российский самолет Ил-20. Он выполнял полет с выключенным транспондером и без поданного плана полета, создавая угрозу для других воздушных судов» #",
+      "url": "https://tg.anyfeed.cc/post/worldprotest-68853",
+      "platform": "mastodon",
+      "author": "worldprotest@tg.anyfeed.cc",
+      "published": "2026-12-02T12:47:49.000Z",
+      "date": "2026-12-02",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-cd6b4caf34c8",
+      "text": "Момент попадання російського дрона до української житлової 25-поверхівки #Protest #Belarus #News",
+      "url": "https://uk.tg.anyfeed.cc/post/worldprotest-68852",
+      "platform": "mastodon",
+      "author": "worldprotest@uk.tg.anyfeed.cc",
+      "published": "2026-12-02T12:26:56.000Z",
+      "date": "2026-12-02",
+      "geocode": {
+        "lat": 53.531,
+        "lon": 28.033,
+        "place": "Білорусь",
+        "country": "BY",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-6c38dd61805a",
+      "text": "Момент попадания российского дрона в украинскую жилую 25-этажку #Protest #Belarus #News",
+      "url": "https://tg.anyfeed.cc/post/worldprotest-68852",
+      "platform": "mastodon",
+      "author": "worldprotest@tg.anyfeed.cc",
+      "published": "2026-12-02T12:26:56.000Z",
+      "date": "2026-12-02",
+      "geocode": {
+        "lat": 53.531,
+        "lon": 28.033,
+        "place": "Білорусь",
+        "country": "BY",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-257b9a6d516f",
+      "text": "Kall (ots) - Am gestrigen Dienstag (1. Dezember) kam es um 15.40 Uhr zu einem Verkehrsunfall in Kall. Eine 49-jährige Kallerin befuhr mit ihrem Pkw die Straße \"Weiherbenden\". Aus bislang ungeklärter Ursache kam es im Bereich einer Einmündung zu ... https://www. presseportal.de/blaulicht/pm/6 5841/6402224 # EU # Explosion # Fußgängerin # Krankenhaus # Personenkraftwagen # Transport # Transportnotfa",
+      "url": "https://freie-re.de/@blaulicht/117716638072255135",
+      "platform": "mastodon",
+      "author": "blaulicht@freie-re.de",
+      "published": "2026-12-02T12:09:09.000Z",
+      "date": "2026-12-02",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-09727f9c75da",
+      "text": "Durchhausen (ots) - Die Polizei sucht Zeugen zu einer Verkehrsunfallflucht am frühen Dienstagmorgen am Kreisverkehr der Landesstraße 432 kurz vor Durchhausen. Gegen 5 Uhr war ein bislang unbekanntes Fahrzeug aus Richtung Seitingen kommend in ... https://www. presseportal.de/blaulicht/pm/1 10973/6402209 # Branchen # Explosion # Fahrzeug # Kreisverkehr # Kriminalität # Mercedes # Transport # Unfallf",
+      "url": "https://freie-re.de/@blaulicht/117716594930461229",
+      "platform": "mastodon",
+      "author": "blaulicht@freie-re.de",
+      "published": "2026-12-02T11:58:11.000Z",
+      "date": "2026-12-02",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-b88c8d0f462d",
+      "text": "🇬🇧 Women's strike in poland wroclaw highlights | gen z protests | european unrest 2026 🇵🇱 strajk kobiet o co chodzi? podsumowanie najlepszych momentów ze wszystkich dni we Wrocławiu youtu.be/jg6sFghVIbg peertube @ adminforge https:// clip.place/w/qyUAgWVwwrav4raHu 8NZcG # protest # genz # strajkkobiet # strike # poland # wrocław # riot # czerwonakartka",
+      "url": "https://mastodon.social/@FUNthere/117716590139303108",
+      "platform": "mastodon",
+      "author": "FUNthere",
+      "published": "2026-12-02T11:56:58.305Z",
+      "date": "2026-12-02",
+      "geocode": {
+        "lat": 51.1079,
+        "lon": 17.0385,
+        "place": "Вроцлав",
+        "country": "PL",
+        "precision": "місто"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-ff1fc0622b17",
+      "text": "Auch bei der gestrigen # atommull Verschiebung von # Jülich nach # Ahaus gab es eine angemeldete # Mahnwache und spontanen # Protest an der # Castor Strecke - und auch heute wieder Mahnwachen in Jülich und Ahaus -Castor 36 von 152... @ castorstoppen @ westcastor @ sofa-ms.bsky.social",
+      "url": "https://nrw.social/@Sofa_MS/117716580951869693",
+      "platform": "mastodon",
+      "author": "Sofa_MS@nrw.social",
+      "published": "2026-12-02T11:54:37.000Z",
+      "date": "2026-12-02",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-d46ec1daf010",
+      "text": "Bremen (ots) - - Ort: Bremen-Neustadt, OT Neuenland, Duckwitzstraße Zeit: 02.12.2026, 01:00 Uhr Unbekannte zündeten in der Nacht zu Mittwoch einen vermutlich illegalen Knallkörper vor einem Gebäude in der Neustadt. Durch die Wucht der Explosion ... https://www. presseportal.de/blaulicht/pm/3 5235/6402186 # BremenNeustadt # Explosion # Feuerwehr # Gesetz # HB # InnereSicherheit # Knallkörper # Krim",
+      "url": "https://freie-re.de/@blaulicht/117716524109497621",
+      "platform": "mastodon",
+      "author": "blaulicht@freie-re.de",
+      "published": "2026-12-02T11:40:10.000Z",
+      "date": "2026-12-02",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-98c608a99ebd",
+      "text": "Today's Flickr photo with the most hits: this sticker by the bus stop at Queens University, Belfast. # class # inequality # power # agency # protest # university # belfast",
+      "url": "https://mastodon.org.uk/@ukdamo/117716437217426371",
+      "platform": "mastodon",
+      "author": "ukdamo@mastodon.org.uk",
+      "published": "2026-12-02T11:18:04.000Z",
+      "date": "2026-12-02",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-ec00f9514920",
+      "text": "KORT NIEUWS: ‘Save WdKA’ protesteert tegen domeinvorming in aanloop naar cmr-vergadering De centrale meddezeggenschapsraad en het college van bestuur vergaderen vanmiddag over de domeinvorming. Wordt er ingestemd met de beoogde reorganisatieplannen, dan gaan de bestaande 10 instituten op in 5 kennisdomeinen. De Willem de Kooning Academie en instituut CMI worden dan samengevoegd. Actiegroep Save Wd",
+      "url": "https://profielen.hr.nl/2026/kort-nieuws-save-wdka-protesteert-tegen-domeinvorming-in-aanloop-naar-cmr-vergadering/",
+      "platform": "mastodon",
+      "author": "profielen.hr.nl@profielen.hr.nl",
+      "published": "2026-12-02T11:13:30.000Z",
+      "date": "2026-12-02",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-de10ee0a5ef0",
+      "text": "There are 706 days until the next theoretical Presidential Election and 780 days until the next optional Inauguration Day. Presidency/Regime progress: ████▒▒▒▒▒▒ 49% Until Next Inauguration : ████▒▒▒▒▒▒ 46% #protest Trump Action Tracker | Keeping...",
+      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:r73kjlwfdyge5x2laitip3pc/post/3n3omf3knhs2i",
+      "platform": "mastodon",
+      "author": "uspol.skyfleet.blue@bsky.brid.gy",
+      "published": "2026-12-02T11:03:00.915Z",
+      "date": "2026-12-02",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-831365d194e2",
+      "text": "Prime Minister of Ukraine Koretskyi: \"According to all available intelligence, the Russians plan to escalate attacks on logistics routes. With each attack, the situation could worsen. Russia seeks to sever connections between the riverbanks by destroying bridges or putting them out of action for a long time.\"",
+      "url": "https://t.me/wartranslated/20738",
+      "platform": "telegram",
+      "author": "WarTranslated",
+      "published": "2026-12-02T10:59:27.000Z",
+      "date": "2026-12-02",
+      "geocode": {
+        "lat": 49.16,
+        "lon": 31.253,
+        "place": "Україна",
+        "country": "UA",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-89f7a04581d2",
+      "text": "Emsbüren (ots) - Zu einem ungewöhnlichen Verkehrsunfall ist es am Dienstag, dem 01.12.2026, gegen 07:24 Uhr auf der Ahlder Straße (K312) in Emsbüren gekommen. Ein 37-jähriger Fahrer eines schwarzen Toyota war in Richtung Emsbüren unterwegs, ... https://www. presseportal.de/blaulicht/pm/1 04234/6401944 # Bahn # Bahnunglück # Explosion # Invalidität # Toyota # Transport # Unfall # Verkehrsbericht # ",
+      "url": "https://freie-re.de/@blaulicht/117715971911942024",
+      "platform": "mastodon",
+      "author": "blaulicht@freie-re.de",
+      "published": "2026-12-02T09:19:44.000Z",
+      "date": "2026-12-02",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-4566f7f54dc8",
+      "text": "Emsbüren (ots) - Zu einem ungewöhnlichen Verkehrsunfall ist es am Dienstag, dem 01.12.2026, gegen 07:24 Uhr auf der Ahlder Straße (K312) in Emsbüren gekommen. Ein 37-jähriger Fahrer eines schwarzen Toyota war in Richtung Emsbüren unterwegs, ... https://www. presseportal.de/blaulicht/pm/1 04234/6401944 # Bahn # Bahnunglück # Explosion # Invalidität # Toyota # Transport # Unfall # Verkehrsbericht # ",
+      "url": "https://freie-re.de/@blaulicht/117715942262766689",
+      "platform": "mastodon",
+      "author": "blaulicht@freie-re.de",
+      "published": "2026-12-02T09:12:12.000Z",
+      "date": "2026-12-02",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-5d4a3301261a",
+      "text": "Jena (ots) - Am Dienstagabend ereignete sich gegen 22:20 Uhr in der Erlanger Allee in Jena ein Verkehrsunfall mit einer verletzten Person. Eine 60-jährige Autofahrerin war stadteinwärts unterwegs und hielt an einer roten Ampel. Ein hinter ihr ... https://www. presseportal.de/blaulicht/pm/1 26722/6401878 # Auffahrunfall # Bahn # Bahnunglück # Betäubungsmittel # Drogeneinfluss # Drogentest # Explosi",
+      "url": "https://freie-re.de/@blaulicht/117715749779990214",
+      "platform": "mastodon",
+      "author": "blaulicht@freie-re.de",
+      "published": "2026-12-02T08:23:15.000Z",
+      "date": "2026-12-02",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-4cfd1a4d9785",
+      "text": "Jena (ots) - Am Dienstagabend ereignete sich gegen 22:20 Uhr in der Erlanger Allee in Jena ein Verkehrsunfall mit einer verletzten Person. Eine 60-jährige Autofahrerin war stadteinwärts unterwegs und hielt an einer roten Ampel. Ein hinter ihr ... https://www. presseportal.de/blaulicht/pm/1 26722/6401878 # Auffahrunfall # Bahn # Bahnunglück # Betäubungsmittel # Drogeneinfluss # Drogentest # Explosi",
+      "url": "https://freie-re.de/@blaulicht/117715739744472965",
+      "platform": "mastodon",
+      "author": "blaulicht@freie-re.de",
+      "published": "2026-12-02T08:20:42.000Z",
+      "date": "2026-12-02",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-7254889be439",
+      "text": "Marklohe (ots) - (Thi) Am Dienstag, den 01.12.2026, gegen 16:53 Uhr, kam es im Kreuzungsbereich der Nienburger Straße und der Rathausstraße in Marklohe zu einem Verkehrsunfall mit zwei beteiligten Pkw. Nach bisherigen Erkenntnissen befuhr eine ... https://www. presseportal.de/blaulicht/pm/5 7922/6401874 # Audi # Explosion # Invalidität # Personen # Personenkraftwagen # Peugeot # Transport # Verkeh",
+      "url": "https://freie-re.de/@blaulicht/117715733955758916",
+      "platform": "mastodon",
+      "author": "blaulicht@freie-re.de",
+      "published": "2026-12-02T08:19:13.000Z",
+      "date": "2026-12-02",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-f8f195152af4",
+      "text": "Gera (ots) - Gera. Am Dienstag (01.12.2026) gegen 08:55 Uhr wurde ein 27-jähriger Guineer bei einem Verkehrsunfall im Bereich Clara-Zetkin-Straße und Amthorstraße schwer verletzt. Der Mann fuhr mit einem E-Scooter auf dem Geh- und Radweg in ... https://www. presseportal.de/blaulicht/pm/1 26720/6401853 # EScooter # Explosion # Invalidität # Krankenhaus # LPIG # Mazda # Transport # Unfall # Verkehrs",
+      "url": "https://freie-re.de/@blaulicht/117715682978056396",
+      "platform": "mastodon",
+      "author": "blaulicht@freie-re.de",
+      "published": "2026-12-02T08:06:15.000Z",
+      "date": "2026-12-02",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-084af7adc594",
+      "text": "There are 706 days until the next theoretical Presidential Election and 780 days until the next optional Inauguration Day. Presidency/Regime progress: ████▒▒▒▒▒▒ 49% Until Next Inauguration : ████▒▒▒▒▒▒ 46% #protest Trump Action Tracker | Keeping...",
+      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:r73kjlwfdyge5x2laitip3pc/post/3n3o6xwoboj26",
+      "platform": "mastodon",
+      "author": "uspol.skyfleet.blue@bsky.brid.gy",
+      "published": "2026-12-02T07:03:00.940Z",
+      "date": "2026-12-02",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-6913716ccc47",
+      "text": "# news ⚡️ IG Metall lehnt Rentenkompromiss der Koalition ab Die IG Metall lehnt den jüngsten Rentenreform-Kompromiss der Regierungskoalition ab. # IgMetall # Rentenreform # Protest https:// hubu.de/352270",
+      "url": "https://mastodon.social/@hubude/117715253486260969",
+      "platform": "mastodon",
+      "author": "hubude",
+      "published": "2026-12-02T06:17:02.392Z",
+      "date": "2026-12-02",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-ca43d4ea2694",
+      "text": "CW: Occasional Foul Language. Always Political. We strongly disapprove of the Senate Democratic Caucus’s decision to reelect Chuck Schumer as Senate Majority Leader against the will of the American people. We the People succeeded in pushing the new majority to demand more from their leaders. We must ensure they follow through on their promises! Link: https:// bsky.app/profile/50501movement .bsky.s",
+      "url": "https://hear-me.social/@alt50501/117714524413005438",
+      "platform": "mastodon",
+      "author": "alt50501@hear-me.social",
+      "published": "2026-12-02T03:11:37.000Z",
+      "date": "2026-12-02",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-1fb3f7898c52",
+      "text": "There are 706 days until the next theoretical Presidential Election and 780 days until the next optional Inauguration Day. Presidency/Regime progress: ████▒▒▒▒▒▒ 49% Until Next Inauguration : ████▒▒▒▒▒▒ 46% #protest Trump Action Tracker | Keeping...",
+      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:r73kjlwfdyge5x2laitip3pc/post/3n3nrkrnbp42i",
+      "platform": "mastodon",
+      "author": "uspol.skyfleet.blue@bsky.brid.gy",
+      "published": "2026-12-02T03:03:00.817Z",
+      "date": "2026-12-02",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-2606e144b8a8",
+      "text": "Last weekend, Albanian cops celebrated they're independence day by shooting citizens with less lethal guns, and gassing them on the streets. The national flag on riot shields and trucks was a nice touch. What's more patriotic then brutalizing citizens to protect a government selling out you're country to foreign oligarchs? Images emerging from local media show a brutal government campaign to crush",
+      "url": "https://mastodon.social/@adamsaidsomething/117714026023144520",
+      "platform": "mastodon",
+      "author": "adamsaidsomething",
+      "published": "2026-12-02T01:04:52.784Z",
+      "date": "2026-12-02",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-22b5751f1375",
+      "text": "Plakáty 4:36 připraveny v okně na dnešní protest / výstrahu. ✅ Kdo se také přidáváte? 😏✊🪧 Více info: https:// uznikdy436.cz/vystraha # politika # demokracie # vystraha # protest #4:36 # UzNikdy436",
+      "url": "https://mastodonczech.cz/@tlapka/117713790871305230",
+      "platform": "mastodon",
+      "author": "tlapka@mastodonczech.cz",
+      "published": "2026-12-02T00:05:04.000Z",
+      "date": "2026-12-02",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-841d06741bdc",
+      "text": "# Protest against Trump this Friday, December 4, 2026 in Southern California. War criminal # trump is speaking at the Reagan Library this Friday. Join us 12/4/2026 at 3 PM at Madera Rd & N Wood Ranch Pkwy in Simi Valley. Abolish # ICE ! Stop U.S. wars on Iran, Cuba or anywhere!",
+      "url": "https://mastodon.social/@joedelaplaine/117713687338640130",
+      "platform": "mastodon",
+      "author": "joedelaplaine",
+      "published": "2026-12-01T23:38:44.882Z",
+      "date": "2026-12-02",
+      "geocode": {
+        "lat": 39.526,
+        "lon": -99.143,
+        "place": "США",
+        "country": "US",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-7fa9ccf464c5",
+      "text": "There are 707 days until the next theoretical Presidential Election and 781 days until the next optional Inauguration Day. Presidency/Regime progress: ████▒▒▒▒▒▒ 49% Until Next Inauguration : ████▒▒▒▒▒▒ 46% #protest Trump Action Tracker | Keeping...",
+      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:r73kjlwfdyge5x2laitip3pc/post/3n3ne5n723r2m",
+      "platform": "mastodon",
+      "author": "uspol.skyfleet.blue@bsky.brid.gy",
+      "published": "2026-12-01T23:03:01.306Z",
+      "date": "2026-12-02",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-35b1b6b81372",
+      "text": "The Loud Majority --> 89% want climate action. This is where the majority made itself visible. Map --> https:// theloudmajority.wedonthavetime .org/#map # loudmajority # climateaction # classwar # protest",
+      "url": "https://pdx.social/@mistergibson/117713478112651720",
+      "platform": "mastodon",
+      "author": "mistergibson@pdx.social",
+      "published": "2026-12-01T22:45:32.000Z",
+      "date": "2026-12-01",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-b2c0ea64f587",
+      "text": "Albanian Freedom Party (Albanian: Partia e Lirisë) MP Tedi Blushi is pressing for an official inquiry into who within the State Police authorized, planned, and carried out flying drones over the city to drop chemical weapons. He also wants analysis to identify the substance or substances used. # Albania # Balkans # Corruption # Europe # Protest # FlamingoRevolution https://www. youtube.com/watch?v",
+      "url": "https://eldritch.cafe/@ml/117712995457853970",
+      "platform": "mastodon",
+      "author": "ml@eldritch.cafe",
+      "published": "2026-12-01T20:42:47.000Z",
+      "date": "2026-12-01",
+      "geocode": {
+        "lat": 41.142,
+        "lon": 20.05,
+        "place": "Албанія",
+        "country": "AL",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-d737a48160c5",
+      "text": "Eschwege (ots) - Am Dienstag, 01.12.2026, um 16:53 Uhr, befuhr ein 55-jähriger Pkw-Führer mit seinem Suzuki die L 3241 von Eschwege in Richtung Weidenhausen. Aus bislang unbekannten Gründen kollidierte der Suzuki frontal mit dem Pkw (Kia) einer ... https://www. presseportal.de/blaulicht/pm/4 4143/6401775 # Bahn # Bahnnotfall # Bahnunglück # Explosion # Krankenhaus # Nordhessen # Personenkraftwagen",
+      "url": "https://freie-re.de/@blaulicht/117712934754633852",
+      "platform": "mastodon",
+      "author": "blaulicht@freie-re.de",
+      "published": "2026-12-01T20:27:21.000Z",
+      "date": "2026-12-01",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-859c9118f84a",
+      "text": "Eschwege (ots) - Am Dienstag, 01.12.2026, um 16:53 Uhr, befuhr ein 55-jähriger Pkw-Führer mit seinem Suzuki die L 3241 von Eschwege in Richtung Weidenhausen. Aus bislang unbekannten Gründen kollidierte der Suzuki frontal mit dem Pkw (Kia) einer ... https://www. presseportal.de/blaulicht/pm/4 4143/6401775 # Bahn # Bahnnotfall # Bahnunglück # Explosion # Krankenhaus # Nordhessen # Personenkraftwagen",
+      "url": "https://freie-re.de/@blaulicht/117712866893143058",
+      "platform": "mastodon",
+      "author": "blaulicht@freie-re.de",
+      "published": "2026-12-01T20:10:05.000Z",
+      "date": "2026-12-01",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-94752f10874e",
+      "text": "Here's the acoustic arrangement. นางงามตู้กระจก (beauty In The Glass Cabinet) by คาราบาว. Try the solo. Post: https:// chordyes.com/chord/beauty-in-t he-glass-cabinet # guitarstrap # guitarcase # thai # malevocalist # socialcommentary # poverty # protest",
+      "url": "https://mastodon.social/@chordyes/117712847240641109",
+      "platform": "mastodon",
+      "author": "chordyes",
+      "published": "2026-12-01T20:05:05.991Z",
+      "date": "2026-12-01",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-37ed48d29944",
+      "text": "Added this hidden gem. Submerging to นางงามตู้กระจก (beauty In The Glass Cabinet) by คาราบาว. Give the chords a look. Link below: https:// chordyes.com/chord/beauty-in-t he-glass-cabinet # guitarcapo # guitarslide # thai # malevocalist # socialcommentary # poverty # protest",
+      "url": "https://mastodon.social/@chordyes/117712843182103886",
+      "platform": "mastodon",
+      "author": "chordyes",
+      "published": "2026-12-01T20:04:04.062Z",
+      "date": "2026-12-01",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-5dd9f2e46fb6",
+      "text": "News24 Albania has not broadcast the protest with their livecam much today. But here is some footage of PM Edi Rama's entourage driving away from the ministry as the protest crowd heckles. # Albania # Balkans # Corruption # Europe # Protest # FlamingoRevolution https://www. youtube.com/watch?v=_3erIdBjAj4",
+      "url": "https://eldritch.cafe/@ml/117712826105678783",
+      "platform": "mastodon",
+      "author": "ml@eldritch.cafe",
+      "published": "2026-12-01T19:59:43.000Z",
+      "date": "2026-12-01",
+      "geocode": {
+        "lat": 41.142,
+        "lon": 20.05,
+        "place": "Албанія",
+        "country": "AL",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-2bd71dd8cd2f",
+      "text": "There are 707 days until the next theoretical Presidential Election and 781 days until the next optional Inauguration Day. Presidency/Regime progress: ████▒▒▒▒▒▒ 49% Until Next Inauguration : ████▒▒▒▒▒▒ 46% #protest Trump Action Tracker | Keeping...",
+      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:r73kjlwfdyge5x2laitip3pc/post/3n3mwqjlmsv2l",
+      "platform": "mastodon",
+      "author": "uspol.skyfleet.blue@bsky.brid.gy",
+      "published": "2026-12-01T19:03:02.664Z",
+      "date": "2026-12-01",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-e1c67e3682d8",
+      "text": "🟡 Explosion | 6/10 🇲🇽 Second explosion in Zacatecas, Tabasco municipality Second explosion reported in Tabasco municipality, Zacatecas state (Mexico). Cause and scale being clarified. # OSINT # NewsGroup # Mexico # Explosion # Zacatecas",
+      "url": "https://social.vir.group/@analytics/117712476645640332",
+      "platform": "mastodon",
+      "author": "analytics@social.vir.group",
+      "published": "2026-12-01T18:30:51.000Z",
+      "date": "2026-12-01",
+      "geocode": {
+        "lat": 23.941,
+        "lon": -102.505,
+        "place": "Мексика",
+        "country": "MX",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-07b00e49d2ee",
+      "text": "OSINT analyst Clément Molin: Since the beginning of 2026, Russia has attacked Ukraine with 84,000 guided aerial bombs, 64,000 long-range drones, and 2,500 missiles.",
+      "url": "https://t.me/wartranslated/20733",
+      "platform": "telegram",
+      "author": "WarTranslated",
+      "published": "2026-12-01T18:22:57.000Z",
+      "date": "2026-12-01",
+      "geocode": {
+        "lat": 49.16,
+        "lon": 31.253,
+        "place": "Україна",
+        "country": "UA",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-2a1ed3fc9653",
+      "text": "CW: video has very quick edits and flashing that will probably trigger photosensitive epileptics. From what I can see so far, this is the most accurate and in-depth reporting I've seen anyone do in English from outside Albania. There's still some inaccuracies like saying \"In October, the students entered the fray\". Students have been part of this, often leading this, since the very beginning in la",
+      "url": "https://eldritch.cafe/@ml/117712413526669671",
+      "platform": "mastodon",
+      "author": "ml@eldritch.cafe",
+      "published": "2026-12-01T18:14:48.000Z",
+      "date": "2026-12-01",
+      "geocode": {
+        "lat": 41.142,
+        "lon": 20.05,
+        "place": "Албанія",
+        "country": "AL",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-0bc86dee83e1",
+      "text": "Breisach (ots) - Breisach - Am Montag, den 30.11.2026, kam es gegen 15.30 Uhr im Kreuzungsbereich der Friedhofallee und der Hohenzollernstraße in Breisach zu einem Verkehrsvorgang zwischen einem E-Scooter und einem PKW. Im weiteren Verlauf ... https://www. presseportal.de/blaulicht/pm/1 10970/6401746 # Bahn # Bahnunglück # Baum # Explosion # PKW # Personenkraftwagen # Totalschaden # Transport # Ve",
+      "url": "https://freie-re.de/@blaulicht/117712092588355569",
+      "platform": "mastodon",
+      "author": "blaulicht@freie-re.de",
+      "published": "2026-12-01T16:53:10.000Z",
+      "date": "2026-12-01",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-008755f63285",
+      "text": "Breisach (ots) - Breisach - Am Montag, den 30.11.2026, kam es gegen 15.30 Uhr im Kreuzungsbereich der Friedhofallee und der Hohenzollernstraße in Breisach zu einem Verkehrsvorgang zwischen einem E-Scooter und einem PKW. Im weiteren Verlauf ... https://www. presseportal.de/blaulicht/pm/1 10970/6401746 # Bahn # Bahnunglück # Baum # Explosion # PKW # Personenkraftwagen # Totalschaden # Transport # Ve",
+      "url": "https://freie-re.de/@blaulicht/117711967566582557",
+      "platform": "mastodon",
+      "author": "blaulicht@freie-re.de",
+      "published": "2026-12-01T16:21:23.000Z",
+      "date": "2026-12-01",
+      "geocode": null,
       "confidence": "неперевірений сигнал"
     },
     {
@@ -313,40 +1160,6 @@
       "published": "2026-12-01T15:30:35.082Z",
       "date": "2026-12-01",
       "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-b72fbc9a366d",
-      "text": "⚖️ 🇺🇸 Федеральный судья США отложил казнь бывшего армейского психиатра Нидала Хасана, осужденного по обвинению в убийстве 13 человек в ходе стрельбы на военной базе в Техасе в 2009 году. Казнь путем расстрела была запланирована на четверг на военной базе Форт-Худ, но суд в Канзасе распорядился приостановить приведение смертного приговора в исполнение. Как следует из материалов дела, судья Энтони",
-      "url": "https://t.me/radiosvoboda/107655",
-      "platform": "telegram",
-      "author": "Radio Svoboda",
-      "published": "2026-12-01T15:20:00.000Z",
-      "date": "2026-12-01",
-      "geocode": {
-        "lat": 39.526,
-        "lon": -99.143,
-        "place": "США",
-        "country": "US",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-a1b7c302bbae",
-      "text": "UK Foreign Office summons Russian chargé d'affaires after ambassador's residence in Kyiv was damaged UK Foreign Secretary Ed Miliband has said that the UK Foreign Office is summoning Russia's chargé d'affaires after shrapnel from a Russian drone damaged the British ambassador's residence in Kyiv during an attack on 1 December. Source: Miliband on X (Twitter) , as reported by European Pravda Detail",
-      "url": "https://www.pravda.com.ua/eng/news/2026/12/01/8065530/",
-      "platform": "mastodon",
-      "author": "pravda_english@rss.anyfeed.cc",
-      "published": "2026-12-01T15:10:00.000Z",
-      "date": "2026-12-01",
-      "geocode": {
-        "lat": 50.4501,
-        "lon": 30.5234,
-        "place": "Київ",
-        "country": "UA",
-        "precision": "місто"
-      },
       "confidence": "неперевірений сигнал"
     },
     {
@@ -385,68 +1198,6 @@
         "place": "Росія",
         "country": "RU",
         "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-29d932a27dca",
-      "text": "The aftermath of today’s Russian attack on Kyiv. It is reported that since the start of the day, five people have been killed and 58 injured, with 25 of them in hospitals. Residential buildings, a university, a hospital, and a kindergarten were damaged.",
-      "url": "https://t.me/wartranslated/20726",
-      "platform": "telegram",
-      "author": "WarTranslated",
-      "published": "2026-12-01T14:53:37.000Z",
-      "date": "2026-12-01",
-      "geocode": {
-        "lat": 50.4501,
-        "lon": 30.5234,
-        "place": "Київ",
-        "country": "UA",
-        "precision": "місто"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-33d57cbaa6f7",
-      "text": "🇩🇰 🇷🇺 Россия в качестве ответной меры на действия датских властей предписала военному атташе при посольстве Дании в течение недели покинуть страну , сообщил во вторник российский МИД. 1 декабря в МИД России был вызван временный поверенный в делах Дании в Российской Федерации Ульрик Тролле Смед, которому заявлен решительный протест в связи с решением датских властей о выдворении военного атташе",
-      "url": "https://t.me/radiosvoboda/107653",
-      "platform": "telegram",
-      "author": "Radio Svoboda",
-      "published": "2026-12-01T14:50:05.000Z",
-      "date": "2026-12-01",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-e4e5681571da",
-      "text": "У Києві під час російської атаки ракета впала на територію університету імені Бориса Грінченка. Загинула лаборантка факультету фізичного виховання і спорту. Зі студентів ніхто не постраждав, оскільки навчання наразі відбувається в дистанційному форматі. Вибуховою хвилею та уламками пошкоджено фасад корпусу і внутрішні приміщення.",
-      "url": "https://t.me/suspilnenews/80199",
-      "platform": "telegram",
-      "author": "СУСПІЛЬНЕ НОВИНИ",
-      "published": "2026-12-01T14:48:22.000Z",
-      "date": "2026-12-01",
-      "geocode": {
-        "lat": 50.4501,
-        "lon": 30.5234,
-        "place": "Київ",
-        "country": "UA",
-        "precision": "місто"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-85c57cb28452",
-      "text": "У Києві під час російської атаки ракета впала на територію університету імені Бориса Грінченка. Загинула лаборантка факультету фізичного виховання і спорту. Зі студентів ніхто не постраждав, оскільки навчання наразі відбувається в дистанційному форматі. Вибуховою хвилею та уламками пошкоджено фасад корпусу і внутрішні приміщення. #Ukraine #Україна #News #Новини",
-      "url": "https://tg.anyfeed.cc/post/suspilnenews-80199",
-      "platform": "mastodon",
-      "author": "suspilnenews@tg.anyfeed.cc",
-      "published": "2026-12-01T14:48:22.000Z",
-      "date": "2026-12-01",
-      "geocode": {
-        "lat": 50.4501,
-        "lon": 30.5234,
-        "place": "Київ",
-        "country": "UA",
-        "precision": "місто"
       },
       "confidence": "неперевірений сигнал"
     },
@@ -562,34 +1313,6 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-87951553dbb8",
-      "text": "📹 Массированная атака на Киев: момент попадания беспилотника в многоэтажный дом и прерванное взрывом заседание суда. Известно о пяти погибших и 50 пострадавших. 🔗 Сайт без VPN | YouTube | Рассылка | Что делать, если не работает сайт",
-      "url": "https://t.me/bbcrussian/101999",
-      "platform": "telegram",
-      "author": "BBC News Russian",
-      "published": "2026-12-01T13:56:03.000Z",
-      "date": "2026-12-01",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-59d7dd8d71f1",
-      "text": "У Києві, Дніпрі та Харкові було чутно вибухи, повідомляють кореспонденти Суспільного.",
-      "url": "https://t.me/suspilnenews/80190",
-      "platform": "telegram",
-      "author": "СУСПІЛЬНЕ НОВИНИ",
-      "published": "2026-12-01T13:19:45.000Z",
-      "date": "2026-12-01",
-      "geocode": {
-        "lat": 49.9935,
-        "lon": 36.2304,
-        "place": "Харків",
-        "country": "UA",
-        "precision": "місто"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
       "id": "s-8913348b1b7e",
       "text": "Mannheim (ots) - Am Montagnachmittag kam es gegen kurz vor 17 Uhr in der Straße Zum Herrenried im Bereich einer Schule zu einem folgenschweren Vorfall. Ein 13-jähriger Junge erlitt bei der Explosion eines bislang selbstgebastelten Sprengkörpers ... https://www. presseportal.de/blaulicht/pm/1 4915/6401553 # Chemie # Ermittlungsverfahren # ErsteHilfe # Explosion # Feuerwerk # Feuerwerkskörper # Gese",
       "url": "https://freie-re.de/@blaulicht/117711169676667372",
@@ -618,17 +1341,6 @@
       "platform": "mastodon",
       "author": "blaulicht@freie-re.de",
       "published": "2026-12-01T12:53:58.000Z",
-      "date": "2026-12-01",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-b77d82b04662",
-      "text": "Атташе по вопросам обороны при посольстве Дании в России должен в течение недели покинуть страну, сообщили в МИД. Датскому временному поверенному в делах заявили решительный протест из-за выдворения военного атташе при посольстве России в Копенгагене. 🔹 Подписаться / Мы в \"Максе\"",
-      "url": "https://t.me/rian_ru/350791",
-      "platform": "telegram",
-      "author": "РИА Новости",
-      "published": "2026-12-01T12:31:45.000Z",
       "date": "2026-12-01",
       "geocode": null,
       "confidence": "неперевірений сигнал"
@@ -695,45 +1407,6 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-b81d03e7ac56",
-      "text": "There are 707 days until the next theoretical Presidential Election and 781 days until the next optional Inauguration Day. Presidency/Regime progress: ████▒▒▒▒▒▒ 49% Until Next Inauguration : ████▒▒▒▒▒▒ 46% #protest Trump Action Tracker | Keeping...",
-      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:r73kjlwfdyge5x2laitip3pc/post/3n3m3w7lh5w2d",
-      "platform": "mastodon",
-      "author": "uspol.skyfleet.blue@bsky.brid.gy",
-      "published": "2026-12-01T11:03:02.475Z",
-      "date": "2026-12-01",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-b499fe73e7c6",
-      "text": "The Defense Forces struck the \"Khotilovo\" military airfield in the Tver region. A MiG-31 fighter jet was hit. The Morozov Plant in the Leningrad region was also hit. The enterprise is part of the \"Rostec\" corporation and produces explosives and solid-propellant charges for \"Iskander-M\" ballistic missile engines. The plant was previously attacked on November 9, when three production workshops were ",
-      "url": "https://t.me/wartranslated/20725",
-      "platform": "telegram",
-      "author": "WarTranslated",
-      "published": "2026-12-01T10:57:31.000Z",
-      "date": "2026-12-01",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-8b368c632fed",
-      "text": "\"Albanian protesters take down Israeli-made tear-gas drone\" This was on November 28, 2026. # Albania # Balkans # Corruption # Europe # Protest # FlamingoRevolution https://www. youtube.com/shorts/_thaWPpXQko",
-      "url": "https://eldritch.cafe/@ml/117710672856610621",
-      "platform": "mastodon",
-      "author": "ml@eldritch.cafe",
-      "published": "2026-12-01T10:52:07.000Z",
-      "date": "2026-12-01",
-      "geocode": {
-        "lat": 41.142,
-        "lon": 20.05,
-        "place": "Албанія",
-        "country": "AL",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
       "id": "s-087e7e6db541",
       "text": "Ulm (ots) - Kurz vor 15.30 Uhr war ein 28-Jähriger in der Salacher Straße in Richtung Göppingen unterwegs. Bei der Vorbeifahrt streifte er mit seinem Renault einen geparkten Toyota. Das beobachtete eine zufällig hinterherfahrende Polizeistreife. ... https://www. presseportal.de/blaulicht/pm/1 10979/6401355 # Eislingen # Explosion # Lkw -Fahrer # Personenkraftwagen # Pkw # Renault # Toyota # Transp",
       "url": "https://freie-re.de/@blaulicht/117710659379728459",
@@ -773,17 +1446,6 @@
       "platform": "mastodon",
       "author": "blaulicht@freie-re.de",
       "published": "2026-12-01T10:22:28.000Z",
-      "date": "2026-12-01",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-9c53f15f2212",
-      "text": "📢 Versammlungsrechte 1x1 Deine Rechte kennen, sicher protestieren und gut vorbereitet auf die nächste Demo gehen. ✊ Melde dich jetzt zu unserem Grundlagenwebinar an! https:// greenlegal.eu/webinar-zu-versa mmlungsrechte-1x1/ # Versammlungsrecht # Protest # Menschenrechte # Klimagerechtigkeit # Webinar # Grundrechte",
-      "url": "https://bewegung.social/@GreenLegal_EU/117710361640638029",
-      "platform": "mastodon",
-      "author": "GreenLegal_EU@bewegung.social",
-      "published": "2026-12-01T09:32:58.000Z",
       "date": "2026-12-01",
       "geocode": null,
       "confidence": "неперевірений сигнал"
@@ -850,451 +1512,6 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-5f061b9ad06e",
-      "text": "Heilbad Heiligenstadt (ots) - Am vergangenen Montagabend gegen 19.30 Uhr geriet ein Pkw auf der Landstraße 1005 nahe dem Autobahnzubringer zur A 38, zwischen den dem Abzweig Leineberg und Richteberg, aufgrund eines technischen Defekts in Brand. Wie ... https://www. presseportal.de/blaulicht/pm/1 26723/6401031 # Brand # Explosion # Fahrzeugbrand # Feuerwehr # FreiwilligeFeuerwehr # LPI # Personen #",
-      "url": "https://freie-re.de/@blaulicht/117709831020064045",
-      "platform": "mastodon",
-      "author": "blaulicht@freie-re.de",
-      "published": "2026-12-01T07:18:02.000Z",
-      "date": "2026-12-01",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-7adffef9465f",
-      "text": "Heilbad Heiligenstadt (ots) - Am vergangenen Montagabend gegen 19.30 Uhr geriet ein Pkw auf der Landstraße 1005 nahe dem Autobahnzubringer zur A 38, zwischen den dem Abzweig Leineberg und Richteberg, aufgrund eines technischen Defekts in Brand. Wie ... https://www. presseportal.de/blaulicht/pm/1 26723/6401031 # Brand # Explosion # Fahrzeugbrand # Feuerwehr # FreiwilligeFeuerwehr # LPI # Personen #",
-      "url": "https://freie-re.de/@blaulicht/117709780530380409",
-      "platform": "mastodon",
-      "author": "blaulicht@freie-re.de",
-      "published": "2026-12-01T07:05:11.000Z",
-      "date": "2026-12-01",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-649f339f859f",
-      "text": "There are 707 days until the next theoretical Presidential Election and 781 days until the next optional Inauguration Day. Presidency/Regime progress: ████▒▒▒▒▒▒ 49% Until Next Inauguration : ████▒▒▒▒▒▒ 46% #protest Trump Action Tracker | Keeping...",
-      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:r73kjlwfdyge5x2laitip3pc/post/3n3loj4yxqk2m",
-      "platform": "mastodon",
-      "author": "uspol.skyfleet.blue@bsky.brid.gy",
-      "published": "2026-12-01T07:03:04.924Z",
-      "date": "2026-12-01",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-fe4e74449e79",
-      "text": "«In Cherson haben die Russen mit einer Drohne ein Wohnhaus angegriffen; dabei kam eine Frau ums Leben» https:// ukraine-nachrichten.de/cherson -haben-russen-einer-drohne-wohnhaus-angegriffen-dabei-eine-frau-leben_34244?mtm_source=mastodon&mtm_medium=social&mtm_campaign=ma # Ukraine # Cherson # Explosion # Staatsanwaltschaft",
-      "url": "https://mastodon.social/@ukraine_nachrichten/117709548798724768",
-      "platform": "mastodon",
-      "author": "ukraine_nachrichten",
-      "published": "2026-12-01T06:06:15.764Z",
-      "date": "2026-12-01",
-      "geocode": {
-        "lat": 49.16,
-        "lon": 31.253,
-        "place": "Україна",
-        "country": "UA",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-e52f89cd0cc1",
-      "text": "Fulda (ots) - Burghaun. Am Montag (30.11.) kam es gegen 17:45 Uhr zu einem Verkehrsunfall mit Unfallflucht. Ein 44-Jähriger aus Burghaun befuhr mit seinem Mercedes die \"Oberste Straße\" in Burghaun in Fahrtrichtung Ortsmitte und musste an der ... https://www. presseportal.de/blaulicht/pm/4 3558/6401006 # Explosion # Fahrzeugführer # Kriminalität # Mercedes # Motocross # Radsport # Sport # Transport",
-      "url": "https://freie-re.de/@blaulicht/117709373920318538",
-      "platform": "mastodon",
-      "author": "blaulicht@freie-re.de",
-      "published": "2026-12-01T05:21:47.000Z",
-      "date": "2026-12-01",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-6567500871af",
-      "text": "Fulda (ots) - Burghaun. Am Montag (30.11.) kam es gegen 17:45 Uhr zu einem Verkehrsunfall mit Unfallflucht. Ein 44-Jähriger aus Burghaun befuhr mit seinem Mercedes die \"Oberste Straße\" in Burghaun in Fahrtrichtung Ortsmitte und musste an der ... https://www. presseportal.de/blaulicht/pm/4 3558/6401006 # Explosion # Fahrzeugführer # Kriminalität # Mercedes # Motocross # Radsport # Sport # Transport",
-      "url": "https://freie-re.de/@blaulicht/117709327938692253",
-      "platform": "mastodon",
-      "author": "blaulicht@freie-re.de",
-      "published": "2026-12-01T05:10:05.000Z",
-      "date": "2026-12-01",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-621f3c0907f3",
-      "text": "Gießen (ots) - Bad Nauheim: Zu einem folgenschweren Verkehrsunfall kam es am Montag, 30.11.2026, gg. 19:50 Uhr in der Frankfurter Str. / Bahnhofsallee. Gemäß derzeitigem Stand der Ermittlungen überschritt ein 39-jähriger Fußgänger aus Bad ... https://www. presseportal.de/blaulicht/pm/1 7277/6401000 # Ampel # Explosion # Fußgänger # Invalidität # Personenkraftwagen # Pkw # Staatsanwaltschaft # Tran",
-      "url": "https://freie-re.de/@blaulicht/117708840546884171",
-      "platform": "mastodon",
-      "author": "blaulicht@freie-re.de",
-      "published": "2026-12-01T03:06:08.000Z",
-      "date": "2026-12-01",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-8e5c651e7aac",
-      "text": "There are 707 days until the next theoretical Presidential Election and 781 days until the next optional Inauguration Day. Presidency/Regime progress: ████▒▒▒▒▒▒ 49% Until Next Inauguration : ████▒▒▒▒▒▒ 46% #protest Trump Action Tracker | Keeping...",
-      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:r73kjlwfdyge5x2laitip3pc/post/3n3lb6xlkmv2n",
-      "platform": "mastodon",
-      "author": "uspol.skyfleet.blue@bsky.brid.gy",
-      "published": "2026-12-01T03:04:27.104Z",
-      "date": "2026-12-01",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-d25c2939a85d",
-      "text": "Gießen (ots) - Bad Nauheim: Zu einem folgenschweren Verkehrsunfall kam es am Montag, 30.11.2026, gg. 19:50 Uhr in der Frankfurter Str. / Bahnhofsallee. Gemäß derzeitigem Stand der Ermittlungen überschritt ein 39-jähriger Fußgänger aus Bad ... https://www. presseportal.de/blaulicht/pm/1 7277/6401000 # Ampel # Explosion # Fußgänger # Invalidität # Personenkraftwagen # Pkw # Staatsanwaltschaft # Tran",
-      "url": "https://freie-re.de/@blaulicht/117708797097978284",
-      "platform": "mastodon",
-      "author": "blaulicht@freie-re.de",
-      "published": "2026-12-01T02:55:05.000Z",
-      "date": "2026-12-01",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-24eec351fcef",
-      "text": "There are 708 days until the next theoretical Presidential Election and 782 days until the next optional Inauguration Day. Presidency/Regime progress: ████▒▒▒▒▒▒ 49% Until Next Inauguration : ████▒▒▒▒▒▒ 46% #protest Trump Action Tracker | Keeping...",
-      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:r73kjlwfdyge5x2laitip3pc/post/3n3ktory6va2g",
-      "platform": "mastodon",
-      "author": "uspol.skyfleet.blue@bsky.brid.gy",
-      "published": "2026-11-30T23:03:03.654Z",
-      "date": "2026-12-01",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-40a7333765fd",
-      "text": "Die Kämpfe in Albanien halten an! # albania # flamingorevolution # protest # genzregelt",
-      "url": "https://mastodon.social/@rotbundist/117707731582315448",
-      "platform": "mastodon",
-      "author": "rotbundist",
-      "published": "2026-11-30T22:24:07.240Z",
-      "date": "2026-11-30",
-      "geocode": {
-        "lat": 41.142,
-        "lon": 20.05,
-        "place": "Албанія",
-        "country": "AL",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-e7585f5d99d3",
-      "text": "@ DemocracyMattersALot YES!! Thank you, # protesters # protest # climate # climateactionnow # SavePlanetEarth # SaveOurPlanet",
-      "url": "https://mastodon.social/@RiaResists/117707720963185442",
-      "platform": "mastodon",
-      "author": "RiaResists",
-      "published": "2026-11-30T22:21:25.209Z",
-      "date": "2026-11-30",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-fa5cf59aeb28",
-      "text": "📽️ vidéo en ✊ « Macron explosion » ???? en direct à la télévision, lors de la Coupe du monde de biathlon: -- GSrCKl8o6_8?version=3 #Macron #Explosion #Biathlon #CoupeDuMonde « Macron explosion » ???? en d...",
-      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:adwn7z352fvvdq5j2wjcuzae/post/3n3kpjxp2e725",
-      "platform": "mastodon",
-      "author": "dionyzack.bsky.social@bsky.brid.gy",
-      "published": "2026-11-30T21:48:46.000Z",
-      "date": "2026-11-30",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-fc531fb9d031",
-      "text": "\"We have a clear policy that Russian hybrid attacks could reach a level where Allies would invoke Article 5.\" - a senior NATO official. Well, that's it, now Russia will definitely be scared of them.",
-      "url": "https://t.me/wartranslated/20721",
-      "platform": "telegram",
-      "author": "WarTranslated",
-      "published": "2026-11-30T20:02:05.000Z",
-      "date": "2026-11-30",
-      "geocode": {
-        "lat": 61.699,
-        "lon": 99.728,
-        "place": "Росія",
-        "country": "RU",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-5d6733717e3d",
-      "text": "An attorney representing children held at Dilley concentration camp claims cruel holiday “pranks” left kids in tears. (Dilley, TX) Video Source https:// reddit.com/comments/1y80hdm Original Source https://www. ms.now/the-assignment/watch/la wyer-for-dozens-of-kids-at-ice-center-reveals-series-of-holiday-stunts-cruel-and-unnecessary-2522303043739 # ice # iceout # eyesonice # resistance # resist # u",
-      "url": "https://social.linux.pizza/@CubitOom/117707018562182497",
-      "platform": "mastodon",
-      "author": "CubitOom@social.linux.pizza",
-      "published": "2026-11-30T19:22:47.000Z",
-      "date": "2026-11-30",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-21d71e4131ac",
-      "text": "ICE fascists racially profile and abduct a man, later release him after realizing he was a citizen. The 4th Amendment doesn't matter if they got quotas. (Lynwood, CA, 11/22/2026) Video Source https:// reddit.com/comments/1y79x3j # ice # iceout # eyesonice # resistance # resist # usa # politics # authoritarianism # fascism # protest # civildisobedience # USAFascistShitShow # icestapo # policestate ",
-      "url": "https://social.linux.pizza/@CubitOom/117706942579739143",
-      "platform": "mastodon",
-      "author": "CubitOom@social.linux.pizza",
-      "published": "2026-11-30T19:03:28.000Z",
-      "date": "2026-11-30",
-      "geocode": {
-        "lat": 39.526,
-        "lon": -99.143,
-        "place": "США",
-        "country": "US",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-3e8b82ccff3b",
-      "text": "There are 708 days until the next theoretical Presidential Election and 782 days until the next optional Inauguration Day. Presidency/Regime progress: ████▒▒▒▒▒▒ 49% Until Next Inauguration : ████▒▒▒▒▒▒ 46% #protest Trump Action Tracker | Keeping...",
-      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:r73kjlwfdyge5x2laitip3pc/post/3n3kgbnizxg2l",
-      "platform": "mastodon",
-      "author": "uspol.skyfleet.blue@bsky.brid.gy",
-      "published": "2026-11-30T19:03:04.112Z",
-      "date": "2026-11-30",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-49a368802b48",
-      "text": "Masked ICE Fascist Steps Out of Unmarked Nissan Altima Carrying AR-Style Rifle One-Handed Through Intersection during a legal Carjacking (Addison, IL) Video Source https:// reddit.com/comments/1y7dopo Reply if you have more information, like when this happened. # ice # iceout # eyesonice # resistance # resist # usa # politics # authoritarianism # fascism # protest # civildisobedience # USAFascistS",
-      "url": "https://social.linux.pizza/@CubitOom/117706874525114167",
-      "platform": "mastodon",
-      "author": "CubitOom@social.linux.pizza",
-      "published": "2026-11-30T18:46:09.000Z",
-      "date": "2026-11-30",
-      "geocode": {
-        "lat": 39.526,
-        "lon": -99.143,
-        "place": "США",
-        "country": "US",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-941c7d25ddd6",
-      "text": "ICE pepper sprayed their own fascist members while abducting a man on Thanksgiving (San Diego, CA, 11/26/2026) Video Source https:// reddit.com/comments/1y6ld77 # ice # iceout # eyesonice # resistance # resist # usa # politics # authoritarianism # fascism # protest # civildisobedience # USAFascistShitShow # icestapo # policestate # paramilitary # policemilitarization # federalinvasion # abolishice",
-      "url": "https://social.linux.pizza/@CubitOom/117706762271875443",
-      "platform": "mastodon",
-      "author": "CubitOom@social.linux.pizza",
-      "published": "2026-11-30T18:17:36.000Z",
-      "date": "2026-11-30",
-      "geocode": {
-        "lat": 39.526,
-        "lon": -99.143,
-        "place": "США",
-        "country": "US",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-5197e375a626",
-      "text": "Meanwhile, massive protest on # BlackFriday over the # BadEconomy and other issues # BackInTheUSColony > ¿Por qué miles de puertorriqueños salieron a protestar en la Isla? https:// eldiariony.com/2026/11/28/por- que-miles-de-puertorriquenos-salieron-a-protestar-en-la-isla/ # PuertoRico # YankeeGoHome # MastodonPR # protest # activism",
-      "url": "https://boriken.social/@bloodravenlib/117706754182453587",
-      "platform": "mastodon",
-      "author": "bloodravenlib@boriken.social",
-      "published": "2026-11-30T18:15:33.000Z",
-      "date": "2026-11-30",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-315d26a2cfa7",
-      "text": "Meanwhile, massive protest on # BlackFriday over the # BadEconomy and other issues # BackInTheUSColony > ¿Por qué miles de puertorriqueños salieron a protestar en la Isla? https:// eldiariony.com/2026/11/28/por- que-miles-de-puertorriquenos-salieron-a-protestar-en-la-isla/ # PuertoRico # YankeeGoHome # MastodonPR # protest # activism",
-      "url": "https://mas.to/@bloodravenlib/117706753619101670",
-      "platform": "mastodon",
-      "author": "bloodravenlib@mas.to",
-      "published": "2026-11-30T18:15:24.000Z",
-      "date": "2026-11-30",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-9f18c50893a3",
-      "text": "... general strike .” The statement called on workers to fight for a series of transitional demands against imperialist war and for social rights. It ... The striving by workers to build a united, mass struggle against the government’s mounting social and political attacks on behalf of the capitalist oligarchy was clear. # HABAŞ # Türkiye # workplacedeaths # DİSK # protest # demonstration # rank-a",
-      "url": "https://libranet.de/display/0b6b25a8-2e0ba235-af351b03edf8561e",
-      "platform": "mastodon",
-      "author": "strike@libranet.de",
-      "published": "2026-11-30T18:07:04.000Z",
-      "date": "2026-11-30",
-      "geocode": {
-        "lat": 38.991,
-        "lon": 35.422,
-        "place": "Туреччина",
-        "country": "TR",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-09ba29e971c5",
-      "text": "Pregnant women shouldn't be held in a concentration camp. ICE is holding a record number of pregnant women, and on October 3, 2025, it stopped counting the miscarriages in its custody. Video Source https:// reddit.com/comments/1y6z00j Article https://www. aclu.org/news/immigrants-right s/pregnant-and-postpartum-women-face-neglect-and-abuse-in-ice-detention # ice # iceout # eyesonice # resistance #",
-      "url": "https://social.linux.pizza/@CubitOom/117706708593351572",
-      "platform": "mastodon",
-      "author": "CubitOom@social.linux.pizza",
-      "published": "2026-11-30T18:03:57.000Z",
-      "date": "2026-11-30",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-4f552b77d2c2",
-      "text": "\"Die Revolte ist nicht ein Aufstand gegen die moralische Ordnung, sondern umgekehrt, ein Aufstand dagegen, dass die moralische Ordnung gebrochen worden ist. Die wahren Plünderer ziehen nicht mit Kapuzenpulli durch die Straßenzüge. Nicht die Proteste sind radikal, sondern die Verhältnisse, gegen die sie sich wenden.\" Es ist immer wieder eine Freude, einen Robert-Misik-Text zu lesen. Bitte hier entl",
-      "url": "https://mastodon.social/@kanuka/117706530169850355",
-      "platform": "mastodon",
-      "author": "kanuka",
-      "published": "2026-11-30T17:18:35.155Z",
-      "date": "2026-11-30",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-1117cba72a18",
-      "text": "Hamburg (ots) - Zeit: 26.11.2026, 06:00 Uhr Ort: Hamburg-Farmsen-Berne Das Landeskriminalamt für Sprengstoffdelikte (LKA 75) hat im Rahmen der Vollstreckung eines Durchsuchungsbeschlusses an der Wohnanschrift eines 58-jährigen Mannes rund 400 ... https://www. presseportal.de/blaulicht/pm/6 337/6400945 # Durchsuchung # Explosion # Feuerwerk # Feuerwerkskörper # Gesetz # Kriminalität # LKA # Landesk",
-      "url": "https://freie-re.de/@blaulicht/117706449407737765",
-      "platform": "mastodon",
-      "author": "blaulicht@freie-re.de",
-      "published": "2026-11-30T16:58:02.000Z",
-      "date": "2026-11-30",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-808ae44b56cc",
-      "text": "Fascist Paramilitary (ICE) drag a worker out by his arm and abduct him (Lamont, CA, 11/29/2026) Video Source https:// reddit.com/comments/1y8kukw Article https://www. theguardian.com/us-news/2026/n ov/30/ice-dragged-man-california # ice # iceout # eyesonice # resistance # resist # usa # politics # authoritarianism # fascism # protest # civildisobedience # USAFascistShitShow # icestapo # policestat",
-      "url": "https://social.linux.pizza/@CubitOom/117706421525860148",
-      "platform": "mastodon",
-      "author": "CubitOom@social.linux.pizza",
-      "published": "2026-11-30T16:50:57.000Z",
-      "date": "2026-11-30",
-      "geocode": {
-        "lat": 39.526,
-        "lon": -99.143,
-        "place": "США",
-        "country": "US",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-bc1b436a5913",
-      "text": "Hamburg (ots) - Zeit: 26.11.2026, 06:00 Uhr Ort: Hamburg-Farmsen-Berne Das Landeskriminalamt für Sprengstoffdelikte (LKA 75) hat im Rahmen der Vollstreckung eines Durchsuchungsbeschlusses an der Wohnanschrift eines 58-jährigen Mannes rund 400 ... https://www. presseportal.de/blaulicht/pm/6 337/6400945 # Durchsuchung # Explosion # Feuerwerk # Feuerwerkskörper # Gesetz # Kriminalität # LKA # Landesk",
-      "url": "https://freie-re.de/@blaulicht/117706359239740808",
-      "platform": "mastodon",
-      "author": "blaulicht@freie-re.de",
-      "published": "2026-11-30T16:35:06.000Z",
-      "date": "2026-11-30",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-6596fb850384",
-      "text": "Day 184 of anti-corruption protest in Tirana, Albania 🔴PROTESTA, Vijon marshimi në rrugët e Tiranës Machine translated: 🔴PROTESTS, The march continues in the streets of Tirana # Albania # Balkans # Corruption # Europe # Protest # FlamingoRevolution https://www. youtube.com/watch?v=ZSSKT5uGvdU",
-      "url": "https://eldritch.cafe/@ml/117706334394603639",
-      "platform": "mastodon",
-      "author": "ml@eldritch.cafe",
-      "published": "2026-11-30T16:28:47.000Z",
-      "date": "2026-11-30",
-      "geocode": {
-        "lat": 41.142,
-        "lon": 20.05,
-        "place": "Албанія",
-        "country": "AL",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-a3e8c6377b8f",
-      "text": "Freiburg (ots) - In der Nacht auf Samstag, 28.11.2026, ereignete sich kurz vor 4:00 Uhr ein Verkehrsunfall mit einem Pkw auf der B31a im Bereich des Abbiegestreifen zur Hugstetter Straße bei Umkirch. Nach derzeitigen Erkenntnissen war ein 39 Jahre ... https://www. presseportal.de/blaulicht/pm/1 10970/6400927 # Ampel # Autofahrer # Explosion # Fahrzeug # Personenkraftwagen # Transport # Transportno",
-      "url": "https://freie-re.de/@blaulicht/117706245691840587",
-      "platform": "mastodon",
-      "author": "blaulicht@freie-re.de",
-      "published": "2026-11-30T16:06:14.000Z",
-      "date": "2026-11-30",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-f9e9885ef910",
-      "text": "\"Over the past 11 months, Ukraine has attacked 20 of Russia's largest oil refineries, causing tens of billions of dollars in damage.\" - Zelenskyy said following a report by the head of the Defense Intelligence of Ukraine. According to the President, Russia is already experiencing a shortage of over 11% in gasoline and over 18% in diesel fuel.",
-      "url": "https://t.me/wartranslated/20712",
-      "platform": "telegram",
-      "author": "WarTranslated",
-      "published": "2026-11-30T16:05:02.000Z",
-      "date": "2026-11-30",
-      "geocode": {
-        "lat": 49.16,
-        "lon": 31.253,
-        "place": "Україна",
-        "country": "UA",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-c443a3a33619",
-      "text": "Freiburg (ots) - In der Nacht auf Samstag, 28.11.2026, ereignete sich kurz vor 4:00 Uhr ein Verkehrsunfall mit einem Pkw auf der B31a im Bereich des Abbiegestreifen zur Hugstetter Straße bei Umkirch. Nach derzeitigen Erkenntnissen war ein 39 Jahre ... https://www. presseportal.de/blaulicht/pm/1 10970/6400927 # Ampel # Autofahrer # Explosion # Fahrzeug # Personenkraftwagen # Transport # Transportno",
-      "url": "https://freie-re.de/@blaulicht/117706202012630642",
-      "platform": "mastodon",
-      "author": "blaulicht@freie-re.de",
-      "published": "2026-11-30T15:55:07.000Z",
-      "date": "2026-11-30",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-bc6c71dd720a",
-      "text": "Freiburg (ots) - Am Samstag, 28.11.2026, kam es gegen 13:00 Uhr zu einem Verkehrsunfall an der Kreuzung Ehrenbachstraße (B315) und Buchwalstraße im Stühlinger Stadtteil Weizen. Nach bisherigen Erkenntnissen missachtete aus bislang unbekannten ... https://www. presseportal.de/blaulicht/pm/1 10970/6400848 # BMW # Explosion # FreiwilligeFeuerwehr # Invalidität # Transport # Transportnotfall # Unfall ",
-      "url": "https://freie-re.de/@blaulicht/117706043963295615",
-      "platform": "mastodon",
-      "author": "blaulicht@freie-re.de",
-      "published": "2026-11-30T15:14:56.000Z",
-      "date": "2026-11-30",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-074a33576552",
-      "text": "There are 708 days until the next theoretical Presidential Election and 782 days until the next optional Inauguration Day. Presidency/Regime progress: ████▒▒▒▒▒▒ 49% Until Next Inauguration : ████▒▒▒▒▒▒ 46% #protest Trump Action Tracker | Keeping...",
-      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:r73kjlwfdyge5x2laitip3pc/post/3n3jyujad5m2n",
-      "platform": "mastodon",
-      "author": "uspol.skyfleet.blue@bsky.brid.gy",
-      "published": "2026-11-30T15:03:04.780Z",
-      "date": "2026-11-30",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-86d7fe2df321",
-      "text": "The use of traveling is to regulate imagination by reality, and instead of thinking how things may be, to see them as they really are. -- Samuel Johnson (1775) ⬆ # Wisdom # Quotes # SamuelJohnson # Travel ⬇ # Photography # Panorama # Panopainting # Protest # MarchForOurLives # Florida",
-      "url": "https://c.im/@wisdom/117705986899907104",
-      "platform": "mastodon",
-      "author": "wisdom@c.im",
-      "published": "2026-11-30T15:00:25.000Z",
-      "date": "2026-11-30",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-031d45ffaabb",
-      "text": "Gütersloh (ots) - Steinhagen (FK) - Auf der Gütersloher Straße kam es in Höhe der Michaelisstraße am Montagmorgen (30.11., 08.12 Uhr) zu einem Verkehrsunfall. Nach bisherigem Erkenntnisstand befuhr ein 25-jähriger Linienbus-Fahrer die ... https://www. presseportal.de/blaulicht/pm/2 3127/6400825 # Bahn # Bahnunglück # Explosion # Fahrzeugführer # Invalidität # Steinhagen # Transport # Unfall # Verk",
-      "url": "https://freie-re.de/@blaulicht/117705966281797955",
-      "platform": "mastodon",
-      "author": "blaulicht@freie-re.de",
-      "published": "2026-11-30T14:55:10.000Z",
-      "date": "2026-11-30",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
       "id": "s-d464ab7a38c3",
       "text": "‼️🇵🇱Poland confirms \"Glory to UPA\" graffiti on monuments was left by Ukrainians on Russian orders (more) https://www. pravda.com.ua/eng/news/2026/11 /30/8065311/#Ukraine # Press # Kyiv # Odesa # Lviv # Kharkiv # Poland # Warsaw # Krakow # Vote2028 # Democrats # Kherson # Berlin # Brussels # USA # America # France # Germany # UK # US # PACE # CoE # Paris # London # Media # News # Headlines # NATO",
       "url": "https://mastodon.online/@SocraticEthics/117705937958337577",
@@ -1309,206 +1526,6 @@
         "country": "BE",
         "precision": "місто"
       },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-8792fb17a825",
-      "text": "Karlsburg (ots) - Wie bereits in der Erstmeldung berichtet (siehe Pressemitteilung unter https://www. presseportal.de/blaulicht/pm/1 08747/6400428 ) kam es heute Morgen zu einem Verkehrsunfall auf der B109 bei Karlsburg. Nach bisherigen Erkenntnissen ... https://www. presseportal.de/blaulicht/pm/1 08747/6400802 # B109 # DEKRA # Deutschland # Explosion # Fahrzeug # Lastkraftwagen # Personenkraftwag",
-      "url": "https://freie-re.de/@blaulicht/117705923086845675",
-      "platform": "mastodon",
-      "author": "blaulicht@freie-re.de",
-      "published": "2026-11-30T14:44:11.000Z",
-      "date": "2026-11-30",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-3ad8f0aec0b2",
-      "text": "Today in Labor History November 30, 1999: Thousands of activists, students, union members, environmentalists and others shut down the World Trade Organization (WTO) summit in Seattle. It was the first large-scale demonstration in the United States to protest “globalization” and the beginning of many similar protests. The WTO protest raised awareness of corporate greed while simultaneously promotin",
-      "url": "https://kolektiva.social/@MikeDunnAuthor/117705914040611990",
-      "platform": "mastodon",
-      "author": "MikeDunnAuthor@kolektiva.social",
-      "published": "2026-11-30T14:41:53.000Z",
-      "date": "2026-11-30",
-      "geocode": {
-        "lat": 39.526,
-        "lon": -99.143,
-        "place": "США",
-        "country": "US",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-6c05a89e8c6b",
-      "text": "CW: Occasional Foul Language. Always Political. TODAY: Everyone can participate in the Chris Van Hollen Nationwide Day of Action! The vote takes place tomorrow morning so act NOW! Swipe through the slides & click those links for details. # ChrisVanHollen # CVH # ChrisNotChuck Link: https:// bsky.app/profile/50501movement .bsky.social/post/3n3jxjtsvh22r ---------------------------- Reposted from 50",
-      "url": "https://hear-me.social/@alt50501/117705912706660454",
-      "platform": "mastodon",
-      "author": "alt50501@hear-me.social",
-      "published": "2026-11-30T14:41:33.000Z",
-      "date": "2026-11-30",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-201a02a70e47",
-      "text": "Dresden (ots) - Am vergangenen Samstag (28. November 2026) kam es im Rahmen der Anreise zum Heimspiel der SG Dynamo Dresden im Bahnhof Dresden-Neustadt zur Detonation eines pyrotechnischen Gegenstandes. Die Bundespolizei sucht nun nach Reisenden, ... https://www. presseportal.de/blaulicht/pm/7 4162/6400742 # Bahnhof # Bahnsteig # Bundespolizei # BundespolizeiSachsen # Detonation # Deutschland # Er",
-      "url": "https://freie-re.de/@blaulicht/117705773945402851",
-      "platform": "mastodon",
-      "author": "blaulicht@freie-re.de",
-      "published": "2026-11-30T14:06:16.000Z",
-      "date": "2026-11-30",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-3def072a305d",
-      "text": "The governments of Albania, Georgia, and other countries currently repressing democratic protest are using \"blocking the road\" as their excuse for tear gas, rubber bullets, beatings, arrests, etc But any cyclist, wheelchair user, or pedestrian can tell you that these governments do not give a single fuck about it when drivers block the road. Media reporters are not calling this out for the hypocri",
-      "url": "https://eldritch.cafe/@ml/117705607625182772",
-      "platform": "mastodon",
-      "author": "ml@eldritch.cafe",
-      "published": "2026-11-30T13:23:58.000Z",
-      "date": "2026-11-30",
-      "geocode": {
-        "lat": 41.142,
-        "lon": 20.05,
-        "place": "Албанія",
-        "country": "AL",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-f31825566452",
-      "text": "Day 184 of anti-corruption protest in Tirana, Albania 🔴 LIVE/ PROTESTA dhe aktualiteti politik Machine translated: LIVE/PROTESTS and political current events Briken Tuçi remains in a coma in the Trauma Hospital in Tirana. He was hit by the water cannon with no justification whatsoever. He fell and was knocked out. He has a worsening cranial hemotoma Albanian hospitals don't have a lot of equipmen",
-      "url": "https://eldritch.cafe/@ml/117705448996283999",
-      "platform": "mastodon",
-      "author": "ml@eldritch.cafe",
-      "published": "2026-11-30T12:43:37.000Z",
-      "date": "2026-11-30",
-      "geocode": {
-        "lat": 41.142,
-        "lon": 20.05,
-        "place": "Албанія",
-        "country": "AL",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-48e37467154d",
-      "text": "Nach einer Explosion vor einem Restaurant in Leverkusen fahndet die Polizei nach den Verantwortlichen. Verletzt wurde niemand. # WDR # Leverkusen # Polizei # Restaurant # Explosion # NRW Explosion vor Leverkusener Restaurant: Unbekannte zünden Pyrotechnik",
-      "url": "https://squeet.me/display/962c3e10-cbcd9e22-f78289f28957d76b",
-      "platform": "mastodon",
-      "author": "wdr@squeet.me",
-      "published": "2026-11-30T12:20:19.000Z",
-      "date": "2026-11-30",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-08eb463507c3",
-      "text": "Nach einer Explosion vor einem Restaurant in Leverkusen fahndet die Polizei nach den Verantwortlichen. Verletzt wurde niemand. # WDR # Leverkusen # Polizei # Restaurant # Explosion # NRW Explosion vor Leverkusener Restaurant: Unbekannte zünden Pyrotechnik",
-      "url": "https://squeet.me/display/962c3e10-0e5764e9-37b240625b762c24",
-      "platform": "mastodon",
-      "author": "wdr@squeet.me",
-      "published": "2026-11-30T11:45:48.000Z",
-      "date": "2026-11-30",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-d6d85ef061a6",
-      "text": "There are 708 days until the next theoretical Presidential Election and 782 days until the next optional Inauguration Day. Presidency/Regime progress: ████▒▒▒▒▒▒ 49% Until Next Inauguration : ████▒▒▒▒▒▒ 46% #protest Trump Action Tracker | Keeping...",
-      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:r73kjlwfdyge5x2laitip3pc/post/3n3jlhdhnel2j",
-      "platform": "mastodon",
-      "author": "uspol.skyfleet.blue@bsky.brid.gy",
-      "published": "2026-11-30T11:03:03.882Z",
-      "date": "2026-11-30",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-af63c3b8f6e1",
-      "text": "Gudensberg (ots) - Am Freitag kam es in Gudensberg gegen 23:00 Uhr zu einem Verkehrsunfall, zu dem die Polizei nun Zeugen sucht. Wie die Fahrerin eines Mercedes angab, sei sie aus der \"Besser Straße\" nach links in die Straße \"Freiheit\" abgebogen, ... https://www. presseportal.de/blaulicht/pm/4 4143/6400441 # Bahn # Bahnunglück # Explosion # Fahrzeugführer # Mercedes # Personenkraftwagen # Seat # T",
-      "url": "https://freie-re.de/@blaulicht/117705050255512522",
-      "platform": "mastodon",
-      "author": "blaulicht@freie-re.de",
-      "published": "2026-11-30T11:02:13.000Z",
-      "date": "2026-11-30",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-fca60f5329d9",
-      "text": "The master's tools will never dismantle the masters house or something # reddit # meta # resistance # protest # flock # deflock # flocksurveillance",
-      "url": "https://blazinghearth.org/@hearth/statuses/01M8NXZXS3J6S87T2TRPEGENMJ",
-      "platform": "mastodon",
-      "author": "hearth@blazinghearth.org",
-      "published": "2026-11-30T09:53:47.000Z",
-      "date": "2026-11-30",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-67282c117b48",
-      "text": "Altenburg (ots) - Altenburg. Am Sonntag (29.11.2026) wurde gegen 12:30 Uhr auf einem Weg zwischen zwei Gartenanlagen an der Spinozastraße ein Metallmülleimer durch eine Explosion zerstört. Dabei wurden auch zwei Zäune beschädigt. Der ... https://www. presseportal.de/blaulicht/pm/1 26720/6400236 # Explosion # LPIG # Mülleimer",
-      "url": "https://freie-re.de/@blaulicht/117704708159918165",
-      "platform": "mastodon",
-      "author": "blaulicht@freie-re.de",
-      "published": "2026-11-30T09:35:13.000Z",
-      "date": "2026-11-30",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-83f48638ee66",
-      "text": "There are 708 days until the next theoretical Presidential Election and 782 days until the next optional Inauguration Day. Presidency/Regime progress: ████▒▒▒▒▒▒ 49% Until Next Inauguration : ████▒▒▒▒▒▒ 46% #protest Trump Action Tracker | Keeping...",
-      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:r73kjlwfdyge5x2laitip3pc/post/3n3j62b642x2m",
-      "platform": "mastodon",
-      "author": "uspol.skyfleet.blue@bsky.brid.gy",
-      "published": "2026-11-30T07:03:06.620Z",
-      "date": "2026-11-30",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-902608a5c0d3",
-      "text": "📰 Blijdschap en verdriet in Spanje https:// nieuwsjunkies.nl/artikel/1YWj 🕢 07:35 | NOS Video 🔸 # Verkiezingen # Conservatief # Protest # Spanje # Verdriet",
-      "url": "https://mastodon.social/@NieuwsJunkies/117704013887635704",
-      "platform": "mastodon",
-      "author": "NieuwsJunkies",
-      "published": "2026-11-30T06:38:39.726Z",
-      "date": "2026-11-30",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-977b9b486755",
-      "text": "Hundreds of Tunisians rally in Sfax over cost of living, shrinking freedoms http:// newsfeed.facilit8.network/TWWd 4c # Tunisia # Sfax # CostOfLiving # CivilLiberties # Protest",
-      "url": "https://journa.host/@africa/117703967491940297",
-      "platform": "mastodon",
-      "author": "africa@journa.host",
-      "published": "2026-11-30T06:26:51.000Z",
-      "date": "2026-11-30",
-      "geocode": {
-        "lat": 34.12,
-        "lon": 9.548,
-        "place": "Туніс",
-        "country": "TN",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-37b71daf0cf5",
-      "text": "There are 708 days until the next theoretical Presidential Election and 782 days until the next optional Inauguration Day. Presidency/Regime progress: ████▒▒▒▒▒▒ 49% Until Next Inauguration : ████▒▒▒▒▒▒ 46% #protest Trump Action Tracker | Keeping...",
-      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:r73kjlwfdyge5x2laitip3pc/post/3n3iqmzoo6j2t",
-      "platform": "mastodon",
-      "author": "uspol.skyfleet.blue@bsky.brid.gy",
-      "published": "2026-11-30T03:03:03.927Z",
-      "date": "2026-11-30",
-      "geocode": null,
       "confidence": "неперевірений сигнал"
     },
     {
@@ -1552,23 +1569,6 @@
       "platform": "mastodon",
       "author": "SocraticEthics@mastodon.online",
       "published": "2026-11-26T17:17:25.000Z",
-      "date": "2026-11-26",
-      "geocode": {
-        "lat": 50.8503,
-        "lon": 4.3517,
-        "place": "Брюссель",
-        "country": "BE",
-        "precision": "місто"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-d0ebebd8a752",
-      "text": "⚠️⛔️NATO proves a feckless group of European cowards as Rutte rejects Poland’s proposal to shoot down Russian missiles over Ukraine to safeguard Poles (more) https:// english.nv.ua/nation/nato-reje cts-poland-s-ukraine-air-defense-plan-50662640.html # Ukraine # Press # Kyiv # Odesa # Lviv # Kharkiv # Kherson # Berlin # Brussels # Poland # Krakow # Warsaw # USA # America # France # Germany # UK # U",
-      "url": "https://mastodon.online/@SocraticEthics/117683692853359333",
-      "platform": "mastodon",
-      "author": "SocraticEthics@mastodon.online",
-      "published": "2026-11-26T16:30:45.000Z",
       "date": "2026-11-26",
       "geocode": {
         "lat": 50.8503,
