@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T02:57:49.127Z",
+  "generatedAt": "2026-12-05T12:02:34.022Z",
   "windowDays": 7,
   "note": "Неофіційні сигнали з публічних сторінок. Кожен запис має мітку «неперевірений сигнал». Текст — уривок джерела, не переказ.",
   "sources": [
@@ -7,7 +7,7 @@
       "name": "Telegram @suspilnenews",
       "platform": "telegram",
       "ok": true,
-      "received": 3,
+      "received": 1,
       "error": null
     },
     {
@@ -126,14 +126,14 @@
       "name": "Telegram @radiosvoboda",
       "platform": "telegram",
       "ok": true,
-      "received": 2,
+      "received": 1,
       "error": null
     },
     {
       "name": "Telegram @wartranslated",
       "platform": "telegram",
       "ok": true,
-      "received": 4,
+      "received": 2,
       "error": null
     },
     {
@@ -196,7 +196,7 @@
       "name": "Mastodon #ukraine",
       "platform": "mastodon",
       "ok": true,
-      "received": 15,
+      "received": 7,
       "error": null
     },
     {
@@ -237,12 +237,63 @@
   ],
   "items": [
     {
-      "id": "s-4fec99cf7c36",
-      "text": "🔴 Drone Swarm Attack - Multiple Vectors | 9/10 🇺🇦 🇷🇺 Massive Russian drone attack on Ukraine - 8+ simultaneous attack vectors Russian attack drones simultaneously targeting multiple regions: Kyiv region (Ivankiv, Vasylkiv), Cherkasy (Kaniv), Rivne (Kostopil, Rafalivka), Poltava (Khorol), Dnipropetrovsk (Samar, Vasylkivka), Mykolaiv. Active air defense response. # OSINT # NewsGroup # Ukraine #",
-      "url": "https://social.vir.group/@analytics/117731437237771934",
+      "id": "s-e83eb423d1f0",
+      "text": "📰 Enemy attacked three districts in Zhytomyr region: man was killed and children were injured. PHOTOS 🔗 https:// censor.net/en/news/4037182/ene my-attacked-three-districts-in-zhytomyr-region-man-was-killed-and-children-were-injured # News # RussianInvasion # RussianWar # Ukraine",
+      "url": "https://masto.ai/@ukraine/117733562190581315",
       "platform": "mastodon",
-      "author": "analytics@social.vir.group",
-      "published": "2026-12-05T02:52:46.000Z",
+      "author": "ukraine@masto.ai",
+      "published": "2026-12-05T11:53:11.000Z",
+      "date": "2026-12-05",
+      "geocode": {
+        "lat": 49.16,
+        "lon": 31.253,
+        "place": "Україна",
+        "country": "UA",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-8a9d2ba9e6aa",
+      "text": "📰 National Guard soldiers from 21st Brigade rescued two seriously wounded soldiers following attack by enemy FPV drone in Pokrovsk direction. VIDEO 🔗 https:// censor.net/en/news/4037198/nat ional-guard-soldiers-from-21st-brigade-rescued-two-seriously-wounded-soldiers-following-attack # News # RussianInvasion # RussianWar # Ukraine",
+      "url": "https://masto.ai/@ukraine/117733549264215002",
+      "platform": "mastodon",
+      "author": "ukraine@masto.ai",
+      "published": "2026-12-05T11:49:53.000Z",
+      "date": "2026-12-05",
+      "geocode": {
+        "lat": 49.16,
+        "lon": 31.253,
+        "place": "Україна",
+        "country": "UA",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-6934c2ea719a",
+      "text": "Kaniv Hydropower Plant among main targets of Russian attack – Koretsky #Ukraine Kaniv Hydropower Plant among m...",
+      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:yx2nfpytmmze4fau2qxw2c5a/post/7qhgof7ax7sfa",
+      "platform": "mastodon",
+      "author": "amplifyukraine.eu@bsky.brid.gy",
+      "published": "2026-12-05T11:48:58.304Z",
+      "date": "2026-12-05",
+      "geocode": {
+        "lat": 49.16,
+        "lon": 31.253,
+        "place": "Україна",
+        "country": "UA",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-8f7c1f9c0690",
+      "text": "Primo piano ANSA - ANSA.it: Ue: 'Attacchi sistematici russi sui civili in Ucraina possibili crimini di guerra' Kiev: 'Almeno 2 morti e 17 feriti nei raid notturni russi sulla capitale' EU: ‘Systematic Russian attacks on civilians in Ukraine could be war crimes’ Kyiv: ‘At least 2 dead and 17 injured in Russian nighttime raids on the capital’ # Russian # Ukraine https://www. ansa.it/sito/notizie/mon",
+      "url": "https://mastodon.ozioso.online/@ItalianNews/117733514581663640",
+      "platform": "mastodon",
+      "author": "ItalianNews@mastodon.ozioso.online",
+      "published": "2026-12-05T11:41:04.000Z",
       "date": "2026-12-05",
       "geocode": {
         "lat": 50.4501,
@@ -254,54 +305,188 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-e2dcc7fafd60",
-      "text": "🔴 Ballistic Missile Strike | 10/10 🇺🇦 🇷🇺 Russian Iskander-M ballistic missile strikes Kyiv's Darnytskyi district Russian Iskander-M ballistic missile confirmed striking Kyiv's Darnytskyi district with loud explosions. Active air alert ongoing. # OSINT # NewsGroup # Ukraine # Kyiv # BalisticMissile # Iskander",
-      "url": "https://social.vir.group/@analytics/117731437151262790",
+      "id": "s-3a36640c2556",
+      "text": "Should Europe be Militarily Independent from The US? - December Q&A @ realjakebroe.bsky.social 47:10 https://www. youtube.com/watch?v=6ariqKPps3c - Can Democrats force Trump to use different negotiators? - Should Ukraine strike data centers in Russia before French elections? - Why does NATO never respond when Russian missiles and drones attack NATO territory? 🇺🇸 🇺🇦 # JakeBroe is a US Air Force",
+      "url": "https://mstdn.social/@MarvinTheMartian/117733513780382874",
       "platform": "mastodon",
-      "author": "analytics@social.vir.group",
-      "published": "2026-12-05T02:52:45.000Z",
+      "author": "MarvinTheMartian@mstdn.social",
+      "published": "2026-12-05T11:40:52.000Z",
       "date": "2026-12-05",
       "geocode": {
-        "lat": 50.4501,
-        "lon": 30.5234,
-        "place": "Київ",
+        "lat": 49.16,
+        "lon": 31.253,
+        "place": "Україна",
         "country": "UA",
-        "precision": "місто"
+        "precision": "країна"
       },
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-c66f76d19a91",
-      "text": "🔴 Drone Swarm Alert | 9/10 🇺🇦 🇷🇺 Massive Russian attack drone swarm targeting Ukraine - multiple attack vectors Multiple Russian attack drones detected on coordinated approach vectors toward Chernihiv, Zhytomyr, Kyiv, Cherkasy, Poltava, Dnipropetrovsk, Mykolaiv, and Odesa regions. Total: 20+ drones in synchronized attack pattern. Time: 2026-12-05 02:30 UTC. # OSINT # NewsGroup # Ukraine # Dro",
-      "url": "https://social.vir.group/@analytics/117731351429174787",
+      "id": "s-9d2746dae09b",
+      "text": "У Полтаві чутно вибухи, повідомляють кореспонденти Суспільного. UPD// У Полтаві російський дрон влучив по обʼєкту інфраструктури, повідомили в ОВА.",
+      "url": "https://t.me/suspilnenews/80495",
+      "platform": "telegram",
+      "author": "СУСПІЛЬНЕ НОВИНИ",
+      "published": "2026-12-05T11:17:20.000Z",
+      "date": "2026-12-05",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-dd677b3d9312",
+      "text": "There are 703 days until the next theoretical Presidential Election and 777 days until the next optional Inauguration Day. Presidency/Regime progress: ████▒▒▒▒▒▒ 49% Until Next Inauguration : ████▒▒▒▒▒▒ 46% #protest Trump Action Tracker | Keeping...",
+      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:r73kjlwfdyge5x2laitip3pc/post/3n3w5rtuivg2d",
       "platform": "mastodon",
-      "author": "analytics@social.vir.group",
-      "published": "2026-12-05T02:30:57.000Z",
+      "author": "uspol.skyfleet.blue@bsky.brid.gy",
+      "published": "2026-12-05T11:03:00.837Z",
+      "date": "2026-12-05",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-72640b4dada3",
+      "text": "Russian attacks cause power outages in several Ukrainian regions Russian attacks have left some consumers without power in several oblasts on the morning of 5 December, while hourly power outage schedules are in effect in most regions. Source: Ukraine's Ministry of Energy on Telegram Quote: \"The enemy continues to deliberately strike the energy infrastructure\". Details: Power outages have been rec",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/05/8066182/",
+      "platform": "mastodon",
+      "author": "pravda_english@rss.anyfeed.cc",
+      "published": "2026-12-05T10:20:00.000Z",
       "date": "2026-12-05",
       "geocode": {
-        "lat": 46.4825,
-        "lon": 30.7233,
-        "place": "Одеса",
+        "lat": 49.16,
+        "lon": 31.253,
+        "place": "Україна",
         "country": "UA",
-        "precision": "місто"
+        "precision": "країна"
       },
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-61c1fc47538a",
-      "text": "🔴 Air Strike | 10/10 🇺🇦 🇷🇺 Russian ballistic missile strikes Kyiv - loud explosions recorded Video footage captures the moment a Russian ballistic missile struck Kyiv, followed by loud explosions. Strike time: 2026-12-05 02:30 UTC (per Telegram reports). # OSINT # NewsGroup # Ukraine # Kyiv # AirStrike # BallisticMissile",
-      "url": "https://social.vir.group/@analytics/117731351353849453",
-      "platform": "mastodon",
-      "author": "analytics@social.vir.group",
-      "published": "2026-12-05T02:30:56.000Z",
+      "id": "s-4fb92d9e6b59",
+      "text": "⚡ ⚡ Результати ураження цехів заводу ім. Свердлова та 53 арсеналу ГРАУ Генеральний штаб уточнив результати ураження двох ключових підприємств російського ВПК у Нижньогородській області рф, по яких Сили оборони України працювали 4 грудня. Завод імені Я. М. Свердлова у Дзержинську — один із найбільших в росії виробників вибухових речовин для бойових частин засобів ураження. Підприємство споряджає пр",
+      "url": "https://t.me/GeneralStaffZSU/43086",
+      "platform": "telegram",
+      "author": "Генеральний штаб ЗСУ",
+      "published": "2026-12-05T10:11:27.000Z",
       "date": "2026-12-05",
       "geocode": {
-        "lat": 50.4501,
-        "lon": 30.5234,
-        "place": "Київ",
+        "lat": 49.16,
+        "lon": 31.253,
+        "place": "Україна",
         "country": "UA",
-        "precision": "місто"
+        "precision": "країна"
       },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-080883410ff0",
+      "text": "Putin has approved a new strategy for developing Russia's Arctic zone until 2050. It requires Arctic regional authorities to keep the local economy ready for mobilization. That means the regions must be able to supply the state and the population during a war and prepare to defend the country against a possible armed attack.",
+      "url": "https://t.me/wartranslated/20824",
+      "platform": "telegram",
+      "author": "WarTranslated",
+      "published": "2026-12-05T09:49:34.000Z",
+      "date": "2026-12-05",
+      "geocode": {
+        "lat": 61.699,
+        "lon": 99.728,
+        "place": "Росія",
+        "country": "RU",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-f31ec2122397",
+      "text": "Academic publishing giant Springer Nature cuts ties with 170 Russian journals Springer Nature, one of the world's largest academic publishers, is to stop distributing around 170 journals linked to Russian research institutions and universities. Source: Andrii Butenko , Ukraine's Education and Science Minister Details: The decision cuts off a major channel Russia has used to promote its political n",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/05/8066173/",
+      "platform": "mastodon",
+      "author": "pravda_english@rss.anyfeed.cc",
+      "published": "2026-12-05T09:03:00.000Z",
+      "date": "2026-12-05",
+      "geocode": {
+        "lat": 49.16,
+        "lon": 31.253,
+        "place": "Україна",
+        "country": "UA",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-b20a6f35fda4",
+      "text": "Australians say \"stop the slop\": A large protest earlier today in Parramatta called for a moratorium on new AI data centres. Around 2000 people marched past Parra Town Hall to the NSW Planning Department offices in Parra Square to say no to vulture tech. @fuck_ai@lemmy.world #AI #GenAI #fuckAI #socialism #capitalism #environment #protest #protests #politics #political #news #Parramatta #auspol #ns",
+      "url": "https://pixelfed.social/p/ajsadauskas/1034730829565412464",
+      "platform": "mastodon",
+      "author": "ajsadauskas@pixelfed.social",
+      "published": "2026-12-05T07:30:54.000Z",
+      "date": "2026-12-05",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-88da2cf92d8c",
+      "text": "Wie zermürbt man Protest, ohne hässliche Bilder zu produzieren? Das Bundeswirtschaftsministerium lieferte am 21. Juni die Blaupause. Erst wurde behauptet, es sei gar keine Besetzung, man dulde den Protest lediglich. Wer einer Aktion den Charakter abspricht, nimmt ihr den Nachrichtenwert. Dann wurde das Gebäude verschlossen. Keine Toilette, keine Essensspenden. Behinderten Menschen und ihren Assist",
+      "url": "https://digitalcourage.social/@Lancker/117732503560224214",
+      "platform": "mastodon",
+      "author": "Lancker@digitalcourage.social",
+      "published": "2026-12-05T07:23:57.000Z",
+      "date": "2026-12-05",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-ae1ac1dd5e69",
+      "text": "There are 703 days until the next theoretical Presidential Election and 777 days until the next optional Inauguration Day. Presidency/Regime progress: ████▒▒▒▒▒▒ 49% Until Next Inauguration : ████▒▒▒▒▒▒ 46% #protest Trump Action Tracker | Keeping...",
+      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:r73kjlwfdyge5x2laitip3pc/post/3n3vqeos3te2v",
+      "platform": "mastodon",
+      "author": "uspol.skyfleet.blue@bsky.brid.gy",
+      "published": "2026-12-05T07:03:00.664Z",
+      "date": "2026-12-05",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-b64c953b8be3",
+      "text": "Man in critical condition after ICE fascists shot him for running away (San Antonio, TX, 12.04/2026) Video Source https:// reddit.com/comments/1yd5jwg Article https://www. theguardian.com/us-news/2026/d ec/04/ice-shooting-texas # ice # iceout # eyesonice # resistance # resist # usa # politics # authoritarianism # fascism # protest # civildisobedience # USAFascistShitShow # icestapo # policestate #",
+      "url": "https://social.linux.pizza/@CubitOom/117732229576365501",
+      "platform": "mastodon",
+      "author": "CubitOom@social.linux.pizza",
+      "published": "2026-12-05T06:14:16.000Z",
+      "date": "2026-12-05",
+      "geocode": {
+        "lat": 39.526,
+        "lon": -99.143,
+        "place": "США",
+        "country": "US",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-09074f294f17",
+      "text": "RE: https:// masto.nyc/@GetMisch/1167801713 32540097 Jesse Welles' \"United Health\" [link, 1:26] Two years ago today, Luigi allegedly shot the # UnitedHealth CEO in NYC. Jesse wrote a song about it one year later. (My version's gonna be 3:30 w more refrains to sing along) \"There ain't no 'us' in the private trust, There's hardly humans in humanity.\" # DeathSquads # USA # insurance # bankruptcy # pr",
+      "url": "https://masto.nyc/@GetMisch/117731574688543599",
+      "platform": "mastodon",
+      "author": "GetMisch@masto.nyc",
+      "published": "2026-12-05T03:27:44.000Z",
+      "date": "2026-12-05",
+      "geocode": {
+        "lat": 39.526,
+        "lon": -99.143,
+        "place": "США",
+        "country": "US",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-ffb00d97496a",
+      "text": "There are 703 days until the next theoretical Presidential Election and 777 days until the next optional Inauguration Day. Presidency/Regime progress: ████▒▒▒▒▒▒ 49% Until Next Inauguration : ████▒▒▒▒▒▒ 46% #protest Trump Action Tracker | Keeping...",
+      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:r73kjlwfdyge5x2laitip3pc/post/3n3vcxkl5os2q",
+      "platform": "mastodon",
+      "author": "uspol.skyfleet.blue@bsky.brid.gy",
+      "published": "2026-12-05T03:03:01.391Z",
+      "date": "2026-12-05",
+      "geocode": null,
       "confidence": "неперевірений сигнал"
     },
     {
@@ -316,74 +501,6 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-c0a929434d4c",
-      "text": "KYIV INDEPENDENT: Russian drone hits central Kyiv, injuring 4 https:// kyivindependent.com/russian-dr one-hits-central-kyiv-casualties-reported/ A 15-year-old boy is hospitalized and in serious condition after being injured in the attack. The drone strike also lightly damaged a government building and the main office of the news outlet Suspilne. # Ukraine",
-      "url": "https://mstdn.social/@ukrdef/117731309040245634",
-      "platform": "mastodon",
-      "author": "ukrdef@mstdn.social",
-      "published": "2026-12-05T02:20:10.000Z",
-      "date": "2026-12-05",
-      "geocode": {
-        "lat": 50.4501,
-        "lon": 30.5234,
-        "place": "Київ",
-        "country": "UA",
-        "precision": "місто"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-7a566348d6e3",
-      "text": "🔴 Drone Swarm Alert | 9/10 🇺🇦 🇷🇺 Massive Russian kamikaze drone attack on northern and central Ukraine regions Russian kamikaze drones simultaneously targeted Chernihiv region (Slavutych, Berestin, Lozova), Kyiv region (Chornobyl), Zhytomyr region (Zvyahel), Poltava region (Novi Sanzhary, Semenivka), Dnipropetrovsk region (Yuriivka, Magdalynivka, Kamʼyanske). Attack spans critical infrastruct",
-      "url": "https://social.vir.group/@analytics/117731265667806661",
-      "platform": "mastodon",
-      "author": "analytics@social.vir.group",
-      "published": "2026-12-05T02:09:08.000Z",
-      "date": "2026-12-05",
-      "geocode": {
-        "lat": 50.4501,
-        "lon": 30.5234,
-        "place": "Київ",
-        "country": "UA",
-        "precision": "місто"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-c9ab127a639c",
-      "text": "🔴 Missile Strike | 10/10 🇺🇦 🇷🇺 Massive Russian ballistic missile strike on Kyiv Russian armed forces launched a wave of at least eight ballistic missiles at Kyiv within minutes. Explosions were heard in the city. Three of the eight missiles were reportedly fitted with cluster warheads. Preliminary reports suggest most missiles targeted bridges across the Dnipro River. # OSINT # NewsGroup # Uk",
-      "url": "https://social.vir.group/@analytics/117731265510238662",
-      "platform": "mastodon",
-      "author": "analytics@social.vir.group",
-      "published": "2026-12-05T02:09:06.000Z",
-      "date": "2026-12-05",
-      "geocode": {
-        "lat": 48.4647,
-        "lon": 35.0462,
-        "place": "Дніпро",
-        "country": "UA",
-        "precision": "місто"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-7391f9a69438",
-      "text": "📰 BREAKING: Russian strikes killed at least eight people in Ukraine on Thursday, the third day of heavy attacks on Kyiv — including a strike on a shopping centre that killed four. A day earlier, 24 people were killed and Germany's embassy in Kyiv was damaged. # BreakingNews # Ukraine # Kyiv # Russia https://www. arabnews.com/world/russia-atta cks-kyiv-as-diplomatic-hostilities-intensify-3015161",
-      "url": "https://mastodon.social/@nomi78/117731229292499504",
-      "platform": "mastodon",
-      "author": "nomi78",
-      "published": "2026-12-05T01:59:53.844Z",
-      "date": "2026-12-05",
-      "geocode": {
-        "lat": 50.4501,
-        "lon": 30.5234,
-        "place": "Київ",
-        "country": "UA",
-        "precision": "місто"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
       "id": "s-ae21c0b17ca4",
       "text": "Украинские СМИ сообщили о взрывах в Киеве 🔹 Подписаться / Мы в \"Максе\"",
       "url": "https://t.me/rian_ru/351016",
@@ -395,138 +512,19 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-1db1cf13de02",
-      "text": "🤬 Уже 6 ракет было запущено по столице – летят еще две Предварительно, целью стал левый берег. Местные каналы сообщают о сильных взрывах. UPD (03:49): всего 9 ракет упали в районе Киева. Угроза сохраняется. UPD: мониторы пишут о возможной новой волне ближе к утру 😢 #Ukraine #News #UkraineWar",
-      "url": "https://tg.anyfeed.cc/post/uniannet-208946",
+      "id": "s-1c4daac59462",
+      "text": "This means forcing the cowardly TUC to act, and to call a general strike to kick out this pro-bosses Burnham government and establish a Workers ... THE NHS could face the loss of 100,000 jobs as a consequence of Labour government-imposed cuts and restructuring. It is an alarming figure. At the time, even NHS campaigners questioned whether the scale of the threat had been overstated. # britain # bu",
+      "url": "https://libranet.de/display/0b6b25a8-52fcd297-886cc4d9ada7487e",
       "platform": "mastodon",
-      "author": "uniannet@tg.anyfeed.cc",
-      "published": "2026-12-05T01:47:40.000Z",
+      "author": "strike@libranet.de",
+      "published": "2026-12-05T01:35:26.000Z",
       "date": "2026-12-05",
       "geocode": {
-        "lat": 49.16,
-        "lon": 31.253,
-        "place": "Україна",
-        "country": "UA",
+        "lat": 53.938,
+        "lon": -2.507,
+        "place": "Велика Британія",
+        "country": "GB",
         "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-b311192e3307",
-      "text": "🔴 Drone Swarm Attack - Multiple Regions | 9/10 🇺🇦 Massive Drone Attack Across Ukraine - 8+ Regions Under Fire Reactive drones en route to Chernihiv (Snovsk, Chemer), Kyiv (Sukholuchchia, Piskivka, Dymer), Zhytomyr (Narodychi, Korosten, Malyn), Cherkasy (Kaniv, Cherkasy), Dnipropetrovsk (Yuriivka, Pereshchepyne), Zaporizhzhia (Zaporizhzhia, Vilnyansky). Ballistic threat also active. # OSINT # Ne",
-      "url": "https://social.vir.group/@analytics/117731180052489250",
-      "platform": "mastodon",
-      "author": "analytics@social.vir.group",
-      "published": "2026-12-05T01:47:22.000Z",
-      "date": "2026-12-05",
-      "geocode": {
-        "lat": 50.4501,
-        "lon": 30.5234,
-        "place": "Київ",
-        "country": "UA",
-        "precision": "місто"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-969e462c7fc4",
-      "text": "Росія атакує Київ ракетами: пролунали вибухи У Києві та деяких регіонах України у ніч на 5 грудня оголосили повітряну тривогу. Згодом в столиці пролунали вибухи. Джерело: Повітряні сили , мапа повітряних тривог, КМВА Дослівно ПС: \"Загроза застосування балістичного озброєння\". Деталі: Місцева влада закликала мешканців пройти в укриття. Згодом у ПС повідомили про ракети в напрямку столиці. У місті п",
-      "url": "https://www.pravda.com.ua/news/2026/12/05/8066149/",
-      "platform": "mastodon",
-      "author": "ukrpravda@rss.anyfeed.cc",
-      "published": "2026-12-05T01:46:00.000Z",
-      "date": "2026-12-05",
-      "geocode": {
-        "lat": 50.4501,
-        "lon": 30.5234,
-        "place": "Київ",
-        "country": "UA",
-        "precision": "місто"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-f3237ffeaff9",
-      "text": "UPD // У столиці пролунали повторні вибухи. У Києві пролунав вибух, повідомляють кореспонденти Суспільного.",
-      "url": "https://t.me/suspilnenews/80466",
-      "platform": "telegram",
-      "author": "СУСПІЛЬНЕ НОВИНИ",
-      "published": "2026-12-05T01:45:20.000Z",
-      "date": "2026-12-05",
-      "geocode": {
-        "lat": 50.4501,
-        "lon": 30.5234,
-        "place": "Київ",
-        "country": "UA",
-        "precision": "місто"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-db6626b35fcb",
-      "text": "UPD // У столиці пролунали повторні вибухи. У Києві пролунав вибух, повідомляють кореспонденти Суспільного. #Ukraine #Україна #News #Новини",
-      "url": "https://tg.anyfeed.cc/post/suspilnenews-80466",
-      "platform": "mastodon",
-      "author": "suspilnenews@tg.anyfeed.cc",
-      "published": "2026-12-05T01:45:20.000Z",
-      "date": "2026-12-05",
-      "geocode": {
-        "lat": 50.4501,
-        "lon": 30.5234,
-        "place": "Київ",
-        "country": "UA",
-        "precision": "місто"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-b1486882cb88",
-      "text": "Attempted assassination of Kyiv prosecutor's office official foiled, suspect detained The Security Service of Ukraine (SBU) and the National Police have foiled an assassination attempt targeting a senior official of the Kyiv City Prosecutor's Office. A suspect accused of preparing a terrorist attack has been detained. ukrinform.net/rubric-crime/4191753-attempted-assassination-of-kyiv-prosecutors-o",
-      "url": "https://www.ukrinform.net/rubric-crime/4191753-attempted-assassination-of-kyiv-prosecutors-office-official-foiled-suspect-detained.html",
-      "platform": "mastodon",
-      "author": "Ukrinform@rss.anyfeed.cc",
-      "published": "2026-12-05T01:38:00.000Z",
-      "date": "2026-12-05",
-      "geocode": {
-        "lat": 50.4501,
-        "lon": 30.5234,
-        "place": "Київ",
-        "country": "UA",
-        "precision": "місто"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-2c746e8fc121",
-      "text": "У Києві знешкодили бойову частину російського дрона вагою майже 90 кілограмів У Деснянському районі Києва поліцейські вибухотехніки знешкодили бойову частину російського безпілотника вагою близько 90 кілограмів. ukrinform.ua/rubric-regions/4191879-u-kievi-zneskodili-bojovu-castinu-rosijskogo-drona-vagou-majze-90-kilogramiv.html #Ukraine #Україна #News #Новини",
-      "url": "https://www.ukrinform.ua/rubric-regions/4191879-u-kievi-zneskodili-bojovu-castinu-rosijskogo-drona-vagou-majze-90-kilogramiv.html",
-      "platform": "mastodon",
-      "author": "ukrinform_ua@rss.anyfeed.cc",
-      "published": "2026-12-05T01:35:00.000Z",
-      "date": "2026-12-05",
-      "geocode": {
-        "lat": 50.4501,
-        "lon": 30.5234,
-        "place": "Київ",
-        "country": "UA",
-        "precision": "місто"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-55196f8bfc1e",
-      "text": "🔴 Air Alert - Drone Attack | 9/10 🇺🇦 Mass Russian Kamikaze Drone Attack on Ukraine - Air Alerts Across 6 Regions Russian kamikaze drones en route to Chernihiv region (Horodnia, Slavutych), Kyiv region (Chornobyl, Krasiatychі, Yahotyn), Poltava region (Pyryatin), Cherkasy region (Kaniv, Korsun-Shevchenkivskyi), Kirovohrad region (Smoline), Dnipropetrovsk region. Attack in progress. Active air al",
-      "url": "https://social.vir.group/@analytics/117731095162963046",
-      "platform": "mastodon",
-      "author": "analytics@social.vir.group",
-      "published": "2026-12-05T01:25:47.000Z",
-      "date": "2026-12-05",
-      "geocode": {
-        "lat": 50.4501,
-        "lon": 30.5234,
-        "place": "Київ",
-        "country": "UA",
-        "precision": "місто"
       },
       "confidence": "неперевірений сигнал"
     },
@@ -666,23 +664,6 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-8c54d3957ba5",
-      "text": "Вибухи у Києві, повідомляють наші кореспонденти.",
-      "url": "https://t.me/suspilnenews/80452",
-      "platform": "telegram",
-      "author": "СУСПІЛЬНЕ НОВИНИ",
-      "published": "2026-12-04T19:47:46.000Z",
-      "date": "2026-12-04",
-      "geocode": {
-        "lat": 50.4501,
-        "lon": 30.5234,
-        "place": "Київ",
-        "country": "UA",
-        "precision": "місто"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
       "id": "s-19e8cfb6e5ff",
       "text": "Infinity Knives x Brian Ennals \"AMDIA\" [music video] # ice # iceout # eyesonice # resistance # resist # usa # politics # authoritarianism # fascism # protest # civildisobedience # USAFascistShitShow # icestapo # policestate # paramilitary # policemilitarization # federalinvasion # abolishice # abolishdhs # abolishhsi # abolishero # abolishcbp # NoConcentrationCamps # racialprofiling # defendimmigr",
       "url": "https://social.linux.pizza/@CubitOom/117729679375984858",
@@ -708,23 +689,6 @@
       "published": "2026-12-04T19:24:04.000Z",
       "date": "2026-12-04",
       "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-270b6deb6e68",
-      "text": "Знову вибухи у Києві, інформують наші кореспонденти. У місті оголошена ракетна небезпека.",
-      "url": "https://t.me/suspilnenews/80449",
-      "platform": "telegram",
-      "author": "СУСПІЛЬНЕ НОВИНИ",
-      "published": "2026-12-04T19:22:28.000Z",
-      "date": "2026-12-04",
-      "geocode": {
-        "lat": 50.4501,
-        "lon": 30.5234,
-        "place": "Київ",
-        "country": "UA",
-        "precision": "місто"
-      },
       "confidence": "неперевірений сигнал"
     },
     {
@@ -795,17 +759,6 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-333759e650c5",
-      "text": "Three-story residential building partly collapsed in Ryazan Oblast after a series of explosions overnight on December 1, 13 km from Dyagilevo airbase, home of Russian strategic aviation. Locals say a military plane may have crashed. Propagandist Fighterbomber wrote about some \"emergency\" that day.",
-      "url": "https://t.me/wartranslated/20808",
-      "platform": "telegram",
-      "author": "WarTranslated",
-      "published": "2026-12-04T18:18:22.000Z",
-      "date": "2026-12-04",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
       "id": "s-504b6d500c08",
       "text": "Abdul El-Sayed: When an armed paramilitary force can intimidate, detain, and operate without accountability, everyone’s freedom is at risk. Video Source https:// reddit.com/comments/1yc7kys # ice # iceout # eyesonice # resistance # resist # usa # politics # authoritarianism # fascism # protest # civildisobedience # USAFascistShitShow # icestapo # policestate # paramilitary # policemilitarization #",
       "url": "https://social.linux.pizza/@CubitOom/117729379002809822",
@@ -854,17 +807,6 @@
         "country": "AL",
         "precision": "країна"
       },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-9aec050ce3ea",
-      "text": "Скандал со \"стенограммой\" о блокаде Калининграда. Взрыв в ядерном центре Сарова. Визы в ЕС для россиян. Также в выпуске: 🔸 в Киеве двухдневный траур по жертвам атак. Миссия ООН по правам человека назвала последние атаки России одними из самых интенсивных 🔸 ядерный центр в Сарове сообщил об инциденте с жертвами среди персонала 🔸 от восьми до девяти с половиной лет колонии. В Оренбурге вынесли пр",
-      "url": "https://t.me/radiosvoboda/107817",
-      "platform": "telegram",
-      "author": "Radio Svoboda",
-      "published": "2026-12-04T17:23:01.000Z",
-      "date": "2026-12-04",
-      "geocode": null,
       "confidence": "неперевірений сигнал"
     },
     {
@@ -1135,17 +1077,6 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-6248e219466a",
-      "text": "A judge ordered the release of Eva Yi Xie, a Princeton neuroscience PhD student presenting at a conference, who was apprehended by ICE at DCA on Nov 19. @brody_lab https://www. washingtonpost.com/dc-md-va/20 26/12/03/princeton-student-released-ice-custody/ # resist # protest # ICE # immigration # overreach # fascism # authoritarianism # detention # news",
-      "url": "https://mastodon.well.com/@kjcole/117728310416805418",
-      "platform": "mastodon",
-      "author": "kjcole@well.com",
-      "published": "2026-12-04T13:37:35.000Z",
-      "date": "2026-12-04",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
       "id": "s-348ac7038fcb",
       "text": "Mödlareuth-Gerbersreuth (ots) - Gestern gegen 12 Uhr befuhr ein 24-jähriger Autofahrer die Kreisstraße 310 von Mödlareuth kommend in Richtung Gerbersreuth. Im Bereich einer Rechtskurve kam er aus bislang ungeklärter Ursache nach links von der ... https://www. presseportal.de/blaulicht/pm/1 26724/6404089 # Autofahrer # Explosion # Fahrzeug # Invalidität # LPI # Transport # Verkehrsbericht # Verkehr",
       "url": "https://freie-re.de/@blaulicht/117728302719332288",
@@ -1154,84 +1085,6 @@
       "published": "2026-12-04T13:35:37.000Z",
       "date": "2026-12-04",
       "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-aee2214494f5",
-      "text": "STUDENT DETAINED AT DCA RELEASED FROM ICE DETENTION A judge ordered the release of a Princeton neuroscience PhD student who was apprehended by ICE at DCA on November 19. Eva Yi Xie spent the past two weeks in a detention center in Southern Virginia awaiting her hearing. The judge ruled her detention unlawful, siding with her lawyers’ argument that ICE officials arrested her without a proper warran",
-      "url": "https://mastodon.social/@ubuntourist/117728265067456415",
-      "platform": "mastodon",
-      "author": "ubuntourist",
-      "published": "2026-12-04T13:26:03.363Z",
-      "date": "2026-12-04",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-04c969305a73",
-      "text": "Poland's military command warns NATO lacks the air defense to protect against Russia. The head of the General Staff says surface-to-air missiles, counter-drone systems, monitoring aircraft and sensors are not enough to successfully repel deliberate and accidental Russian attacks. Meanwhile, Trump believes Poland and Ukraine should decide for themselves whether to shoot down Russian missiles and dr",
-      "url": "https://t.me/wartranslated/20803",
-      "platform": "telegram",
-      "author": "WarTranslated",
-      "published": "2026-12-04T13:23:12.000Z",
-      "date": "2026-12-04",
-      "geocode": {
-        "lat": 49.16,
-        "lon": 31.253,
-        "place": "Україна",
-        "country": "UA",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-d91c41cc52cc",
-      "text": "STUDENT DETAINED AT DCA RELEASED FROM ICE DETENTION A judge ordered the release of a Princeton neuroscience PhD student who was apprehended by ICE at DCA on November 19. Eva Yi Xie spent the past two weeks in a detention center in Southern Virginia awaiting her hearing. The judge ruled her detention unlawful, siding with her lawyers’ argument that ICE officials arrested her without a proper warran",
-      "url": "https://mastodon.social/@ubuntourist/117728249347343997",
-      "platform": "mastodon",
-      "author": "ubuntourist",
-      "published": "2026-12-04T13:22:03.493Z",
-      "date": "2026-12-04",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-4efdad862eed",
-      "text": "More footage from Dzerzhinsk shows a fire and detonation at the Sverdlov plant after an attack overnight today.",
-      "url": "https://t.me/wartranslated/20802",
-      "platform": "telegram",
-      "author": "WarTranslated",
-      "published": "2026-12-04T13:19:17.000Z",
-      "date": "2026-12-04",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-62f47bff18fe",
-      "text": "Riots in europe are funnier than they tell you thanks to antifa edit # riot # protest # antifa # europe # anarchy # edit # strike # anarchism @ anarchistagency @ fa.wolnywroclaw @ 161crew",
-      "url": "https://mastodon.social/@FUNthere/117728093137556112",
-      "platform": "mastodon",
-      "author": "FUNthere",
-      "published": "2026-12-04T12:42:19.922Z",
-      "date": "2026-12-04",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-7fdefbeaec34",
-      "text": "Саровчане, не создавайте панику! #Protest #Belarus #News",
-      "url": "https://tg.anyfeed.cc/post/worldprotest-68867",
-      "platform": "mastodon",
-      "author": "worldprotest@tg.anyfeed.cc",
-      "published": "2026-12-04T12:17:54.000Z",
-      "date": "2026-12-04",
-      "geocode": {
-        "lat": 53.531,
-        "lon": 28.033,
-        "place": "Білорусь",
-        "country": "BY",
-        "precision": "країна"
-      },
       "confidence": "неперевірений сигнал"
     },
     {
@@ -1257,45 +1110,12 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-e10b3b992a85",
-      "text": "@ adar This is both a false cause fallacy and an false equivalence fallacy: first of all the definition of what counts as \"non-violent protest\" is incredibly broad and Chenoweths work has been criticized for making arbitrary value judgements on what types of resistance meet the criteria, secondly even if it were true it wouldn't prove causation, maybe non-violent protests tend to be what occur whi",
-      "url": "https://veganism.social/@ambiguous_yelp/117727910497645061",
-      "platform": "mastodon",
-      "author": "ambiguous_yelp@veganism.social",
-      "published": "2026-12-04T11:55:53.000Z",
-      "date": "2026-12-04",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
       "id": "s-c42cf8ab8ddd",
       "text": "Herford (ots) - (mbk) Gestern Nachmittag (03.12.), gegen 17.00 Uhr, kam es in Herford \"Am Sennenbusch\" zu einem Verkehrsunfall, bei dem ein unbekannter Fahrzeugführer einen geparkten PKW beschädigte. Das Fahrzeug stand seit dem Vormittag dort am ... https://www. presseportal.de/blaulicht/pm/6 5846/6403883 # Explosion # Fahrzeug # Fahrzeugführer # Transport # Verkehrsbericht # Verkehrsunfall # Verk",
       "url": "https://freie-re.de/@blaulicht/117727823559281015",
       "platform": "mastodon",
       "author": "blaulicht@freie-re.de",
       "published": "2026-12-04T11:33:46.000Z",
-      "date": "2026-12-04",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-a5cb3f809214",
-      "text": "У Російському федеральному ядерному центрі в Сарові сталася самодетонація порохового заряду на одному з виробництв зі виготовлення звичайних боєприпасів. До такого висновку дійшла комісія зі встановлення причин нештатної ситуації. «Загинули працівники експериментальної ділянки збирання. Ділянка спочатку була повністю ізольована, тому виникле загоряння та пожежу вдалося оперативно локалізувати та л",
-      "url": "https://uk.tg.anyfeed.cc/post/worldprotest-68866",
-      "platform": "mastodon",
-      "author": "worldprotest@uk.tg.anyfeed.cc",
-      "published": "2026-12-04T11:26:10.000Z",
-      "date": "2026-12-04",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-90d0e62c4e8e",
-      "text": "В Российском федеральном ядерном центре в Сарове произошел самоподрыв порохового заряда на одном из производств по изготовлению обычных боеприпасов. К такому выводу пришла комиссия по установлению причин нештатной ситуации. «Погибли сотрудники экспериментального участка сборки. Участок изначально был полностью изолирован, поэтому возникшее возгорание и пожар удалось оперативно локализовать и ликви",
-      "url": "https://tg.anyfeed.cc/post/worldprotest-68866",
-      "platform": "mastodon",
-      "author": "worldprotest@tg.anyfeed.cc",
-      "published": "2026-12-04T11:26:10.000Z",
       "date": "2026-12-04",
       "geocode": null,
       "confidence": "неперевірений сигнал"
@@ -1309,23 +1129,6 @@
       "published": "2026-12-04T11:17:52.506Z",
       "date": "2026-12-04",
       "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-99a03e0da857",
-      "text": "⚡ Сили оборони уразили одного із найбільших виробників вибухівки в росії: завод ім. Свердлова, а також 53 арсенал ГРАУ, порт «Темрюк» і центр розвідки ГУ ГШ У ніч на 4 грудня Сили оборони України уразили об'єкти, які важливі для виробництва боєприпасів і розвідки армії рф. Одна з цілей — завод імені Я. М. Свердлова у Дзержинську Нижньогородської області рф. Це один із найбільших російських виробни",
-      "url": "https://t.me/GeneralStaffZSU/43066",
-      "platform": "telegram",
-      "author": "Генеральний штаб ЗСУ",
-      "published": "2026-12-04T10:40:10.000Z",
-      "date": "2026-12-04",
-      "geocode": {
-        "lat": 49.16,
-        "lon": 31.253,
-        "place": "Україна",
-        "country": "UA",
-        "precision": "країна"
-      },
       "confidence": "неперевірений сигнал"
     },
     {
