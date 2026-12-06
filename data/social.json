@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T20:35:11.053Z",
+  "generatedAt": "2026-12-06T02:24:11.076Z",
   "windowDays": 7,
   "note": "Неофіційні сигнали з публічних сторінок. Кожен запис має мітку «неперевірений сигнал». Текст — уривок джерела, не переказ.",
   "sources": [
@@ -126,14 +126,14 @@
       "name": "Telegram @radiosvoboda",
       "platform": "telegram",
       "ok": true,
-      "received": 1,
+      "received": 2,
       "error": null
     },
     {
       "name": "Telegram @wartranslated",
       "platform": "telegram",
       "ok": true,
-      "received": 1,
+      "received": 2,
       "error": null
     },
     {
@@ -155,14 +155,14 @@
       "platform": "reddit",
       "ok": false,
       "received": 0,
-      "error": "HTTP 429"
+      "error": "HTTP 404"
     },
     {
       "name": "Reddit r/poland",
       "platform": "reddit",
       "ok": false,
       "received": 0,
-      "error": "HTTP 404"
+      "error": "HTTP 429"
     },
     {
       "name": "Reddit r/krakow",
@@ -196,7 +196,7 @@
       "name": "Mastodon #ukraine",
       "platform": "mastodon",
       "ok": true,
-      "received": 11,
+      "received": 6,
       "error": null
     },
     {
@@ -237,6 +237,186 @@
   ],
   "items": [
     {
+      "id": "s-db8f68478306",
+      "text": "Residents of Tver Oblast reported explosions near 2 a.m. ASTRA OSINT confirmed fires at the Redkin Experimental Plant, a chemicals maker producing components for Russian cruise missile fuel. It was previously hit in February and October 2026. https:// t.me/astrapress/133158 # Ukraine # Russia",
+      "url": "https://mastodon.social/@hanse_mina/117736936665803793",
+      "platform": "mastodon",
+      "author": "hanse_mina",
+      "published": "2026-12-06T02:11:21.449Z",
+      "date": "2026-12-06",
+      "geocode": {
+        "lat": 49.16,
+        "lon": 31.253,
+        "place": "Україна",
+        "country": "UA",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-1039dea6d078",
+      "text": "📰 Stefanchuk briefs Commonwealth Parliamentary Association secretary-general on Russian attacks against civilians 🔗 https://www. ukrinform.net/rubric-polytics/ 4192114-stefanchuk-briefs-commonwealth-parliamentary-association-secretarygeneral-on-russian-attacks-against-civilians.html # News # RussianInvasion # RussianWar # Ukraine",
+      "url": "https://masto.ai/@ukraine/117736759380667223",
+      "platform": "mastodon",
+      "author": "ukraine@masto.ai",
+      "published": "2026-12-06T01:26:16.000Z",
+      "date": "2026-12-06",
+      "geocode": {
+        "lat": 49.16,
+        "lon": 31.253,
+        "place": "Україна",
+        "country": "UA",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-48fe6218d458",
+      "text": "Ракети та безпілотники атакували хімічний завод у Тверській області РФ: спалахнула пожежа Безпілотники та ракети у ніч на 6 грудня атакували хімічний завод у селищі Редкіно Тверської області РФ. Джерело: Exilenova+ , ASTRA Деталі: Зазначається, що про вибухи та прольоти ракет та дронів місцеві жителі почали повідомляти близько другої години ночі. Згодом в небі з'явилась яскрава заграва. Сирену пов",
+      "url": "https://www.pravda.com.ua/news/2026/12/06/8066252/",
+      "platform": "mastodon",
+      "author": "ukrpravda@rss.anyfeed.cc",
+      "published": "2026-12-06T00:55:00.000Z",
+      "date": "2026-12-06",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-6bd05b96e014",
+      "text": "📰 Russian forces attack infrastructure facility in Ivano-Frankivsk, two people injured 🔗 https://www. ukrinform.net/rubric-ato/41920 84-russian-forces-attack-infrastructure-facility-in-ivanofrankivsk-two-people-injured.html # News # RussianInvasion # RussianWar # Ukraine",
+      "url": "https://masto.ai/@ukraine/117736626473139057",
+      "platform": "mastodon",
+      "author": "ukraine@masto.ai",
+      "published": "2026-12-06T00:52:28.000Z",
+      "date": "2026-12-06",
+      "geocode": {
+        "lat": 49.16,
+        "lon": 31.253,
+        "place": "Україна",
+        "country": "UA",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-795d16965114",
+      "text": "У Лондоні пройшов марш із вимогою запровадити правила для штучного інтелекту У центрі Лондона 5 грудня відбувся марш із вимогою запровадити державне регулювання штучного інтелекту . Марш організувала кампанія Pull the Plug за підтримки громадських і правозахисних організацій. Про це повідомило видання The Guardian. У суботу, 5 грудня, учасники місцевих ініціатив зібралися на спільну акцію в центрі",
+      "url": "https://zn.ua/ukr/europe/u-londoni-projshov-marsh-iz-vimohoju-zaprovaditi-pravila-dlja-shtuchnoho-intelektu.html",
+      "platform": "mastodon",
+      "author": "zn_ua@rss.anyfeed.cc",
+      "published": "2026-12-06T00:46:00.000Z",
+      "date": "2026-12-06",
+      "geocode": {
+        "lat": 51.5074,
+        "lon": -0.1278,
+        "place": "Лондон",
+        "country": "GB",
+        "precision": "місто"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-3ceafad91150",
+      "text": "📰 Russia has attacked energy sector and civilian infrastructure in six regions of Ukraine, - Koretskyi. PHOTOS 🔗 https:// censor.net/en/news/4037032/rus sia-has-attacked-energy-sector-and-civilian-infrastructure-in-six-regions-of-ukraine-koretskyi # News # RussianInvasion # RussianWar # Ukraine",
+      "url": "https://masto.ai/@ukraine/117736509868686649",
+      "platform": "mastodon",
+      "author": "ukraine@masto.ai",
+      "published": "2026-12-06T00:22:49.000Z",
+      "date": "2026-12-06",
+      "geocode": {
+        "lat": 49.16,
+        "lon": 31.253,
+        "place": "Україна",
+        "country": "UA",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-2457ab0a68fe",
+      "text": "🇺🇸 В США впервые с 1945 года расстреляли приговорённого к смерти В США 5 декабря был расстрелян по приговору военного трибунала бывший майор медицинской службы Нидал Хасан. Это первая казнь через расстрел с 1945 года, и первая казнь в вооружённых силах США с 1961 года. Нидал Хасан служил военным психиатром на военной базе Форт-Худ в Техасе. 5 ноября 2009 года он устроил в части массовую стрельбу",
+      "url": "https://t.me/radiosvoboda/107862",
+      "platform": "telegram",
+      "author": "Radio Svoboda",
+      "published": "2026-12-05T23:28:12.000Z",
+      "date": "2026-12-06",
+      "geocode": {
+        "lat": 39.526,
+        "lon": -99.143,
+        "place": "США",
+        "country": "US",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-b1ee55af0c55",
+      "text": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation By George Francis Lee Campaign group Pull the Plug calls for ‘people-led’ legislation as others seek moratorium on new datacentres https://www. theguardian.com/technology/202 6/dec/05/protesters-march-london-demand-ai-regulation # AIartificialintelligence # Technology # Computing # Politics # UKnews # Londo",
+      "url": "https://rssfeed.media/@guardianfeeds/117736248923790711",
+      "platform": "mastodon",
+      "author": "guardianfeeds@rssfeed.media",
+      "published": "2026-12-05T23:16:27.000Z",
+      "date": "2026-12-06",
+      "geocode": {
+        "lat": 51.5074,
+        "lon": -0.1278,
+        "place": "Лондон",
+        "country": "GB",
+        "precision": "місто"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-20a4e1c38b7c",
+      "text": "There are 703 days until the next theoretical Presidential Election and 777 days until the next optional Inauguration Day. Presidency/Regime progress: ████▒▒▒▒▒▒ 49% Until Next Inauguration : ████▒▒▒▒▒▒ 46% #protest Trump Action Tracker | Keeping...",
+      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:r73kjlwfdyge5x2laitip3pc/post/3n3xfzcxymq2l",
+      "platform": "mastodon",
+      "author": "uspol.skyfleet.blue@bsky.brid.gy",
+      "published": "2026-12-05T23:03:01.234Z",
+      "date": "2026-12-06",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-043e87d5f1a4",
+      "text": "Meanwhile, a massive attack on several Russian regions, Moscow included, continues. Operations at local airports are paralyzed.",
+      "url": "https://t.me/wartranslated/20851",
+      "platform": "telegram",
+      "author": "WarTranslated",
+      "published": "2026-12-05T22:17:46.000Z",
+      "date": "2026-12-05",
+      "geocode": {
+        "lat": 55.7558,
+        "lon": 37.6173,
+        "place": "Москва",
+        "country": "RU",
+        "precision": "місто"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-9e21f1dc7f8a",
+      "text": "Hildesheim (ots) - Alfeld (sie) - Am Samstag, den 05.12.2026 gegen 17:00 Uhr, kam es in der Göttinger Straße in Alfeld zu einer Verkehrsunfallflucht. Das Polizeikommissariat Alfeld bittet in diesem Zusammenhang um Zeugenhinweise. Der bislang ... https://www. presseportal.de/blaulicht/pm/5 7621/6404411 # Alfeld # Explosion # Sport # Transport # Unfallflucht # Verkehrsbericht # Verkehrsunfallflucht ",
+      "url": "https://freie-re.de/@blaulicht/117735969635059410",
+      "platform": "mastodon",
+      "author": "blaulicht@freie-re.de",
+      "published": "2026-12-05T22:05:25.000Z",
+      "date": "2026-12-05",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-ac8a24c286ec",
+      "text": "Hildesheim (ots) - Alfeld (sie) - Am Samstag, den 05.12.2026 gegen 17:00 Uhr, kam es in der Göttinger Straße in Alfeld zu einer Verkehrsunfallflucht. Das Polizeikommissariat Alfeld bittet in diesem Zusammenhang um Zeugenhinweise. Der bislang ... https://www. presseportal.de/blaulicht/pm/5 7621/6404411 # Alfeld # Explosion # Sport # Transport # Unfallflucht # Verkehrsbericht # Verkehrsunfallflucht ",
+      "url": "https://freie-re.de/@blaulicht/117735840595974528",
+      "platform": "mastodon",
+      "author": "blaulicht@freie-re.de",
+      "published": "2026-12-05T21:32:36.000Z",
+      "date": "2026-12-05",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
       "id": "s-1c515a104211",
       "text": "Day 189 of anti-corruption protest in Tirana, Albania Protesta para Kryeministrisë, ndërhyn policia. Shpërndan qytetarët drejt trotuareve Machine translated: Protest in front of the Prime Minister's Office, the police intervene. Disperse the citizens to the sidewalks # Albania # Balkans # Corruption # Europe # Protest # FlamingoRevolution https://www. youtube.com/watch?v=ZcCU5lP-yEU",
       "url": "https://eldritch.cafe/@ml/117735614010541436",
@@ -250,193 +430,6 @@
         "place": "Албанія",
         "country": "AL",
         "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-f88c2e80e7f7",
-      "text": "The # war with # Ukraine has significantly heightened # russia ’s own sense of # vulnerability . # moscow now # fears # attacks even in areas long considered far removed from the fighting in Ukraine. https:// balticsentinel.eu/8595755/inte rview-norwegian-admiral-russia-now-fears-it-could-be-attacked-anywhere",
-      "url": "https://mastodon.social/@uatribune/117735565827041429",
-      "platform": "mastodon",
-      "author": "uatribune",
-      "published": "2026-12-05T20:22:44.108Z",
-      "date": "2026-12-05",
-      "geocode": {
-        "lat": 55.7558,
-        "lon": 37.6173,
-        "place": "Москва",
-        "country": "RU",
-        "precision": "місто"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-fc357192f9fe",
-      "text": "https:// youtu.be/QCS-lA2d5rw ⚡️🇬🇧End of Putin - Why 2027 Will Be the Most Dangerous Year of Russia’s Illegal Invasion Of Ukraine (Silicon Curtain VIDEO) # Ukraine # Press # Kyiv # Odesa # Lviv # Kharkiv # Vote2028 # Democrats # Kherson # Berlin # Brussels # USA # America # France # Germany # UK # US # PACE # CoE # Paris # London # Media # News # Headlines # NATO # MAGASupportsRussianTerror # 12",
-      "url": "https://mastodon.online/@SocraticEthics/117735559542495881",
-      "platform": "mastodon",
-      "author": "SocraticEthics@mastodon.online",
-      "published": "2026-12-05T20:21:08.000Z",
-      "date": "2026-12-05",
-      "geocode": {
-        "lat": 50.8503,
-        "lon": 4.3517,
-        "place": "Брюссель",
-        "country": "BE",
-        "precision": "місто"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-1bb0e8dbb51f",
-      "text": "📰 Enemy attacked Service Centre in Rivne: one person has been killed and another injured 🔗 https:// censor.net/en/news/4037225/ene my-attacked-service-centre-in-rivne-one-person-has-been-killed-and-another-injured # News # RussianInvasion # RussianWar # Ukraine",
-      "url": "https://masto.ai/@ukraine/117735559345458359",
-      "platform": "mastodon",
-      "author": "ukraine@masto.ai",
-      "published": "2026-12-05T20:21:05.000Z",
-      "date": "2026-12-05",
-      "geocode": {
-        "lat": 49.16,
-        "lon": 31.253,
-        "place": "Україна",
-        "country": "UA",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-f202e9b3e1ff",
-      "text": "‼️🇺🇦President Zelensky acknowledges and thanks Ukrainian volunteers for supporting military and helping people (more) https://www. ukrinform.net/rubric-society/4 192044-president-zelensky-thanks-ukrainian-volunteers-for-supporting-military-and-helping-people.html # Ukraine # Press # Kyiv # Odesa # Lviv # Kharkiv # Vote2028 # Democrats # Kherson # Berlin # Brussels # USA # America # France # Germ",
-      "url": "https://mastodon.online/@SocraticEthics/117735551891655074",
-      "platform": "mastodon",
-      "author": "SocraticEthics@mastodon.online",
-      "published": "2026-12-05T20:19:11.000Z",
-      "date": "2026-12-05",
-      "geocode": {
-        "lat": 50.8503,
-        "lon": 4.3517,
-        "place": "Брюссель",
-        "country": "BE",
-        "precision": "місто"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-9facd23b83da",
-      "text": "⚠️🇺🇦Le Pen and Trump backed Russian terrorists target and strikes civilian emergency evacuation vehicle in Donetsk region (more) https://www. ukrinform.net/rubric-ato/41920 74-russian-drone-strikes-evacuation-vehicle-in-donetsk-region.html # Ukraine # Press # Kyiv # Odesa # Lviv # Kharkiv # Vote2028 # Democrats # Kherson # Berlin # Brussels # USA # America # France # Germany # UK # US # PACE # C",
-      "url": "https://mastodon.online/@SocraticEthics/117735547760924070",
-      "platform": "mastodon",
-      "author": "SocraticEthics@mastodon.online",
-      "published": "2026-12-05T20:18:08.000Z",
-      "date": "2026-12-05",
-      "geocode": {
-        "lat": 50.8503,
-        "lon": 4.3517,
-        "place": "Брюссель",
-        "country": "BE",
-        "precision": "місто"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-c402bc8325b5",
-      "text": "⚠️🇷🇺Russia admits to IAEA Sarov nuclear center blast occurred during ‘explosives experiment’ (more) https:// english.nv.ua/nation/russia-sa rov-blast-occurred-during-explosives-test-50665368.html # Ukraine # Press # Kyiv # Odesa # Lviv # Kharkiv # Vote2028 # Democrats # Kherson # Berlin # Brussels # IAEA # UN # USA # America # France # Germany # UK # US # PACE # CoE # Paris # London # Media # Ne",
-      "url": "https://mastodon.online/@SocraticEthics/117735539804221850",
-      "platform": "mastodon",
-      "author": "SocraticEthics@mastodon.online",
-      "published": "2026-12-05T20:16:07.000Z",
-      "date": "2026-12-05",
-      "geocode": {
-        "lat": 50.8503,
-        "lon": 4.3517,
-        "place": "Брюссель",
-        "country": "BE",
-        "precision": "місто"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-e9cd079b8c19",
-      "text": "🕎🇺🇦President Zelensky celebrates start of Hanukkah (More) https:// english.nv.ua/nation/zelenskyy -celebrates-start-of-hanukkah-50665395.html # Ukraine # Press # Kyiv # Odesa # Lviv # Kharkiv # Vote2028 # Democrats # Kherson # Berlin # Brussels # Israel # TelAviv # Jerusalem # USA # America # France # Germany # UK # US # PACE # CoE # Paris # London # Media # News # Headlines # NATO # MAGASuppor",
-      "url": "https://mastodon.online/@SocraticEthics/117735534589684645",
-      "platform": "mastodon",
-      "author": "SocraticEthics@mastodon.online",
-      "published": "2026-12-05T20:14:47.000Z",
-      "date": "2026-12-05",
-      "geocode": {
-        "lat": 31.7683,
-        "lon": 35.2137,
-        "place": "Єрусалим",
-        "country": "IL",
-        "precision": "місто"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-c75a6172bf98",
-      "text": "⛔️🇺🇸G-20 traitors: Trump and his MAGA-run government leave Ukraine off G20 summit guest list as America’s enemy Russia prepares to attend (more) https:// english.nv.ua/nation/ukraine-n ot-invited-to-g20-summit-in-miami-50665409.html # Ukraine # Press # Kyiv # Odesa # Lviv # Kharkiv # Canada # Japan # Italy # Vote2028 # Democrats # Kherson # Berlin # Brussels # USA # America # France # Germany # ",
-      "url": "https://mastodon.online/@SocraticEthics/117735528872118193",
-      "platform": "mastodon",
-      "author": "SocraticEthics@mastodon.online",
-      "published": "2026-12-05T20:13:20.000Z",
-      "date": "2026-12-05",
-      "geocode": {
-        "lat": 50.8503,
-        "lon": 4.3517,
-        "place": "Брюссель",
-        "country": "BE",
-        "precision": "місто"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-73fb93f18736",
-      "text": "⚠️🇷🇺Chernobyl 2.0? Russia conceals details of deadly Sarov nuclear center blast to deflect blame for systemic failures (more) https:// english.nv.ua/nation/sarov-nuc lear-center-blast-why-russia-is-hiding-details-isw-analysis-50665410.html # Ukraine # Press # Kyiv # Odesa # Lviv # Kharkiv # Vote2028 # Democrats # Kherson # Berlin # Brussels # USA # America # France # Germany # UK # US # PACE # C",
-      "url": "https://mastodon.online/@SocraticEthics/117735521128172405",
-      "platform": "mastodon",
-      "author": "SocraticEthics@mastodon.online",
-      "published": "2026-12-05T20:11:22.000Z",
-      "date": "2026-12-05",
-      "geocode": {
-        "lat": 50.8503,
-        "lon": 4.3517,
-        "place": "Брюссель",
-        "country": "BE",
-        "precision": "місто"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-03909bf4ecb3",
-      "text": "⚠️🇷🇺Russian fighter jet may have crashed into residential building near Dyagilevo air base (more) https:// english.nv.ua/nation/fighter-j et-may-have-crashed-into-home-in-russia-s-ryazan-oblast-near-dyagilevo-air-base-50665412.html # Ukraine # Press # Kyiv # Odesa # Lviv # Kharkiv # Vote2028 # Democrats # Kherson # Berlin # Brussels # USA # America # France # Germany # UK # US # PACE # CoE # Par",
-      "url": "https://mastodon.online/@SocraticEthics/117735516989301952",
-      "platform": "mastodon",
-      "author": "SocraticEthics@mastodon.online",
-      "published": "2026-12-05T20:10:18.000Z",
-      "date": "2026-12-05",
-      "geocode": {
-        "lat": 50.8503,
-        "lon": 4.3517,
-        "place": "Брюссель",
-        "country": "BE",
-        "precision": "місто"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-6cdd501b1084",
-      "text": "⚠️🇫🇷 French disinformation propagandist targeted in disinformation operation over alleged Macron-Burnham call (more) https:// english.nv.ua/nation/fake-macr on-burnham-transcript-used-in-bid-to-sway-le-figaro-journalist-50665445.html # Ukraine # Press # Kyiv # Odesa # Lviv # Kharkiv # Vote2028 # Democrats # Kherson # Berlin # Brussels # USA # America # France # Germany # UK # US # PACE # CoE # P",
-      "url": "https://mastodon.online/@SocraticEthics/117735512157681064",
-      "platform": "mastodon",
-      "author": "SocraticEthics@mastodon.online",
-      "published": "2026-12-05T20:09:05.000Z",
-      "date": "2026-12-05",
-      "geocode": {
-        "lat": 50.8503,
-        "lon": 4.3517,
-        "place": "Брюссель",
-        "country": "BE",
-        "precision": "місто"
       },
       "confidence": "неперевірений сигнал"
     },
@@ -1156,23 +1149,6 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-a971feec837a",
-      "text": "Day 188 of anti-corruption protest in Tirana, Albania News24 isn't constantly covering the protest, but the protest is in a split screen for some of the time. At about 40 min in, they have an in-studio guest talking about the persecution of some of the Albanians who standardized the writing system Albanian would use and those who made a Declaration of Independence in the early 20th c. Meanwhile, c",
-      "url": "https://eldritch.cafe/@ml/117729270059733408",
-      "platform": "mastodon",
-      "author": "ml@eldritch.cafe",
-      "published": "2026-12-04T17:41:38.000Z",
-      "date": "2026-12-04",
-      "geocode": {
-        "lat": 41.142,
-        "lon": 20.05,
-        "place": "Албанія",
-        "country": "AL",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
       "id": "s-0a793620bfc7",
       "text": "Ulrich Kühn, Institut für Friedensforschung und Sicherheitspolitik Universität Hamburg, zur Explosion in russischer Atomanlage Sarow # schnellinformiert # Explosion # Brand # Russland # Atomanlage Ulrich Kühn, Institut für Friedensforschung und Sicherheitspolitik Universität Hamburg, zur Explosion in russischer Atomanlage Sarow",
       "url": "https://friendicadev.sekretaerbaer.de/display/faccf368-48955383-263de73aebe3b3b9",
@@ -1197,23 +1173,6 @@
         "place": "Іран",
         "country": "IR",
         "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-c29f7307d03a",
-      "text": "Met police agree to settle legal observers’ false imprisonment and assault claims By Haroon Siddique Legal affairs correspondent The four were arrested while monitoring police conduct at ‘kill the bill’ demonstrations in London in 2021 https://www. theguardian.com/uk-news/2026/d ec/04/metropolitan-police-met-agree-settle-legal-observers # Police # Metropolitanpolice # Law # UKnews # London # Prote",
-      "url": "https://rssfeed.media/@guardianfeeds/117729067340293957",
-      "platform": "mastodon",
-      "author": "guardianfeeds@rssfeed.media",
-      "published": "2026-12-04T16:50:05.000Z",
-      "date": "2026-12-04",
-      "geocode": {
-        "lat": 51.5074,
-        "lon": -0.1278,
-        "place": "Лондон",
-        "country": "GB",
-        "precision": "місто"
       },
       "confidence": "неперевірений сигнал"
     },
@@ -1496,34 +1455,6 @@
       "published": "2026-12-03T11:36:15.000Z",
       "date": "2026-12-03",
       "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-2b6c57b4e4f0",
-      "text": "Wolfsburg (ots) - Wolfsburg, Fallersleben, Ilkerbruch, Kreisstraße 114 18.11.2026, 21.57 Uhr Am Mittwoch, dem 18.11.2026, ereignete sich auf der Kreisstraße 114 in Höhe der Siedlung Ilkerbruch Verkehrsunfall, bei dem vier Personen leicht verletzt ... https://www. presseportal.de/blaulicht/pm/5 6520/6403057 # Explosion # Fahrzeug # Invalidität # Personenkraftwagen # Pkw # Transport # Unfall # Verke",
-      "url": "https://freie-re.de/@blaulicht/117722102331915599",
-      "platform": "mastodon",
-      "author": "blaulicht@freie-re.de",
-      "published": "2026-12-03T11:18:47.000Z",
-      "date": "2026-12-03",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-a2790e70ed1a",
-      "text": "«Angriff auf das Einkaufszentrum „Oasis“ in Kiew: Erste Fotos der Folgen sind erschienen» https:// ukraine-nachrichten.de/angriff -einkaufszentrum-oasis-kiew-erste-fotos-folgen-sind-erschienen_34282?mtm_source=mastodon&mtm_medium=social&mtm_campaign=ma # Ukraine # Drohnen # Explosion # Katastrophenschutzdienst # Kiew # Kyjiw # Luftabwehr # Obolon",
-      "url": "https://mastodon.social/@ukraine_nachrichten/117722052833455082",
-      "platform": "mastodon",
-      "author": "ukraine_nachrichten",
-      "published": "2026-12-03T11:06:12.230Z",
-      "date": "2026-12-03",
-      "geocode": {
-        "lat": 49.16,
-        "lon": 31.253,
-        "place": "Україна",
-        "country": "UA",
-        "precision": "країна"
-      },
       "confidence": "неперевірений сигнал"
     },
     {
