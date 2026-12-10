@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T21:07:46.556Z",
+  "generatedAt": "2026-12-10T09:44:30.732Z",
   "windowDays": 7,
   "note": "Неофіційні сигнали з публічних сторінок. Кожен запис має мітку «неперевірений сигнал». Текст — уривок джерела, не переказ.",
   "sources": [
@@ -7,7 +7,7 @@
       "name": "Telegram @suspilnenews",
       "platform": "telegram",
       "ok": true,
-      "received": 4,
+      "received": 5,
       "error": null
     },
     {
@@ -126,7 +126,7 @@
       "name": "Telegram @radiosvoboda",
       "platform": "telegram",
       "ok": true,
-      "received": 1,
+      "received": 0,
       "error": null
     },
     {
@@ -140,7 +140,7 @@
       "name": "Telegram @rian_ru",
       "platform": "telegram",
       "ok": true,
-      "received": 0,
+      "received": 1,
       "error": null
     },
     {
@@ -196,7 +196,7 @@
       "name": "Mastodon #ukraine",
       "platform": "mastodon",
       "ok": true,
-      "received": 8,
+      "received": 7,
       "error": null
     },
     {
@@ -237,12 +237,494 @@
   ],
   "items": [
     {
-      "id": "s-0b1521db0286",
-      "text": "🇷🇺 🇺🇦 # Russian forces attacked a shopping mall in central Chernihiv, injuring 25 people, including several children, Ukrainian authorities said on Dec. 9. https:// kyivindependent.com/russia-att acks-central-chernihiv-injurs-17-including-4-year-old-child/ # russia # ukraine # russianwarcrimes # russiaisaterroriststate",
-      "url": "https://mastodon.social/@rvps2001/117758379266783425",
+      "id": "s-c8eca45dd6be",
+      "text": "Putin announced that Russia will strengthen its military presence in the Kaliningrad region, deploying additional military assets that he claims will deter even thoughts of annexing the Russian exclave. He said Moscow cannot ignore alleged threats to Kaliningrad and attacks on Russian vessels in the Baltic Sea. Putin also instructed officials to strengthen the region's economic resilience and mili",
+      "url": "https://mstdn.social/@noelreports/117761318598011851",
       "platform": "mastodon",
-      "author": "rvps2001",
-      "published": "2026-12-09T21:04:29.593Z",
+      "author": "noelreports@mstdn.social",
+      "published": "2026-12-10T09:32:00.000Z",
+      "date": "2026-12-10",
+      "geocode": {
+        "lat": 55.7558,
+        "lon": 37.6173,
+        "place": "Москва",
+        "country": "RU",
+        "precision": "місто"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-e5743869fd53",
+      "text": "Наслідки російської атаки фіксують у восьми областях, основна ціль - енергетика У ніч на 10 грудня росіяни масовано атакували інфраструктуру та житлові будинки у восьми областях. ukrinform.ua/rubric-regions/4193704-naslidki-rosijskoi-ataki-fiksuut-u-vosmi-oblastah-osnovna-cil-energetika.html #Ukraine #Україна #News #Новини",
+      "url": "https://www.ukrinform.ua/rubric-regions/4193704-naslidki-rosijskoi-ataki-fiksuut-u-vosmi-oblastah-osnovna-cil-energetika.html",
+      "platform": "mastodon",
+      "author": "ukrinform_ua@rss.anyfeed.cc",
+      "published": "2026-12-10T09:30:48.000Z",
+      "date": "2026-12-10",
+      "geocode": {
+        "lat": 49.16,
+        "lon": 31.253,
+        "place": "Україна",
+        "country": "UA",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-497b788547f8",
+      "text": "Путін: Росія розмістить у Калінінграді озброєння, які не дозволять нікому навіть замислитись про приєднання цього регіону. #Protest #Belarus #News",
+      "url": "https://uk.tg.anyfeed.cc/post/worldprotest-68886",
+      "platform": "mastodon",
+      "author": "worldprotest@uk.tg.anyfeed.cc",
+      "published": "2026-12-10T09:29:25.000Z",
+      "date": "2026-12-10",
+      "geocode": {
+        "lat": 53.531,
+        "lon": 28.033,
+        "place": "Білорусь",
+        "country": "BY",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-4fa8f79762c8",
+      "text": "Путин: Россия разместит в Калининграде вооружения, которые не позволят никому даже задуматься о присоединении этого региона. #Protest #Belarus #News",
+      "url": "https://tg.anyfeed.cc/post/worldprotest-68886",
+      "platform": "mastodon",
+      "author": "worldprotest@tg.anyfeed.cc",
+      "published": "2026-12-10T09:29:25.000Z",
+      "date": "2026-12-10",
+      "geocode": {
+        "lat": 53.531,
+        "lon": 28.033,
+        "place": "Білорусь",
+        "country": "BY",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-a21e48cc9e0d",
+      "text": "Putin continues to exploit the alleged conversation between Macron and Burnham about defeating Russia, despite denials from their respective offices. During his annual phone-in, he demanded that both leaders personally deny the conversation, acknowledging that no audio recording was available for forensic examination. Putin also claimed that Ukrainian forces are retreating along the entire front a",
+      "url": "https://mstdn.social/@noelreports/117761301966769415",
+      "platform": "mastodon",
+      "author": "noelreports@mstdn.social",
+      "published": "2026-12-10T09:27:46.000Z",
+      "date": "2026-12-10",
+      "geocode": {
+        "lat": 61.699,
+        "lon": 99.728,
+        "place": "Росія",
+        "country": "RU",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-53232e9937d5",
+      "text": "Горіли об'єкти інфраструктури та підприємство: на Тернопільщині показали наслідки нічної атаки РФ На Тернопільщині рятувальники локалізували дві пожежі, які виникли внаслідок атаки РФ на об'єкті інфраструктури та підприємстві. ukrinform.ua/rubric-regions/4193701-gorili-obekti-infrastrukturi-ta-pidpriemstvo-na-ternopilsini-pokazali-naslidki-nicnoi-ataki-rf.html #Ukraine #Україна #News #Новини",
+      "url": "https://www.ukrinform.ua/rubric-regions/4193701-gorili-obekti-infrastrukturi-ta-pidpriemstvo-na-ternopilsini-pokazali-naslidki-nicnoi-ataki-rf.html",
+      "platform": "mastodon",
+      "author": "ukrinform_ua@rss.anyfeed.cc",
+      "published": "2026-12-10T09:27:00.000Z",
+      "date": "2026-12-10",
+      "geocode": {
+        "lat": 49.16,
+        "lon": 31.253,
+        "place": "Україна",
+        "country": "UA",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-975658232434",
+      "text": "Іранська кампанія диверсій у Європі може бути масштабнішою, ніж свідчать попередні оцінки — The Guardian Арешти та судові процеси в Європі розкрили нові подробиці про таємні іранські мережі по всьому континенту, поглиблюючи занепокоєння щодо масштабів таємної кампанії Тегерана з диверсій і насильства , пише The Guardian . Трамп відмовився прийняти дзвінок Нетаньягу через розбіжності щодо відновлен",
+      "url": "https://zn.ua/ukr/europe/iranska-kampanija-diversij-u-jevropi-mozhe-buti-masshtabnishoju-nizh-svidchat-poperedni-otsinki-the-guardian.html",
+      "platform": "mastodon",
+      "author": "zn_ua@rss.anyfeed.cc",
+      "published": "2026-12-10T09:26:15.000Z",
+      "date": "2026-12-10",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-06a6f1d76aa7",
+      "text": "У Києві чутно вибухи, повідомляють кореспонденти Суспільного.",
+      "url": "https://t.me/suspilnenews/80751",
+      "platform": "telegram",
+      "author": "СУСПІЛЬНЕ НОВИНИ",
+      "published": "2026-12-10T09:22:45.000Z",
+      "date": "2026-12-10",
+      "geocode": {
+        "lat": 50.4501,
+        "lon": 30.5234,
+        "place": "Київ",
+        "country": "UA",
+        "precision": "місто"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-905ff4e7ae46",
+      "text": "У Києві чутно вибухи, повідомляють кореспонденти Суспільного. #Ukraine #Україна #News #Новини",
+      "url": "https://tg.anyfeed.cc/post/suspilnenews-80751",
+      "platform": "mastodon",
+      "author": "suspilnenews@tg.anyfeed.cc",
+      "published": "2026-12-10T09:22:45.000Z",
+      "date": "2026-12-10",
+      "geocode": {
+        "lat": 50.4501,
+        "lon": 30.5234,
+        "place": "Київ",
+        "country": "UA",
+        "precision": "місто"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-0730bd39419e",
+      "text": "🤡🤡🤡 Путін про Україну: Ворог відступає по всій лінії фронту і наші хлопці просуваються вперед. #Protest #Belarus #News",
+      "url": "https://uk.tg.anyfeed.cc/post/worldprotest-68885",
+      "platform": "mastodon",
+      "author": "worldprotest@uk.tg.anyfeed.cc",
+      "published": "2026-12-10T09:22:36.000Z",
+      "date": "2026-12-10",
+      "geocode": {
+        "lat": 49.16,
+        "lon": 31.253,
+        "place": "Україна",
+        "country": "UA",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-b89a02bf84e0",
+      "text": "🤡🤡🤡 Путин об Украине: Враг отступает по всей линии фронта, и наши ребята продвигаются вперед. #Protest #Belarus #News",
+      "url": "https://tg.anyfeed.cc/post/worldprotest-68885",
+      "platform": "mastodon",
+      "author": "worldprotest@tg.anyfeed.cc",
+      "published": "2026-12-10T09:22:36.000Z",
+      "date": "2026-12-10",
+      "geocode": {
+        "lat": 53.531,
+        "lon": 28.033,
+        "place": "Білорусь",
+        "country": "BY",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-bfcfc29067f1",
+      "text": "Schleiz (ots) - Am Mittwoch, dem 9.12.2026, kam es kurz vor 7:30 Uhr auf der B 282 am Autobahnabzweig zur A 9 in Fahrtrichtung München zu einem Verkehrsunfall, bei dem eine Person leicht verletzt wurde. Ein Pkw befuhr die B 282 und beabsichtigte, ... https://www. presseportal.de/blaulicht/pm/1 26724/6407304 # Autobahn # Bahn # Bahnunglück # Explosion # Invalidität # LPI # Person # Personenkraftwag",
+      "url": "https://freie-re.de/@blaulicht/117761235357153448",
+      "platform": "mastodon",
+      "author": "blaulicht@freie-re.de",
+      "published": "2026-12-10T09:10:50.000Z",
+      "date": "2026-12-10",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-ba2559ada903",
+      "text": "Pößneck (ots) - Am Mittwoch, dem 9.12.2026, ereignete sich gegen 7:20 Uhr im Kreisverkehr der B 281 (Saalfelder Straße / Orlamünder Straße) in Pößneck ein Verkehrsunfall, bei dem ein Fußgänger verletzt wurde. Ein 36-jähriger Pkw-Fahrer ... https://www. presseportal.de/blaulicht/pm/1 26724/6407285 # Blutalkoholkonzentration # Explosion # Fußgänger # Invalidität # Kreisverkehr # Personenkraftwagen #",
+      "url": "https://freie-re.de/@blaulicht/117761195959609963",
+      "platform": "mastodon",
+      "author": "blaulicht@freie-re.de",
+      "published": "2026-12-10T09:00:48.000Z",
+      "date": "2026-12-10",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-455d65d529ae",
+      "text": "Pößneck (ots) - Am Mittwoch, dem 9.12.2026, ereignete sich gegen 7:20 Uhr im Kreisverkehr der B 281 (Saalfelder Straße / Orlamünder Straße) in Pößneck ein Verkehrsunfall, bei dem ein Fußgänger verletzt wurde. Ein 36-jähriger Pkw-Fahrer ... https://www. presseportal.de/blaulicht/pm/1 26724/6407285 # Blutalkoholkonzentration # Explosion # Fußgänger # Invalidität # Kreisverkehr # Personenkraftwagen #",
+      "url": "https://freie-re.de/@blaulicht/117761166702041803",
+      "platform": "mastodon",
+      "author": "blaulicht@freie-re.de",
+      "published": "2026-12-10T08:53:22.000Z",
+      "date": "2026-12-10",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-60a5ae9374b0",
+      "text": "Уночі дрони масовано атакували Стравропольський край РФ. Губернатор Владіміров стверджує, що уламки безпілотників впали у промисловій зоні Невинномиська. У місті Невинномиськ розташований хімкомбінат «Азот», який виготовляє компоненти для вибухівки.",
+      "url": "https://t.me/suspilnenews/80749",
+      "platform": "telegram",
+      "author": "СУСПІЛЬНЕ НОВИНИ",
+      "published": "2026-12-10T08:43:41.000Z",
+      "date": "2026-12-10",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-dbfd073c0002",
+      "text": "Oldenburg (ots) - Am gestrigen Nachmittag ereignete sich im Bad Zwischenahner Ortsteil Rostrup ein Verkehrsunfall, bei dem eine 74-jährige Fußgängerin schwer verletzt wurde. Nach bisherigen Erkenntnissen befuhr ein 66-jähriger Autofahrer aus ... https://www. presseportal.de/blaulicht/pm/6 8440/6407257 # Bahn # Bahnunglück # Explosion # Fußgängerin # Invalidität # Toyota # Transport # Verkehrsberic",
+      "url": "https://freie-re.de/@blaulicht/117761110329451313",
+      "platform": "mastodon",
+      "author": "blaulicht@freie-re.de",
+      "published": "2026-12-10T08:39:02.000Z",
+      "date": "2026-12-10",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-bbc5752a3c97",
+      "text": "Production of Ukrainian TerMIT unmanned ground vehicles begins in Germany The Ukrainian-German joint venture Quantum Tencore Industries (QTI) has begun manufacturing TerMIT unmanned ground vehicles (UGVs) in Germany as part of an initial order for 2,000 systems for the defence forces of Ukraine. Source: Quantum Systems Details: Production started after the necessary export licence was obtained. Th",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/10/8067046/",
+      "platform": "mastodon",
+      "author": "pravda_english@rss.anyfeed.cc",
+      "published": "2026-12-10T08:22:00.000Z",
+      "date": "2026-12-10",
+      "geocode": {
+        "lat": 49.16,
+        "lon": 31.253,
+        "place": "Україна",
+        "country": "UA",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-2e74bcc01e76",
+      "text": "Тут @belpol випустив фільм із прослуховуваннями з білоруських в'язниць. Є злита розмова і з моєї голодування: https://www.youtube.com/watch?v=h7wlA0CQIpc #Protest #Belarus #News",
+      "url": "https://uk.tg.anyfeed.cc/post/worldprotest-68884",
+      "platform": "mastodon",
+      "author": "worldprotest@uk.tg.anyfeed.cc",
+      "published": "2026-12-10T08:21:19.000Z",
+      "date": "2026-12-10",
+      "geocode": {
+        "lat": 53.531,
+        "lon": 28.033,
+        "place": "Білорусь",
+        "country": "BY",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-d4ae84eef8c5",
+      "text": "Тут @belpol выпустил фильм с прослушками из белорусских тюрем. Есть слитый разговор и по моей голодовке: https://www.youtube.com/watch?v=h7wlA0CQIpc #Protest #Belarus #News",
+      "url": "https://tg.anyfeed.cc/post/worldprotest-68884",
+      "platform": "mastodon",
+      "author": "worldprotest@tg.anyfeed.cc",
+      "published": "2026-12-10T08:21:19.000Z",
+      "date": "2026-12-10",
+      "geocode": {
+        "lat": 53.531,
+        "lon": 28.033,
+        "place": "Білорусь",
+        "country": "BY",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-68345cc85f68",
+      "text": "There are 698 days until the next theoretical Presidential Election and 772 days until the next optional Inauguration Day. Presidency/Regime progress: ████▒▒▒▒▒▒ 49% Until Next Inauguration : ████▒▒▒▒▒▒ 47% #protest Trump Action Tracker | Keeping...",
+      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:r73kjlwfdyge5x2laitip3pc/post/3n4ccpcg6d62q",
+      "platform": "mastodon",
+      "author": "uspol.skyfleet.blue@bsky.brid.gy",
+      "published": "2026-12-10T07:03:00.995Z",
+      "date": "2026-12-10",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-c82fa366fb8c",
+      "text": "Every lie we tell incurs a debt to the truth. Sooner or later that debt is paid. -- Valery Legasov (Chernobyl Disaster Hearing (1987)) ⬆ # Wisdom # Quotes # ValeryLegasov # Government # Lies # Politics # Truth ⬇ # Photography # Panorama # Panopainting # Protest # MarchForOurLives # Florida",
+      "url": "https://c.im/@wisdom/117760721148349440",
+      "platform": "mastodon",
+      "author": "wisdom@c.im",
+      "published": "2026-12-10T07:00:03.000Z",
+      "date": "2026-12-10",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-7731b69c2fb8",
+      "text": "Added this standard. Transitioning to Compañeros by Christy Moore. A very expressive tune. Check the progression. Analysis: https:// chordyes.com/chord/christy-moo re-companeros # telecaster # lespaul # irish # malevocalist # folk # protest # cuba",
+      "url": "https://mastodon.social/@chordyes/117760402670031839",
+      "platform": "mastodon",
+      "author": "chordyes",
+      "published": "2026-12-10T05:39:04.280Z",
+      "date": "2026-12-10",
+      "geocode": {
+        "lat": 21.614,
+        "lon": -78.943,
+        "place": "Куба",
+        "country": "CU",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-1000ab2a0532",
+      "text": "Terrorist label ‘is worst thing in the world’, says mother of jailed Palestine Action supporter https://www. theguardian.com/uk-news/2026/d ec/10/terrorist-label-worst-thing-mother-jailed-palestine-action-supporter-charlotte-head # PalestineAction # UkNews # Protest # ArmsTrade # Israel # Palestine # IsraelgazaWar",
+      "url": "https://halo.nu/@theguardian_world_news/117760324517214831",
+      "platform": "mastodon",
+      "author": "theguardian_world_news@halo.nu",
+      "published": "2026-12-10T05:19:11.000Z",
+      "date": "2026-12-10",
+      "geocode": {
+        "lat": 31.948,
+        "lon": 35.248,
+        "place": "Палестина",
+        "country": "PS",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-3a96595f5df3",
+      "text": "Российские войска ночью ударили по заводу лакокрасочной и химической продукции в Черниговской области – там выпускали компоненты взрывчатки, сообщило Минобороны. Какие еще объекты поразили бойцы: 🔹 В Запорожье – ж/д локомотив, который использовали для перевозки военных грузов. 🔹 В порту Черноморска – два сухогруза с вооружением и военным имуществом. 🔹 Три электроподстанции в Тернопольской облас",
+      "url": "https://t.me/rian_ru/351286",
+      "platform": "telegram",
+      "author": "РИА Новости",
+      "published": "2026-12-10T05:14:08.000Z",
+      "date": "2026-12-10",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-916301af55cb",
+      "text": "Terrorist label ‘is worst thing in the world’, says mother of jailed Palestine Action supporter By Haroon Siddique Legal affairs correspondent Charlotte Head is one of four activists appealing against their sentences for raiding an Israeli arms factory in Bristol https://www. theguardian.com/uk-news/2026/d ec/10/terrorist-label-worst-thing-mother-jailed-palestine-action-supporter-charlotte-head # ",
+      "url": "https://rssfeed.media/@guardianfeeds/117760288510897979",
+      "platform": "mastodon",
+      "author": "guardianfeeds@rssfeed.media",
+      "published": "2026-12-10T05:10:02.000Z",
+      "date": "2026-12-10",
+      "geocode": {
+        "lat": 31.948,
+        "lon": 35.248,
+        "place": "Палестина",
+        "country": "PS",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-17a647fcc640",
+      "text": "There are 698 days until the next theoretical Presidential Election and 772 days until the next optional Inauguration Day. Presidency/Regime progress: ████▒▒▒▒▒▒ 49% Until Next Inauguration : ████▒▒▒▒▒▒ 47% #protest Trump Action Tracker | Keeping...",
+      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:r73kjlwfdyge5x2laitip3pc/post/3n4bvc5chk22y",
+      "platform": "mastodon",
+      "author": "uspol.skyfleet.blue@bsky.brid.gy",
+      "published": "2026-12-10T03:03:00.780Z",
+      "date": "2026-12-10",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-86e42533b6b6",
+      "text": "Andernach (ots) - Im Zeitraum vom 07.12.26, 19:00 Uhr - 08.12.2026, 05:10 Uhr, wurde in 56626 Andernach-Miesenheim, Castorstraße ein geparkter PKW beschädigt. Nach Spurenlage wurde der geparkte silberner Kleinwagen durch einen vorbeifahrenden ... https://www. presseportal.de/blaulicht/pm/1 17712/6407160 # Explosion # Kleinwagen # Schadensregulierung # Transport # Verkehrsteilnehmer # Verkehrsunfal",
+      "url": "https://freie-re.de/@blaulicht/117759664893952898",
+      "platform": "mastodon",
+      "author": "blaulicht@freie-re.de",
+      "published": "2026-12-10T02:31:26.000Z",
+      "date": "2026-12-10",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-a1b302ce0362",
+      "text": "Andernach (ots) - Im Zeitraum vom 07.12.26, 19:00 Uhr - 08.12.2026, 05:10 Uhr, wurde in 56626 Andernach-Miesenheim, Castorstraße ein geparkter PKW beschädigt. Nach Spurenlage wurde der geparkte silberner Kleinwagen durch einen vorbeifahrenden ... https://www. presseportal.de/blaulicht/pm/1 17712/6407160 # Explosion # Kleinwagen # Schadensregulierung # Transport # Verkehrsteilnehmer # Verkehrsunfal",
+      "url": "https://freie-re.de/@blaulicht/117759534101615604",
+      "platform": "mastodon",
+      "author": "blaulicht@freie-re.de",
+      "published": "2026-12-10T01:58:10.000Z",
+      "date": "2026-12-10",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-8845929cae05",
+      "text": "CW: Occasional Foul Language. Always Political. Breaking: U.S.-Israel Defense industry integration measure dropped from NDAA as fight to amend bill continues. Link: https:// bsky.app/profile/50501movement .bsky.social/post/3n4bl7oymcs2c ---------------------------- Reposted from 50501: The People's Movement Join the Movement at https:// fiftyfifty.one This robot is unaffiliated w/ 50501 Replies he",
+      "url": "https://hear-me.social/@alt50501/117759097850446899",
+      "platform": "mastodon",
+      "author": "alt50501@hear-me.social",
+      "published": "2026-12-10T00:07:14.000Z",
+      "date": "2026-12-10",
+      "geocode": {
+        "lat": 31.461,
+        "lon": 35.004,
+        "place": "Ізраїль",
+        "country": "IL",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-2884e03eceeb",
+      "text": "“A lot of people stop and give me a piece of their mind. They tell me to go get a job. I say, ‘God, I'm almost 80. Do I get to quit working?’” he added with a small laugh. https://www. mprnews.org/story/2026/12/09/c harges-vietnam-war-veteran-paul-mock-assaulted-while-protesting-ice-near-whipple # Minneapolis # ICE # protest",
+      "url": "https://hachyderm.io/@rationaldoge/117759049609180111",
+      "platform": "mastodon",
+      "author": "rationaldoge@hachyderm.io",
+      "published": "2026-12-09T23:54:58.000Z",
+      "date": "2026-12-10",
+      "geocode": {
+        "lat": 16.651,
+        "lon": 106.301,
+        "place": "В'єтнам",
+        "country": "VN",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-0ffea70dd9a4",
+      "text": "У Тернополі було чути звук вибуху, повідомили кореспонденти Суспільного.",
+      "url": "https://t.me/suspilnenews/80738",
+      "platform": "telegram",
+      "author": "СУСПІЛЬНЕ НОВИНИ",
+      "published": "2026-12-09T23:53:32.000Z",
+      "date": "2026-12-10",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-71d7991a278a",
+      "text": "There are 699 days until the next theoretical Presidential Election and 773 days until the next optional Inauguration Day. Presidency/Regime progress: ████▒▒▒▒▒▒ 49% Until Next Inauguration : ████▒▒▒▒▒▒ 47% #protest Trump Action Tracker | Keeping...",
+      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:r73kjlwfdyge5x2laitip3pc/post/3n4bhuyks7j27",
+      "platform": "mastodon",
+      "author": "uspol.skyfleet.blue@bsky.brid.gy",
+      "published": "2026-12-09T23:03:00.958Z",
+      "date": "2026-12-10",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-9bf16a99f318",
+      "text": "Bürstadt (ots) - Am Donnerstag (03.12.) ereignete sich gegen 12:40 Uhr ein Verkehrsunfall in der Frankensteinstraße in 68642 Bürstadt-Bobstadt. Bei dem Verkehrsunfall kam ein 75-jähriger Fahrzeugführer eines weißen BMW`s aus bislang ... https://www. presseportal.de/blaulicht/pm/4 969/6407153 # BMW # Explosion # Fahrzeugführer # Person # Totalschaden # Transport # Transportnotfall # Unfall # Verkeh",
+      "url": "https://freie-re.de/@blaulicht/117758835368614151",
+      "platform": "mastodon",
+      "author": "blaulicht@freie-re.de",
+      "published": "2026-12-09T23:00:29.000Z",
+      "date": "2026-12-10",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-3895ea4d64d9",
+      "text": "Bürstadt (ots) - Am Donnerstag (03.12.) ereignete sich gegen 12:40 Uhr ein Verkehrsunfall in der Frankensteinstraße in 68642 Bürstadt-Bobstadt. Bei dem Verkehrsunfall kam ein 75-jähriger Fahrzeugführer eines weißen BMW`s aus bislang ... https://www. presseportal.de/blaulicht/pm/4 969/6407153 # BMW # Explosion # Fahrzeugführer # Person # Totalschaden # Transport # Transportnotfall # Unfall # Verkeh",
+      "url": "https://freie-re.de/@blaulicht/117758826309668852",
+      "platform": "mastodon",
+      "author": "blaulicht@freie-re.de",
+      "published": "2026-12-09T22:58:10.000Z",
+      "date": "2026-12-09",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-2e65830b2890",
+      "text": "The drone that flew into Moldovan territory today is a jet-powered \"Geran-4\". Earlier today, Moldova's Ministry of Defense reported that two drones entered Moldovan airspace, and one soon disappeared from radar following an explosion near the border with Ukraine.",
+      "url": "https://t.me/wartranslated/20942",
+      "platform": "telegram",
+      "author": "WarTranslated",
+      "published": "2026-12-09T21:33:41.000Z",
       "date": "2026-12-09",
       "geocode": {
         "lat": 49.16,
@@ -282,57 +764,6 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-5369259c1fc9",
-      "text": "\"The # russian terrorist state does what the # russian terrorist state does!\" 🤬🤬🤬 From https:// t.me/warriorsukrainian 💔 The Ministry of Internal Affairs showed the first footage of the consequences of the # Russian attack on # Chernihiv # ukraine # putinisamasskiller # putinisawarcriminal @ kardinal691",
-      "url": "https://mastodon.online/@kardinal691/117758351286309204",
-      "platform": "mastodon",
-      "author": "kardinal691@mastodon.online",
-      "published": "2026-12-09T20:57:22.000Z",
-      "date": "2026-12-09",
-      "geocode": {
-        "lat": 49.16,
-        "lon": 31.253,
-        "place": "Україна",
-        "country": "UA",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-25211556e689",
-      "text": "Внаслідок атак на Чернігів постраждали 33 людини Станом на зараз внаслідок сьогоднішніх ворожих атак постраждали 33 людини, серед них 26 дорослих та 7 дітей. ukrinform.ua/rubric-regions/4193573-vnaslidok-atak-na-cernigiv-postrazdali-33-ludini.html #Ukraine #Україна #News #Новини",
-      "url": "https://www.ukrinform.ua/rubric-regions/4193573-vnaslidok-atak-na-cernigiv-postrazdali-33-ludini.html",
-      "platform": "mastodon",
-      "author": "ukrinform_ua@rss.anyfeed.cc",
-      "published": "2026-12-09T20:56:03.000Z",
-      "date": "2026-12-09",
-      "geocode": {
-        "lat": 49.16,
-        "lon": 31.253,
-        "place": "Україна",
-        "country": "UA",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-b1cce2e7309f",
-      "text": "📰 Russian attacks hit energy infrastructure, power outages affect seven regions 🔗 https://www. ukrinform.net/rubric-economy/4 193304-russian-attacks-hit-energy-infrastructure-power-outages-affect-seven-regions.html # News # RussianInvasion # RussianWar # Ukraine",
-      "url": "https://masto.ai/@ukraine/117758334713581951",
-      "platform": "mastodon",
-      "author": "ukraine@masto.ai",
-      "published": "2026-12-09T20:53:09.000Z",
-      "date": "2026-12-09",
-      "geocode": {
-        "lat": 49.16,
-        "lon": 31.253,
-        "place": "Україна",
-        "country": "UA",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
       "id": "s-9a116b693d41",
       "text": "Buschhof - Gemeinde Lärz (ots) - Am 09.12.2026 um 16:08 Uhr kam es auf einer Kreisstraße in der Gemeinde Lärz zwischen Buschhof und Sewekow, zu einem schweren Verkehrsunfall. Ein mit vier Personen besetzter Pkw Seat aus Richtung Sewekow kommend, ... https://www. presseportal.de/blaulicht/pm/1 08747/6407147 # DEKRA # Explosion # Gemeinde # Invalidität # Krankenhäuser # Lastkraftwagen # Personenkraf",
       "url": "https://freie-re.de/@blaulicht/117758281198925931",
@@ -355,57 +786,6 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-5bec0822ff22",
-      "text": "When you're in town for a progress review, it's best not to be attacked by the good guy's drones. # FBI # Ukraine # Russia # Moscow https:// mastodon.ie/@EugeneMcParland/1 17758145953185604",
-      "url": "https://mastodon.stevesworld.co/@steter/117758274231701299",
-      "platform": "mastodon",
-      "author": "steter@mastodon.stevesworld.co",
-      "published": "2026-12-09T20:37:46.000Z",
-      "date": "2026-12-09",
-      "geocode": {
-        "lat": 55.7558,
-        "lon": 37.6173,
-        "place": "Москва",
-        "country": "RU",
-        "precision": "місто"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-db144ea7bf9f",
-      "text": "\"The # russian terrorist state does what the # russian terrorist state does!\" 🤬🤬🤬 From https:// t.me/warriorsukrainian 😢 The number of injured of the enemy attack on the central part of # Chernihiv has increased to 25, seven of them are children. Police officers are recording the consequences of the attacks and helping the injured people. # ukraine # putinisamasskiller # putinisawarcriminal @ ",
-      "url": "https://mastodon.online/@kardinal691/117758270056502748",
-      "platform": "mastodon",
-      "author": "kardinal691@mastodon.online",
-      "published": "2026-12-09T20:36:43.000Z",
-      "date": "2026-12-09",
-      "geocode": {
-        "lat": 49.16,
-        "lon": 31.253,
-        "place": "Україна",
-        "country": "UA",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-6fe7d39c657a",
-      "text": "KYIV INDEPENDENT: 'Vile war crime' — Russia attacks shopping mall in Chernihiv, injures 22, including 4-year-old child https:// kyivindependent.com/russia-att acks-central-chernihiv-injurs-17-including-4-year-old-child/ In August 2026, President Volodymyr Zelensky warned that Russia was deliberately targeting supermarket warehouses, distribution centers, and stores. # Ukraine",
-      "url": "https://mstdn.social/@ukrdef/117758264204981600",
-      "platform": "mastodon",
-      "author": "ukrdef@mstdn.social",
-      "published": "2026-12-09T20:35:13.000Z",
-      "date": "2026-12-09",
-      "geocode": {
-        "lat": 50.4501,
-        "lon": 30.5234,
-        "place": "Київ",
-        "country": "UA",
-        "precision": "місто"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
       "id": "s-123f8a97d752",
       "text": "Buschhof - Gemeinde Lärz (ots) - Am 09.12.2026 um 16:08 Uhr kam es auf einer Kreisstraße in der Gemeinde Lärz zwischen Buschhof und Sewekow, zu einem schweren Verkehrsunfall. Ein mit vier Personen besetzter Pkw Seat aus Richtung Sewekow kommend, ... https://www. presseportal.de/blaulicht/pm/1 08747/6407147 # DEKRA # Explosion # Gemeinde # Invalidität # Krankenhäuser # Lastkraftwagen # Personenkraf",
       "url": "https://freie-re.de/@blaulicht/117758236530064875",
@@ -414,23 +794,6 @@
       "published": "2026-12-09T20:28:11.000Z",
       "date": "2026-12-09",
       "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-5d1eb8a6aa24",
-      "text": "Росіяни цілий день тероризують Чернігів та район: під ударом виключно цивільні об'єкти – ТЦ, приватні житлові будинки та дитячий садок. У центральній частині міста наразі відомо про 26 постраждалих, серед яких 7 дітей. На місці другого влучання поранені ще 2 людини. Місто досі продовжують атакувати реактивні дрони, лунають вибухи. #Ukraine #Україна #Новини",
-      "url": "https://tg.anyfeed.cc/post/lachentyt-70792",
-      "platform": "mastodon",
-      "author": "lachentyt@tg.anyfeed.cc",
-      "published": "2026-12-09T20:25:23.000Z",
-      "date": "2026-12-09",
-      "geocode": {
-        "lat": 49.16,
-        "lon": 31.253,
-        "place": "Україна",
-        "country": "UA",
-        "precision": "країна"
-      },
       "confidence": "неперевірений сигнал"
     },
     {
@@ -447,6 +810,40 @@
         "place": "Берлін",
         "country": "DE",
         "precision": "місто"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-4779eae83d66",
+      "text": "Тут Герасимовву привіт передають #Protest #Belarus #News",
+      "url": "https://uk.tg.anyfeed.cc/post/worldprotest-68883",
+      "platform": "mastodon",
+      "author": "worldprotest@uk.tg.anyfeed.cc",
+      "published": "2026-12-09T20:15:54.000Z",
+      "date": "2026-12-09",
+      "geocode": {
+        "lat": 53.531,
+        "lon": 28.033,
+        "place": "Білорусь",
+        "country": "BY",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-6df713e9956f",
+      "text": "Тут Герасимовву привет передают #Protest #Belarus #News",
+      "url": "https://tg.anyfeed.cc/post/worldprotest-68883",
+      "platform": "mastodon",
+      "author": "worldprotest@tg.anyfeed.cc",
+      "published": "2026-12-09T20:15:54.000Z",
+      "date": "2026-12-09",
+      "geocode": {
+        "lat": 53.531,
+        "lon": 28.033,
+        "place": "Білорусь",
+        "country": "BY",
+        "precision": "країна"
       },
       "confidence": "неперевірений сигнал"
     },
@@ -529,17 +926,6 @@
       "platform": "mastodon",
       "author": "uspol.skyfleet.blue@bsky.brid.gy",
       "published": "2026-12-09T19:03:01.008Z",
-      "date": "2026-12-09",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-2b51c589fd0e",
-      "text": "Стався вибух на парковці біля супермаркету у Дніпровському районі. Одна людина загинула , ще троє, попередньо, травмовані. На місці працює криміналістична лабораторія, встановлюють обставини, повідомили кореспонденти Суспільного. Фото: Поліція Дніпропетровщини",
-      "url": "https://t.me/suspilnenews/80730",
-      "platform": "telegram",
-      "author": "СУСПІЛЬНЕ НОВИНИ",
-      "published": "2026-12-09T18:48:34.000Z",
       "date": "2026-12-09",
       "geocode": null,
       "confidence": "неперевірений сигнал"
@@ -708,17 +1094,6 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-b2bdf3fae70c",
-      "text": "🇲🇩 🛵 Полиция Молдовы ведёт расследование после инцидента в селе Тырнова Единетского района, где в лесной полосе упал БПЛА. Об этом говорится в опубликованном ведомством сообщении: согласно предварительным данным, а также на основании осмотра места падения дрона, предположительно речь идёт о российском БПЛА \"Герань\", вторгшемся в воздушное пространство страны. Установлено место удара и взрыва, в",
-      "url": "https://t.me/radiosvoboda/108013",
-      "platform": "telegram",
-      "author": "Radio Svoboda",
-      "published": "2026-12-09T15:39:17.000Z",
-      "date": "2026-12-09",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
       "id": "s-615b0494e9a5",
       "text": "ALL POWER TO THE PEOPLE | Poster 40x60 cm https:// collactivist.myspreadshop.de/a ll+power+to+the+people-A69e91d2b3105e74fbef117ec?productType=1305&sellable=ZNeeraR8GwhMY3NXeJ08-1305-202&appearance=1&size=29 # aktivismus # gesellschaftskritik # empowerment # solidarität # gerechtigkeit # systemwandel # protest # politisch # feminismus # klimagerechtigkeit # umweltbewusstsein # kollektiv # kollekti",
       "url": "https://mastodon.social/@collactivist/117757066368535938",
@@ -869,23 +1244,6 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-34e3338d8d23",
-      "text": "Лучшее #Protest #Belarus #News",
-      "url": "https://tg.anyfeed.cc/post/worldprotest-68880",
-      "platform": "mastodon",
-      "author": "worldprotest@tg.anyfeed.cc",
-      "published": "2026-12-09T14:30:10.000Z",
-      "date": "2026-12-09",
-      "geocode": {
-        "lat": 53.531,
-        "lon": 28.033,
-        "place": "Білорусь",
-        "country": "BY",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
       "id": "s-5a6e18a91c95",
       "text": "Aalen (ots) - Winterbach: Unfall auf der Bundesstraße Ein 36 Jahre alter VW-Fahrer befuhr am Mittwoch kurz vor 7:30 Uhr die B29 in Richtung Stuttgart und bemerkte zu spät, dass der vor ihm fahrende 31-jährige BMW-Fahrer verkehrsbedingt bremsen ... https://www. presseportal.de/blaulicht/pm/1 10969/6407013 # B29 # Explosion # Invalidität # Kriminalpolizei # Transport # Transportnotfall # VW # Verkeh",
       "url": "https://freie-re.de/@blaulicht/117756792520713766",
@@ -905,57 +1263,6 @@
       "published": "2026-12-09T13:58:30.000Z",
       "date": "2026-12-09",
       "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-87dc7e517ae2",
-      "text": "Наочний приклад як росіяни перебільшують розмір писюна #Protest #Belarus #News",
-      "url": "https://uk.tg.anyfeed.cc/post/worldprotest-68879",
-      "platform": "mastodon",
-      "author": "worldprotest@uk.tg.anyfeed.cc",
-      "published": "2026-12-09T13:41:17.000Z",
-      "date": "2026-12-09",
-      "geocode": {
-        "lat": 53.531,
-        "lon": 28.033,
-        "place": "Білорусь",
-        "country": "BY",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-f4d66fcbfa62",
-      "text": "Наглядный пример как русские преувеличивают размер писюна #Protest #Belarus #News",
-      "url": "https://tg.anyfeed.cc/post/worldprotest-68879",
-      "platform": "mastodon",
-      "author": "worldprotest@tg.anyfeed.cc",
-      "published": "2026-12-09T13:41:17.000Z",
-      "date": "2026-12-09",
-      "geocode": {
-        "lat": 53.531,
-        "lon": 28.033,
-        "place": "Білорусь",
-        "country": "BY",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-d1d8666a3d9e",
-      "text": "Вибухи в Києві, повідомляють наші кореспонденти. У столиці оголошена дронова небезпека.",
-      "url": "https://t.me/suspilnenews/80718",
-      "platform": "telegram",
-      "author": "СУСПІЛЬНЕ НОВИНИ",
-      "published": "2026-12-09T13:37:40.000Z",
-      "date": "2026-12-09",
-      "geocode": {
-        "lat": 50.4501,
-        "lon": 30.5234,
-        "place": "Київ",
-        "country": "UA",
-        "precision": "місто"
-      },
       "confidence": "неперевірений сигнал"
     },
     {
@@ -987,34 +1294,6 @@
       "platform": "mastodon",
       "author": "blaulicht@freie-re.de",
       "published": "2026-12-09T13:09:12.000Z",
-      "date": "2026-12-09",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-9e1c4abd75ac",
-      "text": "27% опитаних росіян хотіли б поставити питання Путіну або попросити про закінчення СВО. Серед варіантів відповідей були такі: \"Коли закінчиться СВО?\", \"Закінчіть СВО\", \"Коли домовитеся?\", \"Коли наші хлопці перестануть гинути?\", \"Просимо незабаром вирішити питання по війні\", \"Коли закінчиться війна і батьки повернуться до дітей?\" #Protest #Belarus #News",
-      "url": "https://uk.tg.anyfeed.cc/post/worldprotest-68878",
-      "platform": "mastodon",
-      "author": "worldprotest@uk.tg.anyfeed.cc",
-      "published": "2026-12-09T12:11:33.000Z",
-      "date": "2026-12-09",
-      "geocode": {
-        "lat": 53.531,
-        "lon": 28.033,
-        "place": "Білорусь",
-        "country": "BY",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-fd4424e23d5d",
-      "text": "27% опрошенных россиян хотели&nbsp;бы задать вопрос Путину или попросить об&nbsp;окончании «СВО». Среди вариантов ответов были такие: «Когда закончится СВО?», «Закончите СВО», «Когда договоритесь?», «Когда наши парни перестанут погибать?», «Просим в&nbsp;скором времени решить вопрос по&nbsp;войне», «Когда закончится война и&nbsp;отцы вернутся к&nbsp;детям?», «Для чего нужно СВО и&nbsp;когда законч",
-      "url": "https://tg.anyfeed.cc/post/worldprotest-68878",
-      "platform": "mastodon",
-      "author": "worldprotest@tg.anyfeed.cc",
-      "published": "2026-12-09T12:11:33.000Z",
       "date": "2026-12-09",
       "geocode": null,
       "confidence": "неперевірений сигнал"
@@ -1081,23 +1360,6 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-971f8933a818",
-      "text": "LIVE: Lebanese security forces reopened most roads in and around # Beirut after Wednesday morning’s protests. # Lebanon # Hezbollah # protest https://www. thelevantfiles.org/2026/12/liv e-hezbollah-supporters-block-roads.html",
-      "url": "https://mastodon.social/@thelevantfiles/117756044467876335",
-      "platform": "mastodon",
-      "author": "thelevantfiles",
-      "published": "2026-12-09T11:10:43.384Z",
-      "date": "2026-12-09",
-      "geocode": {
-        "lat": 33.8938,
-        "lon": 35.5018,
-        "place": "Бейрут",
-        "country": "LB",
-        "precision": "місто"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
       "id": "s-46a353b9ee73",
       "text": "Menden (ots) - Ein 13-Jähriger hat sich am Dienstag mit einem Böller einen Finger teilweise abgetrennt. Vier weitere 14- bzw. 15-jährige Mädchen klagten über Piepen im Ohr und erlitten einen Schock. Nach dem bisherigen Stand versuchte der ... https://www. presseportal.de/blaulicht/pm/6 5850/6406746 # Brücke # Böller # Explosion # Feuerwerkskörper # Geldbuße # Gesetz # Knallkörper # Kriminalität # ",
       "url": "https://freie-re.de/@blaulicht/117756038108659419",
@@ -1117,187 +1379,6 @@
       "published": "2026-12-09T11:05:37.000Z",
       "date": "2026-12-09",
       "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-88f84b55a48c",
-      "text": "There are 699 days until the next theoretical Presidential Election and 773 days until the next optional Inauguration Day. Presidency/Regime progress: ████▒▒▒▒▒▒ 49% Until Next Inauguration : ████▒▒▒▒▒▒ 47% #protest Trump Action Tracker | Keeping...",
-      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:r73kjlwfdyge5x2laitip3pc/post/3n4a7njo5mq23",
-      "platform": "mastodon",
-      "author": "uspol.skyfleet.blue@bsky.brid.gy",
-      "published": "2026-12-09T11:03:00.788Z",
-      "date": "2026-12-09",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-7712326e2acd",
-      "text": "ЗС РФ взяли під контроль Одарівку та Синє в Запорізькій області - Герасимов #Protest #Belarus #News",
-      "url": "https://uk.tg.anyfeed.cc/post/worldprotest-68877",
-      "platform": "mastodon",
-      "author": "worldprotest@uk.tg.anyfeed.cc",
-      "published": "2026-12-09T10:57:58.000Z",
-      "date": "2026-12-09",
-      "geocode": {
-        "lat": 53.531,
-        "lon": 28.033,
-        "place": "Білорусь",
-        "country": "BY",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-f576d99650cb",
-      "text": "ВС РФ взяли под контроль Одаровку и Блакитное в Запорожской области - Герасимов #Protest #Belarus #News",
-      "url": "https://tg.anyfeed.cc/post/worldprotest-68877",
-      "platform": "mastodon",
-      "author": "worldprotest@tg.anyfeed.cc",
-      "published": "2026-12-09T10:57:58.000Z",
-      "date": "2026-12-09",
-      "geocode": {
-        "lat": 53.531,
-        "lon": 28.033,
-        "place": "Білорусь",
-        "country": "BY",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-857dbd1d3563",
-      "text": "Любо-дорого зараз читати реакції Z-каналів на чергове наркоманське марення Герасимова. Але тепер стало зрозуміло, куди зникли 27 кг кокаїну з російського посольства в Колумбії. #Protest #Belarus #News",
-      "url": "https://uk.tg.anyfeed.cc/post/worldprotest-68876",
-      "platform": "mastodon",
-      "author": "worldprotest@uk.tg.anyfeed.cc",
-      "published": "2026-12-09T10:57:13.000Z",
-      "date": "2026-12-09",
-      "geocode": {
-        "lat": 53.531,
-        "lon": 28.033,
-        "place": "Білорусь",
-        "country": "BY",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-46882af74efe",
-      "text": "Любо-дорого сейчас читать реакции Z-каналов на очередной наркоманский бред Герасимова. Но теперь хоть стало понятно, куда пропали 27 кг кокаина из российского посольства в Колумбии #Protest #Belarus #News",
-      "url": "https://tg.anyfeed.cc/post/worldprotest-68876",
-      "platform": "mastodon",
-      "author": "worldprotest@tg.anyfeed.cc",
-      "published": "2026-12-09T10:57:13.000Z",
-      "date": "2026-12-09",
-      "geocode": {
-        "lat": 53.531,
-        "lon": 28.033,
-        "place": "Білорусь",
-        "country": "BY",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-1d266010ca16",
-      "text": "ЗС РФ вийшли на підступи до Запоріжжя, до межі залишилося 2 км, заявив Герасимов. 🤡️🤡️🤡️ #Protest #Belarus #News",
-      "url": "https://uk.tg.anyfeed.cc/post/worldprotest-68875",
-      "platform": "mastodon",
-      "author": "worldprotest@uk.tg.anyfeed.cc",
-      "published": "2026-12-09T10:50:32.000Z",
-      "date": "2026-12-09",
-      "geocode": {
-        "lat": 53.531,
-        "lon": 28.033,
-        "place": "Білорусь",
-        "country": "BY",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-10334d8caff2",
-      "text": "ВС РФ вышли на подступы к Запорожью, до городской черты осталось 2 км, заявил Герасимов. 🤡️🤡️🤡️ #Protest #Belarus #News",
-      "url": "https://tg.anyfeed.cc/post/worldprotest-68875",
-      "platform": "mastodon",
-      "author": "worldprotest@tg.anyfeed.cc",
-      "published": "2026-12-09T10:50:32.000Z",
-      "date": "2026-12-09",
-      "geocode": {
-        "lat": 53.531,
-        "lon": 28.033,
-        "place": "Білорусь",
-        "country": "BY",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-5e7ddde4772a",
-      "text": "Ведуться бойові дії зі звільнення Покровського на Дніпропетровщині, повідомив Герасимов. 🤡️🤡️🤡️ #Protest #Belarus #News",
-      "url": "https://uk.tg.anyfeed.cc/post/worldprotest-68874",
-      "platform": "mastodon",
-      "author": "worldprotest@uk.tg.anyfeed.cc",
-      "published": "2026-12-09T10:48:13.000Z",
-      "date": "2026-12-09",
-      "geocode": {
-        "lat": 53.531,
-        "lon": 28.033,
-        "place": "Білорусь",
-        "country": "BY",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-3ff02eabda96",
-      "text": "Ведутся боевые действия по освобождению Покровского в Днепропетровской области, сообщил Герасимов. 🤡️🤡️🤡️ #Protest #Belarus #News",
-      "url": "https://tg.anyfeed.cc/post/worldprotest-68874",
-      "platform": "mastodon",
-      "author": "worldprotest@tg.anyfeed.cc",
-      "published": "2026-12-09T10:48:13.000Z",
-      "date": "2026-12-09",
-      "geocode": {
-        "lat": 53.531,
-        "lon": 28.033,
-        "place": "Білорусь",
-        "country": "BY",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-93add99ccc1a",
-      "text": "🤡️🤡️🤡️ ЗС РФ завершили звільнення Орєхова, повідомив Герасимов. #Protest #Belarus #News",
-      "url": "https://uk.tg.anyfeed.cc/post/worldprotest-68873",
-      "platform": "mastodon",
-      "author": "worldprotest@uk.tg.anyfeed.cc",
-      "published": "2026-12-09T10:46:50.000Z",
-      "date": "2026-12-09",
-      "geocode": {
-        "lat": 53.531,
-        "lon": 28.033,
-        "place": "Білорусь",
-        "country": "BY",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-3590d09f6508",
-      "text": "🤡️🤡️🤡️ ВС РФ завершили освобождение Орехова, сообщил Герасимов. #Protest #Belarus #News",
-      "url": "https://tg.anyfeed.cc/post/worldprotest-68873",
-      "platform": "mastodon",
-      "author": "worldprotest@tg.anyfeed.cc",
-      "published": "2026-12-09T10:46:50.000Z",
-      "date": "2026-12-09",
-      "geocode": {
-        "lat": 53.531,
-        "lon": 28.033,
-        "place": "Білорусь",
-        "country": "BY",
-        "precision": "країна"
-      },
       "confidence": "неперевірений сигнал"
     },
     {
@@ -1406,23 +1487,6 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-cc7ce5c15638",
-      "text": "Fire Point confirmed the strike on five aircraft at the \"Savasleyka\" airbase in Russia. On November 25, the Defense Forces of Ukraine attacked the airfield, from which \"Kinzhal\" missile carriers take off, using FP-1 drones. According to the company, three MiG-31I and two Su-34 jets were damaged and put out of action.",
-      "url": "https://t.me/wartranslated/20921",
-      "platform": "telegram",
-      "author": "WarTranslated",
-      "published": "2026-12-08T21:50:44.000Z",
-      "date": "2026-12-08",
-      "geocode": {
-        "lat": 49.16,
-        "lon": 31.253,
-        "place": "Україна",
-        "country": "UA",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
       "id": "s-733934d52676",
       "text": "⚠️🇵🇱Poland suspects two Turkish collaborative spies of sabotage involving Starlink station on Russian intelligence orders (more) https://www. pravda.com.ua/eng/news/2026/12 /08/8066733/ # Ukraine # Poland # Warsaw # Krakow # Press # Kyiv # Odesa # Lviv # Kharkiv # Vote2028 # Democrats # Kherson # Berlin # Brussels # Turkey # USA # America # France # Germany # UK # US # PACE # CoE # Paris # Londo",
       "url": "https://mastodon.online/@SocraticEthics/117752879448557778",
@@ -1446,94 +1510,6 @@
       "platform": "mastodon",
       "author": "blaulicht@freie-re.de",
       "published": "2026-12-08T21:22:27.000Z",
-      "date": "2026-12-08",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-957d3533a72e",
-      "text": "Recklinghausen (ots) - Nach der Explosion in einem Mehrfamilienhaus wurde am Abend gegen 20:00 h ein Mann tot in den Trümmern des Hauses aufgefunden. Ein weiterer Mann war bereits am Nachmittag, kurz nach der Explosion verletzt aufgefunden worden. ... https://www. presseportal.de/blaulicht/pm/4 2900/6406379 # Explosion # Invalidität # Katastrophe # Krankenhaus # Mehrfamilienhaus # Transport",
-      "url": "https://freie-re.de/@blaulicht/117752738995290881",
-      "platform": "mastodon",
-      "author": "blaulicht@freie-re.de",
-      "published": "2026-12-08T21:10:05.000Z",
-      "date": "2026-12-08",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-2d15ae2c4775",
-      "text": "Recklinghausen (ots) - Seit 15:40 Uhr sind Einsatzkräfte der Polizei und der Feuerwehr an der Straße \"An der Aue\" im Einsatz. Dort kam es zu einer Explosion im Bereich eines Mehrfamilienhauses. Nach bisherigen Erkenntnissen wurden mehrere Personen ... https://www. presseportal.de/blaulicht/pm/4 2900/6406342 # Einsatzkräfte # Explosion # Feuerwehr # Gesetz # InnereSicherheit # Invalidität # Krimina",
-      "url": "https://freie-re.de/@blaulicht/117751889318772339",
-      "platform": "mastodon",
-      "author": "blaulicht@freie-re.de",
-      "published": "2026-12-08T17:34:00.000Z",
-      "date": "2026-12-08",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-7c319fbd739b",
-      "text": "Recklinghausen (ots) - Seit 15:40 Uhr sind Einsatzkräfte der Polizei und der Feuerwehr an der Straße \"An der Aue\" im Einsatz. Dort kam es zu einer Explosion im Bereich eines Mehrfamilienhauses. Nach bisherigen Erkenntnissen wurden mehrere Personen ... https://www. presseportal.de/blaulicht/pm/4 2900/6406342 # Einsatzkräfte # Explosion # Feuerwehr # Gesetz # InnereSicherheit # Invalidität # Krimina",
-      "url": "https://freie-re.de/@blaulicht/117751775718519289",
-      "platform": "mastodon",
-      "author": "blaulicht@freie-re.de",
-      "published": "2026-12-08T17:05:07.000Z",
-      "date": "2026-12-08",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-2a54a57c00de",
-      "text": "Heidelberg (ots) - Am Montagmorgen gegen 07:30 Uhr kam es auf der Ziegelhäuser Landstraße zu einem Unfall, bei dem ein bislang unbekannter Autofahrer eine 18-jährige Fußgängerin mit seinem Fahrzeug erfasste und im Anschluss von der Unfallstelle ... https://www. presseportal.de/blaulicht/pm/1 4915/6406336 # Auto # Autofahrer # Automobil # Explosion # Fahrzeug # Fußgänger # Fußgängerin # Transport #",
-      "url": "https://freie-re.de/@blaulicht/117751757585156379",
-      "platform": "mastodon",
-      "author": "blaulicht@freie-re.de",
-      "published": "2026-12-08T17:00:30.000Z",
-      "date": "2026-12-08",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-ab4ef275b161",
-      "text": "Hannover (ots) - Am Montagnachmittag, 07.12.2026, hat eine 46-jährige Radfahrerin bei einem Verkehrsunfall im Bereich Celler Straße, Ecke Herschelstraße schwere Verletzungen erlitten. Die Polizei sucht Zeuginnen und Zeugen. Nach bisherigen ... https://www. presseportal.de/blaulicht/pm/6 6841/6406334 # Abbiegeunfall # Bahn # Bahnunglück # Explosion # Invalidität # Radfahrerin # Transport # Verkehrs",
-      "url": "https://freie-re.de/@blaulicht/117751746827260053",
-      "platform": "mastodon",
-      "author": "blaulicht@freie-re.de",
-      "published": "2026-12-08T16:57:46.000Z",
-      "date": "2026-12-08",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-2171f25d90bc",
-      "text": "Heidelberg (ots) - Am Montagmorgen gegen 07:30 Uhr kam es auf der Ziegelhäuser Landstraße zu einem Unfall, bei dem ein bislang unbekannter Autofahrer eine 18-jährige Fußgängerin mit seinem Fahrzeug erfasste und im Anschluss von der Unfallstelle ... https://www. presseportal.de/blaulicht/pm/1 4915/6406336 # Auto # Autofahrer # Automobil # Explosion # Fahrzeug # Fußgänger # Fußgängerin # Transport #",
-      "url": "https://freie-re.de/@blaulicht/117751707036219203",
-      "platform": "mastodon",
-      "author": "blaulicht@freie-re.de",
-      "published": "2026-12-08T16:47:39.000Z",
-      "date": "2026-12-08",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-8202c1fc67cf",
-      "text": "Hannover (ots) - Am Montagnachmittag, 07.12.2026, hat eine 46-jährige Radfahrerin bei einem Verkehrsunfall im Bereich Celler Straße, Ecke Herschelstraße schwere Verletzungen erlitten. Die Polizei sucht Zeuginnen und Zeugen. Nach bisherigen ... https://www. presseportal.de/blaulicht/pm/6 6841/6406334 # Abbiegeunfall # Bahn # Bahnunglück # Explosion # Invalidität # Radfahrerin # Transport # Verkehrs",
-      "url": "https://freie-re.de/@blaulicht/117751697174693929",
-      "platform": "mastodon",
-      "author": "blaulicht@freie-re.de",
-      "published": "2026-12-08T16:45:08.000Z",
-      "date": "2026-12-08",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-beda6c1bfe46",
-      "text": "In Oer-Erkenschwick im Kreis Recklinghausen hat sich eine Explosion ereignet. Ein Mehrfamilienhaus ging in Flammen auf. # WDR # Explosion # Oer-Erkenschwick # Brand # Hausstürztteilweiseein # NRW Haus in Flammen: Großeinsatz der Feuwehr nach Explosion in Mehrfamilienhaus in Oer-Erkenschwick",
-      "url": "https://squeet.me/display/962c3e10-66c3186f-d7c5ecbd4d3272db",
-      "platform": "mastodon",
-      "author": "wdr@squeet.me",
-      "published": "2026-12-08T16:43:22.000Z",
       "date": "2026-12-08",
       "geocode": null,
       "confidence": "неперевірений сигнал"
