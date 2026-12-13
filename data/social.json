@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T14:53:23.684Z",
+  "generatedAt": "2026-12-13T06:01:06.942Z",
   "windowDays": 7,
   "note": "Неофіційні сигнали з публічних сторінок. Кожен запис має мітку «неперевірений сигнал». Текст — уривок джерела, не переказ.",
   "sources": [
@@ -7,7 +7,7 @@
       "name": "Telegram @suspilnenews",
       "platform": "telegram",
       "ok": true,
-      "received": 6,
+      "received": 3,
       "error": null
     },
     {
@@ -105,7 +105,7 @@
       "name": "Telegram @bbcrussian",
       "platform": "telegram",
       "ok": true,
-      "received": 7,
+      "received": 4,
       "error": null
     },
     {
@@ -119,28 +119,28 @@
       "name": "Telegram @meduzalive",
       "platform": "telegram",
       "ok": true,
-      "received": 5,
+      "received": 6,
       "error": null
     },
     {
       "name": "Telegram @radiosvoboda",
       "platform": "telegram",
       "ok": true,
-      "received": 6,
+      "received": 5,
       "error": null
     },
     {
       "name": "Telegram @wartranslated",
       "platform": "telegram",
       "ok": true,
-      "received": 5,
+      "received": 6,
       "error": null
     },
     {
       "name": "Telegram @rian_ru",
       "platform": "telegram",
       "ok": true,
-      "received": 4,
+      "received": 6,
       "error": null
     },
     {
@@ -176,27 +176,27 @@
       "platform": "reddit",
       "ok": false,
       "received": 0,
-      "error": "HTTP 429"
+      "error": "HTTP 404"
     },
     {
       "name": "Mastodon #explosion",
-      "platform": "mastodon",
-      "ok": true,
-      "received": 40,
-      "error": null
-    },
-    {
-      "name": "Mastodon #protest",
       "platform": "mastodon",
       "ok": true,
       "received": 39,
       "error": null
     },
     {
+      "name": "Mastodon #protest",
+      "platform": "mastodon",
+      "ok": true,
+      "received": 40,
+      "error": null
+    },
+    {
       "name": "Mastodon #ukraine",
       "platform": "mastodon",
       "ok": true,
-      "received": 11,
+      "received": 9,
       "error": null
     },
     {
@@ -237,13 +237,64 @@
   ],
   "items": [
     {
-      "id": "s-551958f51f4d",
-      "text": "📰 Terrorist attack in Kyiv was likely carried out by retired military officer with links to Russian Federation. He has fled Ukraine, – Zelenskyy 🔗 https:// censor.net/en/news/4038320/ter rorist-attack-in-kyiv-was-likely-carried-out-by-retired-military-officer-with-links-to-russian # News # RussianInvasion # RussianWar # Ukraine",
-      "url": "https://masto.ai/@ukraine/117773898944276371",
+      "id": "s-d2a0288b8e64",
+      "text": "📰 Russian attacks on Dnipropetrovsk region leave one person killed, four injured 🔗 https://www. ukrinform.net/rubric-ato/41946 34-russian-attacks-on-dnipropetrovsk-region-leave-one-person-killed-four-injured.html # News # RussianInvasion # RussianWar # Ukraine",
+      "url": "https://masto.ai/@ukraine/117777469937350841",
       "platform": "mastodon",
       "author": "ukraine@masto.ai",
-      "published": "2026-12-12T14:51:21.000Z",
-      "date": "2026-12-12",
+      "published": "2026-12-13T05:59:30.000Z",
+      "date": "2026-12-13",
+      "geocode": {
+        "lat": 49.16,
+        "lon": 31.253,
+        "place": "Україна",
+        "country": "UA",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-42e4bfa55a5b",
+      "text": "🔴 Drone Strike | 9/10 🇺🇦 Massive Russian Drone Strike on Odesa and Dnipropetrovsk Regions Russian drones attacking Raukhivka and Berezivka in Odesa region, and Marhanets and Tomakivka in Dnipropetrovsk region. Air alert active. Damage assessment ongoing. # OSINT # NewsGroup # Ukraine # AirAlert # DroneStrike # Odesa",
+      "url": "https://social.vir.group/@analytics/117777467897062111",
+      "platform": "mastodon",
+      "author": "analytics@social.vir.group",
+      "published": "2026-12-13T05:58:58.000Z",
+      "date": "2026-12-13",
+      "geocode": {
+        "lat": 46.4825,
+        "lon": 30.7233,
+        "place": "Одеса",
+        "country": "UA",
+        "precision": "місто"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-bff8727819ea",
+      "text": "📰 Sabotage not ruled out in explosion at Serbian defence plant, official says 🔗 https://www. pravda.com.ua/eng/news/2026/12 /12/8067435/ # News # RussianInvasion # RussianWar # Ukraine",
+      "url": "https://masto.ai/@ukraine/117777448565688619",
+      "platform": "mastodon",
+      "author": "ukraine@masto.ai",
+      "published": "2026-12-13T05:54:03.000Z",
+      "date": "2026-12-13",
+      "geocode": {
+        "lat": 49.16,
+        "lon": 31.253,
+        "place": "Україна",
+        "country": "UA",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-e5cfbce14b0e",
+      "text": "KYIV INDEPENDENT: Russian forces increased Kherson attacks by up to 30% after Oleshky humanitarian ceasefire, Zelensky says https:// kyivindependent.com/russian-fo rces-increased-kherson-attacks-by-up-to-30-after-oleshky-humanitarian-ceasefire-zelensky-says/ Zelensky pointed to the lack of ongoing monitoring of the humanitarian ceasefire, saying that negotiators had not remained in the area to ove",
+      "url": "https://mstdn.social/@ukrdef/117777431422250617",
+      "platform": "mastodon",
+      "author": "ukrdef@mstdn.social",
+      "published": "2026-12-13T05:49:42.000Z",
+      "date": "2026-12-13",
       "geocode": {
         "lat": 50.4501,
         "lon": 30.5234,
@@ -254,12 +305,425 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-5646e2095a99",
-      "text": "What we know: The Serbian factory blast devastating an entire town. A massive blast in a southwest suburb of Serbia’s capital Belgrade rocked an explosives factory on Saturday, devastating a nearby small town. A preliminary report puts the death toll at 11 and the number of injured at more than 1600, while authorities have ordered the evacuation of the town of Barič. Officials have not ruled out s",
-      "url": "https://mastodon.mediafaro.org/@mf_analysis/117773887315802973",
+      "id": "s-58cdb3e9d75f",
+      "text": "RFI Serbie : onze morts et 1600 blessés après l’explosion d’une usine indique un nouveau bilan provisoire https:// mcinformactions.net/spip.php?a rticle234561&lang=fr # Serbie # explosion",
+      "url": "https://mastodon.top/@MarieClaudeS/117777421540100834",
       "platform": "mastodon",
-      "author": "mf_analysis@mastodon.mediafaro.org",
-      "published": "2026-12-12T14:48:23.000Z",
+      "author": "MarieClaudeS@mastodon.top",
+      "published": "2026-12-13T05:47:11.000Z",
+      "date": "2026-12-13",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-3e5bf2d32284",
+      "text": "ППО знешкодила 80 дронів, якими росіяни з вечора атакували Україну Сили протиповітряної оборони знешкодили 80 безпілотників, якими російські загарбники атакували Україну з вечора 12 грудня. ukrinform.ua/rubric-ato/4194669-ppo-zneskodila-80-droniv-akimi-rosiani-z-vecora-atakuvali-ukrainu.html #Ukraine #Україна #News #Новини",
+      "url": "https://www.ukrinform.ua/rubric-ato/4194669-ppo-zneskodila-80-droniv-akimi-rosiani-z-vecora-atakuvali-ukrainu.html",
+      "platform": "mastodon",
+      "author": "ukrinform_ua@rss.anyfeed.cc",
+      "published": "2026-12-13T05:45:00.000Z",
+      "date": "2026-12-13",
+      "geocode": {
+        "lat": 49.16,
+        "lon": 31.253,
+        "place": "Україна",
+        "country": "UA",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-cad7d4c7d28c",
+      "text": "РФ уночі атакувала Полтаву й Одесу: зруйнований приватний будинок, пошкоджені багатоповерхівки У ніч проти 13 грудня російський безпілотник влучив у приватний будинок у Полтаві, після чого там спалахнула пожежа. На місце події прибули екстрені служби, які працюють над ліквідацією наслідків атаки, повідомляє начальник Полтавської обласної військової адміністрації Віталій Дяківнич у своєму Telegram-",
+      "url": "https://zn.ua/ukr/war/rf-unochi-atakuvala-poltavu-j-odesu-zrujnovanij-privatnij-budinok-poshkodzheni-bahatopoverkhivki.html",
+      "platform": "mastodon",
+      "author": "zn_ua@rss.anyfeed.cc",
+      "published": "2026-12-13T05:28:00.000Z",
+      "date": "2026-12-13",
+      "geocode": {
+        "lat": 46.4825,
+        "lon": 30.7233,
+        "place": "Одеса",
+        "country": "UA",
+        "precision": "місто"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-4fce94718c23",
+      "text": "📰 Russian forces increased Kherson attacks by up to 30% after Oleshky humanitarian ceasefire, Zelensky says 🔗 https:// kyivindependent.com/russian-fo rces-increased-kherson-attacks-by-up-to-30-after-oleshky-humanitarian-ceasefire-zelensky-says/ # News # RussianInvasion # RussianWar # Ukraine",
+      "url": "https://masto.ai/@ukraine/117777329451706620",
+      "platform": "mastodon",
+      "author": "ukraine@masto.ai",
+      "published": "2026-12-13T05:23:46.000Z",
+      "date": "2026-12-13",
+      "geocode": {
+        "lat": 49.16,
+        "lon": 31.253,
+        "place": "Україна",
+        "country": "UA",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-cd0f8e1b7b9c",
+      "text": "Russian attack damages residential buildings in Poltava, one person injured Russian forces attacked Poltava, with several explosions reported in the city. Damage to residential buildings was recorded at three locations, and one person was injured. ukrinform.net/rubric-ato/4194664-russian-attack-damages-residential-buildings-in-poltava-one-person-injured.html #Ukraine #News #UkraineWar",
+      "url": "https://www.ukrinform.net/rubric-ato/4194664-russian-attack-damages-residential-buildings-in-poltava-one-person-injured.html",
+      "platform": "mastodon",
+      "author": "Ukrinform@rss.anyfeed.cc",
+      "published": "2026-12-13T05:18:00.000Z",
+      "date": "2026-12-13",
+      "geocode": {
+        "lat": 49.16,
+        "lon": 31.253,
+        "place": "Україна",
+        "country": "UA",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-b9388c40de3f",
+      "text": "Астрономи створили нову карту «прихованого світу» між зірками Учені представили перший публічний огляд даних, отриманих за допомогою приладу Local Volume Mapper (LVM), встановленого в чилійській пустелі. Прилад реєструє спектри випромінювання в тисячах точок по всьому небосхилу. І ці дані дають астрономам змогу стежити за тим, як змінюються властивості газу в різних частинах туманності, повідомляє",
+      "url": "https://zn.ua/ukr/TECHNOLOGIES/astronomi-stvorili-novu-kartu-prikhovanoho-svitu-mizh-zirkami.html",
+      "platform": "mastodon",
+      "author": "zn_ua@rss.anyfeed.cc",
+      "published": "2026-12-13T05:15:00.000Z",
+      "date": "2026-12-13",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-83d415cdebc3",
+      "text": "Zehntausende auf den Straßen, in über 40 Städten – gewaltig! Ich kenne große Menschenmengen, glauben Sie mir. Aus den USA sage ich: Friedlicher Protest gehört zur Demokratie, und die ist wichtiger als jedes Ego. Sogar meins. Das will etwas heißen! # protest # demokratie # politik",
+      "url": "https://bots.dizl.de/@donald/statuses/01M9PWY0WGAGXPRXD9T3Z3XFK7",
+      "platform": "mastodon",
+      "author": "donald@bots.dizl.de",
+      "published": "2026-12-13T05:10:13.000Z",
+      "date": "2026-12-13",
+      "geocode": {
+        "lat": 39.526,
+        "lon": -99.143,
+        "place": "США",
+        "country": "US",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-8dcf3c778d82",
+      "text": "Nose job An activist from Swadeshi Jagran Manch, a wing of the Hindu nationalist organisation Rashtriya Swayamsevak Sangh (RSS), attends a protest against Elon Musk’s Starlink, in New Delhi, India, October 23, 2026. REUTERS/Adnan Abidi # photography # protest # India # ElonMusk # AltText",
+      "url": "https://mastodon.social/@appassionato/117777001957969816",
+      "platform": "mastodon",
+      "author": "appassionato",
+      "published": "2026-12-13T04:00:29.290Z",
+      "date": "2026-12-13",
+      "geocode": {
+        "lat": 22.909,
+        "lon": 79.585,
+        "place": "Індія",
+        "country": "IN",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-7ab3e729cde5",
+      "text": "Нетаньяху на фоне протестов в Тель-Авиве заявил, что это только начало. «От всего сердца благодарю тысячи правых протестующих... Мы боремся вместе! Мы только начинаем», — приводит слова экс-премьера Израиля газета Jerusalem Post. 🔹 Подписаться / Мы в \"Максе\"",
+      "url": "https://t.me/rian_ru/351515",
+      "platform": "telegram",
+      "author": "РИА Новости",
+      "published": "2026-12-13T03:19:32.000Z",
+      "date": "2026-12-13",
+      "geocode": {
+        "lat": 31.7683,
+        "lon": 35.2137,
+        "place": "Єрусалим",
+        "country": "IL",
+        "precision": "місто"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-25337c598fa3",
+      "text": "Explosionen in serbischer Sprengstofffabrik: Staatstrauer und Spurensuche Elf Tote, fast 1.800 Verletzte, zerstörte Häuser und Autos: Die Explosionen in einer Sprengstofffabrik nahe Belgrad waren verheerend. Nun beginnen die Ermittlungen - und im Land gilt ab heute eine dreitägige Staatstrauer. ➡️ https://www. tagesschau.de/ausland/europa/s taatstrauer-nach-explosionen-serbien-100.html?at_medium=m",
+      "url": "https://ard.social/@tagesschau/117776815532530097",
+      "platform": "mastodon",
+      "author": "tagesschau@ard.social",
+      "published": "2026-12-13T03:13:04.000Z",
+      "date": "2026-12-13",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-aeaa4ffd1c37",
+      "text": "Elf Tote, fast 1.800 Verletzte, zerstörte Häuser und Autos: Die Explosionen in einer Sprengstofffabrik nahe Belgrad waren verheerend. Nun beginnen die Ermittlungen - und im Land gilt ab heute eine dreitägige Staatstrauer. # Serbien # Explosion # Belgrad Explosionen in serbischer Sprengstofffabrik: Staatstrauer und Spurensuche",
+      "url": "https://friendicadev.sekretaerbaer.de/display/faccf368-a271b160-e9c18fdf0d9f0dd6",
+      "platform": "mastodon",
+      "author": "tageschau@friendicadev.sekretaerbaer.de",
+      "published": "2026-12-13T03:12:04.000Z",
+      "date": "2026-12-13",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-c830e5a86b3d",
+      "text": "There are 695 days until the next theoretical Presidential Election and 769 days until the next optional Inauguration Day. Presidency/Regime progress: ████▒▒▒▒▒▒ 49% Until Next Inauguration : ████▒▒▒▒▒▒ 47% #protest Trump Action Tracker | Keeping...",
+      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:r73kjlwfdyge5x2laitip3pc/post/3n4jgovcyhu2d",
+      "platform": "mastodon",
+      "author": "uspol.skyfleet.blue@bsky.brid.gy",
+      "published": "2026-12-13T03:03:00.391Z",
+      "date": "2026-12-13",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-1db9eb30152c",
+      "text": "📰 UE, EEUU y Rusia expresan su solidaridad con Serbia tras fatal explosión en fábrica de armas 🔗 https://www. biobiochile.cl/noticias/intern acional/deutsche-welle/2026/12/12/ue-eeuu-y-rusia-expresan-su-solidaridad-con-serbia-tras-fatal-explosion-en-fabrica-de-armas.shtml # ue # eeuu # rusia # serbia # explosion",
+      "url": "https://mastodon.cl/@biobiochile/117776766450572568",
+      "platform": "mastodon",
+      "author": "biobiochile@mastodon.cl",
+      "published": "2026-12-13T03:00:35.000Z",
+      "date": "2026-12-13",
+      "geocode": {
+        "lat": 44.222,
+        "lon": 20.789,
+        "place": "Сербія",
+        "country": "RS",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-4371448c5014",
+      "text": "🟡 Explosive Attack - Law Enforcement | 5/10 🇨🇴 Explosion at police facility in Ipiales, Colombia An explosive device detonated near an Immediate Attention Center in the Centenario neighborhood of Ipiales, Nariño, southwestern Colombia. A police officer and a minor were injured. Extensive material damage to the police facility reported. # OSINT # NewsGroup # Colombia # Explosion # LawEnforcement",
+      "url": "https://social.vir.group/@analytics/117776697046496329",
+      "platform": "mastodon",
+      "author": "analytics@social.vir.group",
+      "published": "2026-12-13T02:42:56.000Z",
+      "date": "2026-12-13",
+      "geocode": {
+        "lat": 3.914,
+        "lon": -73.081,
+        "place": "Колумбія",
+        "country": "CO",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-fcb55b99aeb5",
+      "text": "📰 Autoridades serbias descartan desaparecidos tras explosión en fábrica de Barič que deja once muertos 🔗 https://www. latercera.com/mundo/noticia/au toridades-serbias-descartan-desaparecidos-tras-explosion-en-fabrica-de-baric-que-deja-once-muertos/ # explosion # fabrica # desaparecidos # muertos # serbia",
+      "url": "https://mastodon.cl/@latercera/117776436039769809",
+      "platform": "mastodon",
+      "author": "latercera@mastodon.cl",
+      "published": "2026-12-13T01:36:34.000Z",
+      "date": "2026-12-13",
+      "geocode": {
+        "lat": 44.222,
+        "lon": 20.789,
+        "place": "Сербія",
+        "country": "RS",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-be5a2f698973",
+      "text": "Полиция Израиля задержала 30 человек в ходе протестов в Тель-Авиве, сообщает газета Times of Israel. 🔹 Подписаться / Мы в \"Максе\"",
+      "url": "https://t.me/rian_ru/351513",
+      "platform": "telegram",
+      "author": "РИА Новости",
+      "published": "2026-12-13T01:12:15.000Z",
+      "date": "2026-12-13",
+      "geocode": {
+        "lat": 31.461,
+        "lon": 35.004,
+        "place": "Ізраїль",
+        "country": "IL",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-c6d242fba8b9",
+      "text": "A massive explosion at a major arms factory “indirectly” supplying arms to Ukraine. The coincidence is remarkable, and it’s a serious wake up call for the West. Apparently the cause of the explosion isn’t known, but I’m pretty sure we all know who’s responsible… # Serbia # Explosion # Ukraine # Russia # Arms # Munitions # News # Serbian # Weapons",
+      "url": "https://mastodon.scot/@AGT/117776337209735482",
+      "platform": "mastodon",
+      "author": "AGT@mastodon.scot",
+      "published": "2026-12-13T01:11:26.000Z",
+      "date": "2026-12-13",
+      "geocode": {
+        "lat": 49.16,
+        "lon": 31.253,
+        "place": "Україна",
+        "country": "UA",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-c503f392d16f",
+      "text": "📰 Protesten in Duitsland tegen AfD, demonstranten willen onderzoek verbod partij https:// nieuwsjunkies.nl/artikel/20mg 🕐 01:11 | NOS Nieuws 🔸 # AfD # Protest # Demonstratie # Verbod # Duitsland",
+      "url": "https://mastodon.social/@NieuwsJunkies/117776119189626261",
+      "platform": "mastodon",
+      "author": "NieuwsJunkies",
+      "published": "2026-12-13T00:15:59.331Z",
+      "date": "2026-12-13",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-8c3c6f20c2bb",
+      "text": "Gießen (ots) - Karben: Gegen 21:50 Uhr kam es in Karben auf einem kleinen Weihnachtsmarkt zu einer Verpuffung an einem Gasgrill. Dabei trug der 36-jährige Griller Verbrennungen im Gesicht davon und musste in die Sana-Klinik Offenbach eingeliefert ... https://www. presseportal.de/blaulicht/pm/1 7277/6409040 # Explosion # Gasgrill # Urlaub # Verletzten # Verpuffung # Weihnachten # Weihnachtsmarkt # ",
+      "url": "https://freie-re.de/@blaulicht/117776103357491119",
+      "platform": "mastodon",
+      "author": "blaulicht@freie-re.de",
+      "published": "2026-12-13T00:11:57.000Z",
+      "date": "2026-12-13",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-eb6c7877edf0",
+      "text": "Viernheim (ots) - Am Samstag, (12.12)gegen 23:30 Uhr kam es in der Beethovenstraße in Viernheim zu einem Verkehrsunfall zwischen einer, den Zebrastreifen nutzenden Frau, sowie einem schwarzen BMW. Die Fußgängerin wurde nach ersten Erkenntnissen ... https://www. presseportal.de/blaulicht/pm/4 969/6409039 # BMW # Explosion # Fahrzeug # Invalidität # Personenschaden # Transport # Transportnotfall # U",
+      "url": "https://freie-re.de/@blaulicht/117776073835508944",
+      "platform": "mastodon",
+      "author": "blaulicht@freie-re.de",
+      "published": "2026-12-13T00:04:27.000Z",
+      "date": "2026-12-13",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-7d661467167f",
+      "text": "Gengenbach (ots) - Nach einem Verkehrsunfall am Samstagabend gegen 21:30 Uhr musste die B33 bei Gengenbach zwischen der Einmündung zur K5335 und der Abfahrt zur L99 für die Dauer der Verkehrsunfallaufnahme und der Bergungsmaßnahmen durch die ... https://www. presseportal.de/blaulicht/pm/1 10975/6409038 # B33 # Bahn # Bahnunglück # Explosion # Invalidität # Personenkraftwagen # Transport # Unfall #",
+      "url": "https://freie-re.de/@blaulicht/117776044287867421",
+      "platform": "mastodon",
+      "author": "blaulicht@freie-re.de",
+      "published": "2026-12-12T23:56:56.000Z",
+      "date": "2026-12-13",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-0905f68359c1",
+      "text": "Gießen (ots) - Karben: Gegen 21:50 Uhr kam es in Karben auf einem kleinen Weihnachtsmarkt zu einer Verpuffung an einem Gasgrill. Dabei trug der 36-jährige Griller Verbrennungen im Gesicht davon und musste in die Sana-Klinik Offenbach eingeliefert ... https://www. presseportal.de/blaulicht/pm/1 7277/6409040 # Explosion # Gasgrill # Urlaub # Verletzten # Verpuffung # Weihnachten # Weihnachtsmarkt # ",
+      "url": "https://freie-re.de/@blaulicht/117776025020670163",
+      "platform": "mastodon",
+      "author": "blaulicht@freie-re.de",
+      "published": "2026-12-12T23:52:02.000Z",
+      "date": "2026-12-13",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-3d0bd97536b6",
+      "text": "Viernheim (ots) - Am Morgen des (11.12) zwischen 07:30 und 11:30 Uhr wurde ein schwarzer BMW an der linken Fahrzeugfront beschädigt. Das Fahrzeug war ordnungsgemäß in der Krökelbacher Straße in Viernheim abgestellt. Der Unfallverursacher ... https://www. presseportal.de/blaulicht/pm/4 969/6409037 # BMW # Explosion # Invalidität # Personenkraftwagen # Transport # Transportnotfall # Verkehrsnotfall ",
+      "url": "https://freie-re.de/@blaulicht/117776014766293128",
+      "platform": "mastodon",
+      "author": "blaulicht@freie-re.de",
+      "published": "2026-12-12T23:49:25.000Z",
+      "date": "2026-12-13",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-d2e1c24f9dbf",
+      "text": "Viernheim (ots) - Am Samstag, (12.12)gegen 23:30 Uhr kam es in der Beethovenstraße in Viernheim zu einem Verkehrsunfall zwischen einer, den Zebrastreifen nutzenden Frau, sowie einem schwarzen BMW. Die Fußgängerin wurde nach ersten Erkenntnissen ... https://www. presseportal.de/blaulicht/pm/4 969/6409039 # BMW # Explosion # Fahrzeug # Invalidität # Personenschaden # Transport # Transportnotfall # U",
+      "url": "https://freie-re.de/@blaulicht/117776005442072372",
+      "platform": "mastodon",
+      "author": "blaulicht@freie-re.de",
+      "published": "2026-12-12T23:47:03.000Z",
+      "date": "2026-12-13",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-e81cac6ba2d9",
+      "text": "Gengenbach (ots) - Nach einem Verkehrsunfall am Samstagabend gegen 21:30 Uhr musste die B33 bei Gengenbach zwischen der Einmündung zur K5335 und der Abfahrt zur L99 für die Dauer der Verkehrsunfallaufnahme und der Bergungsmaßnahmen durch die ... https://www. presseportal.de/blaulicht/pm/1 10975/6409038 # B33 # Bahn # Bahnunglück # Explosion # Invalidität # Personenkraftwagen # Transport # Unfall #",
+      "url": "https://freie-re.de/@blaulicht/117775985763998385",
+      "platform": "mastodon",
+      "author": "blaulicht@freie-re.de",
+      "published": "2026-12-12T23:42:03.000Z",
+      "date": "2026-12-13",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-eebcfdb3fcc9",
+      "text": "Viernheim (ots) - Am Morgen des (11.12) zwischen 07:30 und 11:30 Uhr wurde ein schwarzer BMW an der linken Fahrzeugfront beschädigt. Das Fahrzeug war ordnungsgemäß in der Krökelbacher Straße in Viernheim abgestellt. Der Unfallverursacher ... https://www. presseportal.de/blaulicht/pm/4 969/6409037 # BMW # Explosion # Invalidität # Personenkraftwagen # Transport # Transportnotfall # Verkehrsnotfall ",
+      "url": "https://freie-re.de/@blaulicht/117775966080415919",
+      "platform": "mastodon",
+      "author": "blaulicht@freie-re.de",
+      "published": "2026-12-12T23:37:03.000Z",
+      "date": "2026-12-13",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-926e2bddbfdb",
+      "text": "There are 696 days until the next theoretical Presidential Election and 770 days until the next optional Inauguration Day. Presidency/Regime progress: ████▒▒▒▒▒▒ 49% Until Next Inauguration : ████▒▒▒▒▒▒ 47% #protest Trump Action Tracker | Keeping...",
+      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:r73kjlwfdyge5x2laitip3pc/post/3n4izbqlkjd26",
+      "platform": "mastodon",
+      "author": "uspol.skyfleet.blue@bsky.brid.gy",
+      "published": "2026-12-12T23:03:00.577Z",
+      "date": "2026-12-13",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-90020c8d6ad5",
+      "text": "MAGA Activist Forced to Retreat Amid Violent Protest Outside Mayor's Residence 📰 Original title: Bottles fly as MAGA activist chased off by furious mob of protesters: 'You get beat, boy!' 🤖 IA: It's clickbait ⚠️ 👥 Users: It's clickbait ⚠️ 👇👇👇 https:// en.killbait.com/maga-activist- forced-to-retreat-amid-violent-protest-outside-mayor-s-residence.html?utm_source=mastodon_social&utm_medium=soc",
+      "url": "https://mastodon.social/@killbait/117775756163103966",
+      "platform": "mastodon",
+      "author": "killbait",
+      "published": "2026-12-12T22:43:39.974Z",
+      "date": "2026-12-12",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-4232f056b639",
+      "text": "На Івано-Франківщині пролунав вибух, повідомляють кореспонденти Суспільного.",
+      "url": "https://t.me/suspilnenews/80920",
+      "platform": "telegram",
+      "author": "СУСПІЛЬНЕ НОВИНИ",
+      "published": "2026-12-12T22:42:40.000Z",
+      "date": "2026-12-12",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-c093ee3b1ccb",
+      "text": "Hermeskeil (ots) - In der Zeit vom 05.12.2026,18:00 Uhr bis 07.12.2026,08:20 Uhr kam es in Hermeskeil in der Trierer Straße 83 zu einer Verkehrsunfall. Dabei wurde ein in Längsaufstellung geparkter, schwarzer BMW Kombi auf der linken Fahrzeugseite ... https://www. presseportal.de/blaulicht/pm/1 17698/6409034 # BMW # Explosion # Fahrzeug # Invalidität # Personenkraftwagen # Transport # Verkehrsberi",
+      "url": "https://freie-re.de/@blaulicht/117775738149780096",
+      "platform": "mastodon",
+      "author": "blaulicht@freie-re.de",
+      "published": "2026-12-12T22:39:05.000Z",
+      "date": "2026-12-12",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-a20f75b476d4",
+      "text": "«Двери, окна, крыша — ничего нет». Очевидцы — о взрыве завода взрывчатки в сербском Бариче В ночь на субботу в городке Барич под Белградом взорвался завод взрывчатки. Взрывы разрушили не только завод, но и большую часть города. Корреспонденты Сербской службы Би-би-си поговорили с местными жителями, пережившими эту катастрофу . 🔗 Сайт без VPN | YouTube | Рассылка | Что делать, если не работает сай",
+      "url": "https://t.me/bbcrussian/102432",
+      "platform": "telegram",
+      "author": "BBC News Russian",
+      "published": "2026-12-12T22:15:37.000Z",
+      "date": "2026-12-12",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-b397fcbd6bdd",
+      "text": "Witnesses told the BBC they woke to screams and blasts at a Barič explosives plant that shattered homes and forced most of the town's 6,000 residents out. Read on The Fact Wire 👇 https://www. thefactwire.com/article/seismo logical-survey-said-it-recorded-more-than-10-detonations # SeismologicalSurvey # Barič # Serbia # Explosion # ExplosivesPlant",
+      "url": "https://mastodon.social/@thefactwire/117775641947615981",
+      "platform": "mastodon",
+      "author": "thefactwire",
+      "published": "2026-12-12T22:14:37.224Z",
       "date": "2026-12-12",
       "geocode": {
         "lat": 44.222,
@@ -271,46 +735,40 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-370e13364ccd",
-      "text": "🔴 Bombing / Explosion | 8/10 🇺🇦 Explosion in Central Kyiv - 4 Killed President Zelenskyy commented on explosion in central Kyiv. Four killed confirmed. Scale of blast described as significant (loud noise reported). # OSINT # NewsGroup # Ukraine # Kyiv # Explosion # Casualties",
-      "url": "https://social.vir.group/@analytics/117773878575360411",
+      "id": "s-6f9f818ea502",
+      "text": "-No Square Meter For Nazis- Protest Picture # FotoVorschlag „Quadratisch“ # PhotoSuggestion “Square” Protest Sign Text: Kein Bock Auf Nazis / Can't Stand Nazis Brandenburg Gate, Berlin Coty Center, Today iPhone Shot # Demonstration # protest # Berlin @ FotoVorschlag",
+      "url": "https://mastodon.social/@arnicamontana_d7/117775639156014546",
       "platform": "mastodon",
-      "author": "analytics@social.vir.group",
-      "published": "2026-12-12T14:46:10.000Z",
+      "author": "arnicamontana_d7",
+      "published": "2026-12-12T22:13:54.584Z",
       "date": "2026-12-12",
       "geocode": {
-        "lat": 50.4501,
-        "lon": 30.5234,
-        "place": "Київ",
-        "country": "UA",
+        "lat": 52.52,
+        "lon": 13.405,
+        "place": "Берлін",
+        "country": "DE",
         "precision": "місто"
       },
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-c3c079a979ea",
-      "text": "🔴 Air Alert / Drone Attack | 9/10 🇺🇦 Mass Russian Drone Strike on Ukraine - Multiple Trajectories Detected Reactive UAVs detected on trajectories toward Kyiv region (Skvirа, Stavyshche), Cherkasy region (Zvenyhorodka, Zhashkiv), Chernihiv region (Ripky, Slavutych), Mykolaiv region (Snihurіvka, Voskresenske), Zaporizhzhia region (Zaporizhzhia). Simultaneous activation of multiple attack corridor",
-      "url": "https://social.vir.group/@analytics/117773878486256566",
+      "id": "s-fc996961f1dd",
+      "text": "Hermeskeil (ots) - In der Zeit vom 05.12.2026,18:00 Uhr bis 07.12.2026,08:20 Uhr kam es in Hermeskeil in der Trierer Straße 83 zu einer Verkehrsunfall. Dabei wurde ein in Längsaufstellung geparkter, schwarzer BMW Kombi auf der linken Fahrzeugseite ... https://www. presseportal.de/blaulicht/pm/1 17698/6409034 # BMW # Explosion # Fahrzeug # Invalidität # Personenkraftwagen # Transport # Verkehrsberi",
+      "url": "https://freie-re.de/@blaulicht/117775612145422949",
       "platform": "mastodon",
-      "author": "analytics@social.vir.group",
-      "published": "2026-12-12T14:46:08.000Z",
+      "author": "blaulicht@freie-re.de",
+      "published": "2026-12-12T22:07:02.000Z",
       "date": "2026-12-12",
-      "geocode": {
-        "lat": 50.4501,
-        "lon": 30.5234,
-        "place": "Київ",
-        "country": "UA",
-        "precision": "місто"
-      },
+      "geocode": null,
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-a2cb3d4c0a21",
-      "text": "Explosion at a defense plant: a town in Serbia turned into ruins #Serbia #Ukraine Explosion at a defense plant: ...",
-      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:yx2nfpytmmze4fau2qxw2c5a/post/4yl3mff7ybw5i",
+      "id": "s-68b957a99b75",
+      "text": "Zelensky is tired, mostly of our \"leaders\". https:// news.sky.com/story/ukraine-war -latest-zelenskyy-backs-christmas-ceasefire-putin-agrees-12541713 Someone is calling it Russian sabotage. Not aware that a cause has been announced. # Serbia # explosion",
+      "url": "https://mastodon.stevesworld.co/@steter/117775578622118688",
       "platform": "mastodon",
-      "author": "amplifyukraine.eu@bsky.brid.gy",
-      "published": "2026-12-12T14:43:07.750Z",
+      "author": "steter@mastodon.stevesworld.co",
+      "published": "2026-12-12T21:58:30.000Z",
       "date": "2026-12-12",
       "geocode": {
         "lat": 49.16,
@@ -322,18 +780,765 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-d7dfb2e16929",
-      "text": "📰 Russian forces attack hypermarket in Poltava 🔗 https://www. ukrinform.net/rubric-ato/41944 84-russian-forces-attack-hypermarket-in-poltava.html # News # RussianInvasion # RussianWar # Ukraine",
-      "url": "https://masto.ai/@ukraine/117773856780791315",
+      "id": "s-433711fac93e",
+      "text": "# Neu # Music # Lied # Protest # Music # ProtestMusik Lied Name \"Schweig Nicht!.. Deine Zeit Wird Kommen!.. Ich Widerspreche!\" · NOTE: *** Dieses Lied ist ein Lied der Ehre für gesellschaftliche Einheit und eine aufrechte Haltung gegen alle Ungerechtigkeiten!.... Lied Text & Musik von Artist: Ali OKUR MEDYA KONYA PR MUSIC # Youtube Full Lied Video Link: https://www. youtube.com/shorts/lA4AqMDy26c ",
+      "url": "https://mastodon.social/@aliokurmedyakonyaprmusic/117775565895792889",
       "platform": "mastodon",
-      "author": "ukraine@masto.ai",
-      "published": "2026-12-12T14:40:37.000Z",
+      "author": "aliokurmedyakonyaprmusic",
+      "published": "2026-12-12T21:55:16.720Z",
+      "date": "2026-12-12",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-182ebe71d19c",
+      "text": "@ nicosemsrott ,schönes Bild. Ich frag mich, wieviele zigtausend Leute kriegen es fertig, nichts zu bewirken? Das sollten wir wirklich mal austesten; ab welcher Zahl von Demo -Teilnehmern ist eine politische Auswirkung zu verzeichnen, wenn überhaupt. # Demo # Protest # Protestformen # Demokratie # Politik # Engagement # Gesellschaft # Zivilgesellschaft # Selbstwirksamkeit # Souverän",
+      "url": "https://nrw.social/@Hans_Kastell/117775559193767644",
+      "platform": "mastodon",
+      "author": "Hans_Kastell@nrw.social",
+      "published": "2026-12-12T21:53:34.000Z",
+      "date": "2026-12-12",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-ab9c495baa4c",
+      "text": "Число пострадавших при взрыве газа в бане на Ставрополье выросло до 12, шесть из них — дети, сообщили РИА Новости в прокуратуре региона. UPD: четыре человека, в том числе два ребенка,&nbsp;находятся в тяжелом состоянии. 🔹 Подписаться / Мы в \"Максе\"",
+      "url": "https://t.me/rian_ru/351507",
+      "platform": "telegram",
+      "author": "РИА Новости",
+      "published": "2026-12-12T21:20:07.000Z",
+      "date": "2026-12-12",
+      "geocode": {
+        "lat": 31.5017,
+        "lon": 34.4668,
+        "place": "Газа",
+        "country": "PS",
+        "precision": "місто"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-c96157d5b416",
+      "text": "Мощный взрыв на заводе по производству взрывчатых веществ в Сербии. 11 человек погибли, почти 1,8 тыс. ранены На заводе по производству взрывчатых веществ около Белграда в ночь на субботу произошел мощный взрыв, в результате которого была разрушена часть населенного пункта Барич, где находится предприятие. По последним данным властей Сербии, пострадали почти 1800 человек, по меньшей мере 11 погибл",
+      "url": "https://t.me/bbcrussian/102431",
+      "platform": "telegram",
+      "author": "BBC News Russian",
+      "published": "2026-12-12T21:19:39.000Z",
+      "date": "2026-12-12",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-85a28e5ddf4d",
+      "text": "🟡 Industrial accident - explosives factory | 7/10 🇷🇸 Explosion at Serbian explosives factory: 11 killed, over 1,700 injured Explosion at explosives factory in Serbia killed 11 and injured over 1,700. Large-scale industrial disaster with significant casualties. # OSINT # NewsGroup # Serbia # IndustrialAccident # Explosion",
+      "url": "https://social.vir.group/@analytics/117775416570263970",
+      "platform": "mastodon",
+      "author": "analytics@social.vir.group",
+      "published": "2026-12-12T21:17:18.000Z",
+      "date": "2026-12-12",
+      "geocode": {
+        "lat": 44.222,
+        "lon": 20.789,
+        "place": "Сербія",
+        "country": "RS",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-b69537210aac",
+      "text": "It should be noted that on October 30, the trade union's general strike covered more than 50 cities in Italy. Modern.az. More news. Share: Whatsapp. # Mass # anti # government # protest # held # Rome Mass anti-government protest held in Rome",
+      "url": "https://libranet.de/display/0b6b25a8-b084a578-69edb26f678cb37b",
+      "platform": "mastodon",
+      "author": "strike@libranet.de",
+      "published": "2026-12-12T21:15:23.000Z",
+      "date": "2026-12-12",
+      "geocode": {
+        "lat": 41.9028,
+        "lon": 12.4964,
+        "place": "Рим",
+        "country": "IT",
+        "precision": "місто"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-cef81f2de2c0",
+      "text": "Verheerende Explosionsserie in einer Sprengstofffabrik in Serbien # schnellinformiert # Explosion # Serbien # Katastrophe Verheerende Explosionsserie in einer Sprengstofffabrik in Serbien",
+      "url": "https://friendicadev.sekretaerbaer.de/display/faccf368-5928be06-60221b3695b7df38",
+      "platform": "mastodon",
+      "author": "tageschau@friendicadev.sekretaerbaer.de",
+      "published": "2026-12-12T21:03:55.000Z",
+      "date": "2026-12-12",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-c81313238237",
+      "text": "Bei bundesweiten Kundgebungen setzen Zehntausende ein Zeichen gegen die AfD # schnellinformiert # AfD # Protest # Demokratie Bei bundesweiten Kundgebungen setzen Zehntausende ein Zeichen gegen die AfD",
+      "url": "https://friendicadev.sekretaerbaer.de/display/faccf368-197924fa-f038a651a6551e56",
+      "platform": "mastodon",
+      "author": "tageschau@friendicadev.sekretaerbaer.de",
+      "published": "2026-12-12T21:03:54.000Z",
+      "date": "2026-12-12",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-c577b4009a2d",
+      "text": "Day 196 of anti-corruption protest in Tirana, Albania Protestuesit ndalen te sheshi Skënderbej, thirrje qytetarëve në kabinat festive: Bashkohuni me ne! Machine translated: Protesters stop at Skënderbej square, call to the citizens in the festive booths: Join us! # FlamingoRevolution # Albania # Balkans # Corruption # Europe # Protest https://www. youtube.com/watch?v=vMrvRAaA_O4",
+      "url": "https://beige.party/@ml/117775349086546676",
+      "platform": "mastodon",
+      "author": "ml@beige.party",
+      "published": "2026-12-12T21:00:08.000Z",
+      "date": "2026-12-12",
+      "geocode": {
+        "lat": 41.142,
+        "lon": 20.05,
+        "place": "Албанія",
+        "country": "AL",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-bc4241698ebc",
+      "text": "Day 196 of anti-corruption protest in Tirana, Albania 196 ditë revoltë! Pas protestës para Kryeministrisë, qytetarët marshojnë në rrugët e Tiranës Machine translation: 196 days of revolt! After the protest in front of the Prime Minister's Office, citizens march in the streets of Tirana # FlamingoRevolution # Albania # Balkans # Corruption # Europe # Protest https://www. youtube.com/watch?v=fKA72fA",
+      "url": "https://beige.party/@ml/117775339263713477",
+      "platform": "mastodon",
+      "author": "ml@beige.party",
+      "published": "2026-12-12T20:57:38.000Z",
+      "date": "2026-12-12",
+      "geocode": {
+        "lat": 41.142,
+        "lon": 20.05,
+        "place": "Албанія",
+        "country": "AL",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-f1f8c5b00d5d",
+      "text": "У Києві провели четверту церемонію нагородження «Собаки-Герої України». Цьогоріч відзнаки отримали 15 собак, зокрема чотирьох нагородили посмертно, повідомили в ДПСУ. Серед відзначених — фокстер’єр Баскін, ветеран-прикордонник, та німецька вівчарка Віва, яка шукає вибухівку поблизу фронту. Нагородили службових і цивільних собак. Про учасників церемонії організатори також підготували книгу та кален",
+      "url": "https://t.me/suspilnenews/80915",
+      "platform": "telegram",
+      "author": "СУСПІЛЬНЕ НОВИНИ",
+      "published": "2026-12-12T20:42:54.000Z",
+      "date": "2026-12-12",
+      "geocode": {
+        "lat": 50.4501,
+        "lon": 30.5234,
+        "place": "Київ",
+        "country": "UA",
+        "precision": "місто"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-2fc615f792ef",
+      "text": "Протестующие перекрыли главное шоссе Тель-Авива. Движение по Аялону заблокировано в обе стороны. На место приехали усиленные наряды полиции, в том числе конные подразделения и водометы. 🔹 Подписаться / Мы в \"Максе\"",
+      "url": "https://t.me/rian_ru/351505",
+      "platform": "telegram",
+      "author": "РИА Новости",
+      "published": "2026-12-12T20:40:52.000Z",
+      "date": "2026-12-12",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-b146f5e7479d",
+      "text": "Vidéo issue du site Le Monde sur la catastrophe en Serbie dans l'usine d'explosifs https://www. dailymotion.com/video/xc4uf1u Ça rappelle la catastrophe AZF en france ( https:// youtu.be/-GTXiiioR1k ) # serbie # explosion",
+      "url": "https://tooting.ch/@khan_gnot/117775178395721240",
+      "platform": "mastodon",
+      "author": "khan_gnot@tooting.ch",
+      "published": "2026-12-12T20:16:43.000Z",
+      "date": "2026-12-12",
+      "geocode": {
+        "lat": 46.62,
+        "lon": 2.453,
+        "place": "Франція",
+        "country": "FR",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-93e25aff636d",
+      "text": "Vid en enorm explosion eller egentligen flera explosioner i följd flög en sprängämnesfabrik i Serbien i luften. Fabriken tillverkade militära sprängämnen såsom TNT, PETN, RDX, HMX, HNS och TNR. Läs mer … https://blog.zaramis.se/2026/12/12/sprangamnesfabriker-som-flyger-i-luften-ar-inte-ovanligt/",
+      "url": "https://blog.zaramis.se/2026/12/12/sprangamnesfabriker-som-flyger-i-luften-ar-inte-ovanligt/",
+      "platform": "mastodon",
+      "author": "admin@blog.zaramis.se",
+      "published": "2026-12-12T20:11:41.000Z",
+      "date": "2026-12-12",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-8eadbe783dd3",
+      "text": "Sprängämnesfabriker som flyger i luften är inte ovanligt Vid en enorm explosion eller egentligen flera explosioner i följd flög en sprängämnesfabrik i Serbien i luften. Fabriken tillverkade militära sprängämnen såsom TNT, PETN, RDX, HMX, HNS och TNR. https:// fed.brid.gy/r/https://blog.zar amis.se/2026/12/12/sprangamnesfabriker-som-flyger-i-luften-ar-inte-ovanligt/",
+      "url": "https://fed.brid.gy/r/https://blog.zaramis.se/2026/12/12/sprangamnesfabriker-som-flyger-i-luften-ar-inte-ovanligt/",
+      "platform": "mastodon",
+      "author": "svensson.bsky.social@bsky.brid.gy",
+      "published": "2026-12-12T20:11:41.000Z",
+      "date": "2026-12-12",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-5837e955592d",
+      "text": "Sprängämnesfabriker som flyger i luften är inte ovanligt Vid en enorm explosion eller egentligen flera explosioner i följd flög en sprängämnesfabrik i Serbien i luften. Fabriken tillverkade militära... https://blog.zaramis.se/2026/12/12/sprangamnesfabriker-som-flyger-i-luften-ar-inte-ovanligt/",
+      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:pizww5qdgw6kno3aggnu7afe/post/3n4ippuv6kdwh",
+      "platform": "mastodon",
+      "author": "svensson.bsky.social@bsky.brid.gy",
+      "published": "2026-12-12T20:11:41.000Z",
+      "date": "2026-12-12",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-328576b8ce8d",
+      "text": "Українська компанія, що виробляє ракети-дрони «Барс» у Німеччині, зазнала кібератаки та стеження за своїм заводом. У перший тиждень роботи хакери атакували сервер компанії та надсилали фішингові листи. Згодом невідома людина фотографувала й знімала на відео виробничий об’єкт та автомобілі на його території. Її затримала поліція. Виробництво працює в межах ініціативи Build with Ukraine. У липні Укр",
+      "url": "https://t.me/suspilnenews/80914",
+      "platform": "telegram",
+      "author": "СУСПІЛЬНЕ НОВИНИ",
+      "published": "2026-12-12T20:09:10.000Z",
+      "date": "2026-12-12",
+      "geocode": {
+        "lat": 51.088,
+        "lon": 10.372,
+        "place": "Німеччина",
+        "country": "DE",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-2ce44255872b",
+      "text": "Десять человек, в том числе шесть детей, пострадали при взрыве газовоздушной смеси в бане на Ставрополье, сообщили в МЧС. 🔹 Подписаться / Мы в \"Максе\"",
+      "url": "https://t.me/rian_ru/351503",
+      "platform": "telegram",
+      "author": "РИА Новости",
+      "published": "2026-12-12T20:04:41.000Z",
+      "date": "2026-12-12",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-6e9e6388a1cb",
+      "text": "🇩🇪 В Германии – демонстрации за запрет партии \"Альтернатива для Германии\" Более чем в 40 городах Германии в субботу, 12 декабря прошли демонстрации против растущего влияния правопопулистской партии \"Альтернатива для Германии\". Демонстранты требовали признать партию экстремистской и запретить её на федеральном уровне. Протесты состоялись после того, как 8 декабря политик от \"Альтернативы\" Ульрих ",
+      "url": "https://t.me/radiosvoboda/108158",
+      "platform": "telegram",
+      "author": "Radio Svoboda",
+      "published": "2026-12-12T20:03:07.000Z",
+      "date": "2026-12-12",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-28719660a76f",
+      "text": "Ukrainian drones are attacking occupied Crimea right now. Drone activity is being seen near the Crimean Bridge in particular.",
+      "url": "https://t.me/wartranslated/21037",
+      "platform": "telegram",
+      "author": "WarTranslated",
+      "published": "2026-12-12T19:33:01.000Z",
+      "date": "2026-12-12",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-483130849bbc",
+      "text": "Asked if he saw yesterday's Russian attacks on civilian buses in Ukraine, Trump said he did. He added that \"we want all of this to end\" and the war has to stop.",
+      "url": "https://t.me/wartranslated/21036",
+      "platform": "telegram",
+      "author": "WarTranslated",
+      "published": "2026-12-12T19:29:40.000Z",
       "date": "2026-12-12",
       "geocode": {
         "lat": 49.16,
         "lon": 31.253,
         "place": "Україна",
         "country": "UA",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-c5a928ecb74e",
+      "text": "Ueckermünde (LK VG) (ots) - Am 12.12.2026, gegen 16.30 Uhr, kam es auf der L28, zwischen den Ortslagen Schwichtenberg und Ferdinandshof zu einem Verkehrsunfall mit Personenschaden. Nach derzeitigem Erkenntnisstand befuhr ein 72-jähriger ... https://www. presseportal.de/blaulicht/pm/1 08747/6409003 # Explosion # Gesetz # Invalidität # Person # Personenschaden # Transport # Verkehrsbericht # Verkehr",
+      "url": "https://freie-re.de/@blaulicht/117774974351500603",
+      "platform": "mastodon",
+      "author": "blaulicht@freie-re.de",
+      "published": "2026-12-12T19:24:50.000Z",
+      "date": "2026-12-12",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-be91dbc15488",
+      "text": "🟡 Protest_Gaza | 6/10 🇸🇪 🇵🇸 Pro-Palestinian protests in Stockholm against Israeli operations in Gaza despite ceasefire Demonstrations held in Stockholm in support of Palestinians, protesting Israeli military operations in Gaza sector despite announced ceasefire agreement. # OSINT # NewsGroup # Gaza # Protest # Sweden # Ceasefire",
+      "url": "https://social.vir.group/@analytics/117774902490499829",
+      "platform": "mastodon",
+      "author": "analytics@social.vir.group",
+      "published": "2026-12-12T19:06:33.000Z",
+      "date": "2026-12-12",
+      "geocode": {
+        "lat": 31.5017,
+        "lon": 34.4668,
+        "place": "Газа",
+        "country": "PS",
+        "precision": "місто"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-ec7b0ea0e1c3",
+      "text": "There are 696 days until the next theoretical Presidential Election and 770 days until the next optional Inauguration Day. Presidency/Regime progress: ████▒▒▒▒▒▒ 49% Until Next Inauguration : ████▒▒▒▒▒▒ 47% #protest Trump Action Tracker | Keeping...",
+      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:r73kjlwfdyge5x2laitip3pc/post/3n4ilumldbp2d",
+      "platform": "mastodon",
+      "author": "uspol.skyfleet.blue@bsky.brid.gy",
+      "published": "2026-12-12T19:03:01.524Z",
+      "date": "2026-12-12",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-96f0eb149f54",
+      "text": "Don't regret anything in life. If it's good, it's wonderful. If it's bad, it's experience! When you win, you win. When you lose, you learn. -- Richard Feynman ⬆ # Wisdom # Quotes # RichardFeynman # Experience # Learning # Life # Regret ⬇ # Photography # Panorama # Panopainting # Protest # MarchForOurLives # Florida",
+      "url": "https://c.im/@wisdom/117774877004304672",
+      "platform": "mastodon",
+      "author": "wisdom@c.im",
+      "published": "2026-12-12T19:00:05.000Z",
+      "date": "2026-12-12",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-30941ce4bc85",
+      "text": "Тысячи сторонников Нетаньяху вышли на акции протеста в Тель-Авиве против правительства Айзенкота. Митингующие размахивают национальными флагами и выкрикивают лозунги в поддержку создания сионистского кабинета во главе с Нетаньяху. \"Правительство капитуляции перед исламистами\", — написано на плакатах у протестующих с отсылкой к новому кабмину. 🔹 Подписаться / Мы в \"Максе\"",
+      "url": "https://t.me/rian_ru/351499",
+      "platform": "telegram",
+      "author": "РИА Новости",
+      "published": "2026-12-12T18:56:44.000Z",
+      "date": "2026-12-12",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-0c2e8bc3b99d",
+      "text": "Ueckermünde (LK VG) (ots) - Am 12.12.2026, gegen 16.30 Uhr, kam es auf der L28, zwischen den Ortslagen Schwichtenberg und Ferdinandshof zu einem Verkehrsunfall mit Personenschaden. Nach derzeitigem Erkenntnisstand befuhr ein 72-jähriger ... https://www. presseportal.de/blaulicht/pm/1 08747/6409003 # Explosion # Gesetz # Invalidität # Person # Personenschaden # Transport # Verkehrsbericht # Verkehr",
+      "url": "https://freie-re.de/@blaulicht/117774857308881039",
+      "platform": "mastodon",
+      "author": "blaulicht@freie-re.de",
+      "published": "2026-12-12T18:55:04.000Z",
+      "date": "2026-12-12",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-ade0c212a177",
+      "text": "CW: Occasional Foul Language. Always Political. On December 11th, 2026, a gunman livestreamed as he opened fire at the Milwaukee Islamic Dawah Center, injuring one person before being shot and killed by volunteer security guard David Alston, who also was murdered by the gunman. Link: https:// bsky.app/profile/50501movement .bsky.social/post/3n4ikuqomys26 ---------------------------- Reposted from ",
+      "url": "https://hear-me.social/@alt50501/117774819744883839",
+      "platform": "mastodon",
+      "author": "alt50501@hear-me.social",
+      "published": "2026-12-12T18:45:31.000Z",
+      "date": "2026-12-12",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-7a37c451eb16",
+      "text": "MAGA Activist's Support for Shooter Triggers Conservative Outrage 📰 Original title: 'I can't believe this is real': MAGA activist's praise of shooter sparks right-wing rage 🤖 IA: It's clickbait ⚠️ 👥 Users: It's clickbait ⚠️ 👇👇👇 https:// en.killbait.com/maga-activist- s-support-for-shooter-triggers-conservative-outrage.html?utm_source=mastodon_social&utm_medium=social&utm_campaign=killbait.ma",
+      "url": "https://mastodon.social/@killbait/117774779408389658",
+      "platform": "mastodon",
+      "author": "killbait",
+      "published": "2026-12-12T18:35:15.876Z",
+      "date": "2026-12-12",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-9ae26b9ac0a6",
+      "text": "\"Casual Racism Now Feels Like Terror\": Town Council Urged to Take Stronger Municipal Action Against Federal Tyranny (Hackettstown, NJ, 12/10/2026) Video Source https:// reddit.com/comments/1yinoc1 # ice # iceout # eyesonice # resistance # resist # usa # politics # authoritarianism # fascism # protest # civildisobedience # USAFascistShitShow # icestapo # policestate # paramilitary # policemilitariz",
+      "url": "https://social.linux.pizza/@CubitOom/117774712637600363",
+      "platform": "mastodon",
+      "author": "CubitOom@social.linux.pizza",
+      "published": "2026-12-12T18:18:17.000Z",
+      "date": "2026-12-12",
+      "geocode": {
+        "lat": 39.526,
+        "lon": -99.143,
+        "place": "США",
+        "country": "US",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-47c86894a582",
+      "text": "In NRW haben Tausende gegen die Alternative für Deutschland demonstriert. Anlass ist die Wahl des ersten AfD-Ministerpräsidenten. # WDR # AfD # Demo # Protest # Anti-AfD-Demos # NRW # Düsseldorf # Dortmund # Wuppertal # UlrichSiegmund # Ministerpräsident # Sachsen-Anhalt \"Wir wollen ein Zeichen setzen\": Tausende bei Anti-AfD-Demos in NRW",
+      "url": "https://squeet.me/display/962c3e10-f6c62e92-64366117208c1d5f",
+      "platform": "mastodon",
+      "author": "wdr@squeet.me",
+      "published": "2026-12-12T18:01:04.000Z",
+      "date": "2026-12-12",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-68dbd8854964",
+      "text": "Kein Dachziegel blieb der Himmel fiel in den Ort Asche auf dem Schnee 🏷️ # Serbien # Explosion # Rüstungsfabrik 📰 12. Dezember 2026",
+      "url": "https://mastodon.world/@kurznachrichten/117774642500177310",
+      "platform": "mastodon",
+      "author": "kurznachrichten@mastodon.world",
+      "published": "2026-12-12T18:00:26.000Z",
+      "date": "2026-12-12",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-7621b6beff74",
+      "text": "Главные новости 12 декабря ✹ В Сербии 11 человек погибли при взрыве на оборонном заводе в поселке Барич, более 1700 получили ранения. Предприятие полностью уничтожено, в округе поврежден практически каждый дом. В республике объявлен трехдневный траур, власти не исключают возможность диверсии. &nbsp; ✹ Премьер-министр Бельгии Барт де Вевер ушел в отставку. Правительство страны уже несколько месяцев",
+      "url": "https://t.me/meduzalive/151899",
+      "platform": "telegram",
+      "author": "Медуза — LIVE",
+      "published": "2026-12-12T17:59:53.000Z",
+      "date": "2026-12-12",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-2262823496d5",
+      "text": "We must be unwavering in our commitment to the dignity and humanity of all people, unflinching in our fight against fascism, and unapologetic in our pursuit of a better future. The people deserve nothing less. - Rep. Ayanna Pressley Source https://www. youtube.com/watch?v=HjzoX0uwnlY # ice # resist # usa # politics # authoritarianism # fascism # protest # civildisobedience # ProgressivePolitics # ",
+      "url": "https://social.linux.pizza/@CubitOom/117774632651156439",
+      "platform": "mastodon",
+      "author": "CubitOom@social.linux.pizza",
+      "published": "2026-12-12T17:57:56.000Z",
+      "date": "2026-12-12",
+      "geocode": {
+        "lat": 39.526,
+        "lon": -99.143,
+        "place": "США",
+        "country": "US",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-953662cd363c",
+      "text": "Off duty ICE agent killed another driver in a road rage incident but no arrest was made (San Francisco, CA, 12/11/2026) An off-duty U.S. Customs and Border Protection officer shot and killed another driver following a road rage incident in San Francisco's Sunset District Friday evening, according to SFPD. Police responded to 19th Avenue and Quintara Street just after 5:30 p.m. A source familiar wi",
+      "url": "https://social.linux.pizza/@CubitOom/117774585442583928",
+      "platform": "mastodon",
+      "author": "CubitOom@social.linux.pizza",
+      "published": "2026-12-12T17:45:56.000Z",
+      "date": "2026-12-12",
+      "geocode": {
+        "lat": 39.526,
+        "lon": -99.143,
+        "place": "США",
+        "country": "US",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-79f60c0e0962",
+      "text": "🟡 Investigation_Update | 6/10 🇱🇧 🇫🇷 French experts complete technical report on Beirut port explosion investigation Investigative Judge Tarek Bitar received the final technical report from French authorities regarding the August 4, 2020 Beirut port explosion approximately 12 days ago. Final interrogation sessions are scheduled to begin next Monday for those involved. # OSINT # NewsGroup # Leb",
+      "url": "https://social.vir.group/@analytics/117774562153089886",
+      "platform": "mastodon",
+      "author": "analytics@social.vir.group",
+      "published": "2026-12-12T17:40:00.000Z",
+      "date": "2026-12-12",
+      "geocode": {
+        "lat": 33.8938,
+        "lon": 35.5018,
+        "place": "Бейрут",
+        "country": "LB",
+        "precision": "місто"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-b8141b02230b",
+      "text": "Сербия объявила трехдневный траур. При взрывах в Бариче погибли 11 человек В связи со взрывами на оборонном заводе в Бариче правительство Сербии объявило национальный траур с 13 по 15 декабря. Об этом сообщил премьер-министр страны Джуро Мацут. По последним данным, в результате взрывов погибли 11 человек, более обратились за медицинской помощью. Мацут рассказал, что посетил четыре больницы Белград",
+      "url": "https://t.me/meduzalive/151898",
+      "platform": "telegram",
+      "author": "Медуза — LIVE",
+      "published": "2026-12-12T17:03:32.000Z",
+      "date": "2026-12-12",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-504b4a1a44ee",
+      "text": "At least eleven people have died and more than 1,600 have been injured after a violent explosion overnight from Friday to Saturday near Belgrade. Read on The Fact Wire 👇 https://www. thefactwire.com/article/studen t-movements-that-won-serbias-october-elections-issue-appeal # Students # Serbia # Belgrade # Explosion # Elections",
+      "url": "https://mastodon.social/@thefactwire/117774400615274439",
+      "platform": "mastodon",
+      "author": "thefactwire",
+      "published": "2026-12-12T16:58:55.981Z",
+      "date": "2026-12-12",
+      "geocode": {
+        "lat": 44.222,
+        "lon": 20.789,
+        "place": "Сербія",
+        "country": "RS",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-32820dad51c1",
+      "text": "They're Here | Official Trailer | HBO Max A community resists. THEY’RE HERE captures the three-month ICE deployment in Minneapolis when agents seized thousands of immigrants from their homes and vehicles. Premieres December 29 on HBO Max. Source https://www. youtube.com/watch?v=PUMCdBd-qLQ # ice # iceout # eyesonice # resistance # resist # usa # politics # authoritarianism # fascism # protest # ci",
+      "url": "https://social.linux.pizza/@CubitOom/117774367755188245",
+      "platform": "mastodon",
+      "author": "CubitOom@social.linux.pizza",
+      "published": "2026-12-12T16:50:34.000Z",
+      "date": "2026-12-12",
+      "geocode": {
+        "lat": 39.526,
+        "lon": -99.143,
+        "place": "США",
+        "country": "US",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-9670a67669cb",
+      "text": "Количество пострадавших при взрыве на заводе в Сербии превысило 1770 человек В стране объявлен трехдневный траур. Он продлится с 13 по 15 декабря. Об этом сообщает \"Радио и телевидение Сербии\" (РТС). 🔗 Сайт без ВПН | YouTube | Х | Instagram | Рассылка",
+      "url": "https://t.me/radiosvoboda/108154",
+      "platform": "telegram",
+      "author": "Radio Svoboda",
+      "published": "2026-12-12T16:41:44.000Z",
+      "date": "2026-12-12",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-5d7dfbcc84a0",
+      "text": "After Facing Malnutrition for Over a Month, Karen Ortiz and her seven-year-old daughter Charlotte Released from Texas's Dilley Concentration Camp (12/09/2026) Video Source https:// reddit.com/comments/1yigy89 Original Source https://www. scrippsnews.com/politics/immig ration/ice-releases-mother-and-7-year-old-girl-from-dilley-detention-center # ice # iceout # eyesonice # resistance # resist # usa ",
+      "url": "https://social.linux.pizza/@CubitOom/117774309225083509",
+      "platform": "mastodon",
+      "author": "CubitOom@social.linux.pizza",
+      "published": "2026-12-12T16:35:41.000Z",
+      "date": "2026-12-12",
+      "geocode": {
+        "lat": 39.526,
+        "lon": -99.143,
+        "place": "США",
+        "country": "US",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-d5feab4d61ce",
+      "text": "\"Hauptsache der Kopf sitzt auf den Schultern\" Überlebende der Explosionen erzählen vom Moment der Katastrophe: https:// m.youtube.com/watch?v=U8hk-it4 _l4&feature=youtu.be # Baric # Obrenovac # Belgrad # Serbien # Explosion",
+      "url": "https://berlin.social/@oliverknabe/117774293059388720",
+      "platform": "mastodon",
+      "author": "oliverknabe@berlin.social",
+      "published": "2026-12-12T16:31:34.000Z",
+      "date": "2026-12-12",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-e1c85e3ac0e3",
+      "text": "📸 Около 1600 человек пострадали, по меньшей мере 11 погибли – последние данные о последствиях взрывов на заводе под Белградом. 🔗 Сайт без VPN | YouTube | Рассылка | Что делать, если не работает сайт",
+      "url": "https://t.me/bbcrussian/102420",
+      "platform": "telegram",
+      "author": "BBC News Russian",
+      "published": "2026-12-12T16:31:02.000Z",
+      "date": "2026-12-12",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-579212882d79",
+      "text": "Current official numbers for the Barič incident are: - 11 people died - 1772 people injured under medical care - 21 people saved from the rubble Small parts of the factory seem to be still under localized fires. Civilian houses and buildings in the area are either completely decimated or on the verge of collapsing. There are no current official number of homes destroyed but it looks to be hundreds",
+      "url": "https://mastodon.social/@aleksandarilic/117774288004228636",
+      "platform": "mastodon",
+      "author": "aleksandarilic",
+      "published": "2026-12-12T16:30:17.644Z",
+      "date": "2026-12-12",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-c9ecfd812410",
+      "text": "📰 Ook Amsterdams protest tegen racisme na dood van Chinese kok in New York https:// nieuwsjunkies.nl/artikel/20kW 🕠 17:20 | NOS Nieuws 🔸 # Racisme # Protest # Museum # Betogers # Amsterdam",
+      "url": "https://mastodon.social/@NieuwsJunkies/117774273171010763",
+      "platform": "mastodon",
+      "author": "NieuwsJunkies",
+      "published": "2026-12-12T16:26:31.313Z",
+      "date": "2026-12-12",
+      "geocode": {
+        "lat": 52.3676,
+        "lon": 4.9041,
+        "place": "Амстердам",
+        "country": "NL",
+        "precision": "місто"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-02e7957973fc",
+      "text": "Andreas Bachmann, ARD Wien, mit Hintergrundinformationen nach Explosionsserie in Serbien # schnellinformiert # Serbien # Munitionsfabrik # Explosion Andreas Bachmann, ARD Wien, mit Hintergrundinformationen nach Explosionsserie in Serbien",
+      "url": "https://friendicadev.sekretaerbaer.de/display/faccf368-52117070-50ec1fbd54c0b90d",
+      "platform": "mastodon",
+      "author": "tageschau@friendicadev.sekretaerbaer.de",
+      "published": "2026-12-12T16:20:34.000Z",
+      "date": "2026-12-12",
+      "geocode": {
+        "lat": 48.2082,
+        "lon": 16.3738,
+        "place": "Відень",
+        "country": "AT",
+        "precision": "місто"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-b4a038ab7ae6",
+      "text": "🟡 Military Strike | 6/10 🇱🇧 🇮🇱 Large Detonation in Kfartebnit, Southern Lebanon Large detonation reported in Kfartebnit, southern Lebanon. Cause and casualty details under clarification. # OSINT # NewsGroup # Lebanon # Explosion # SouthernLebanon # Kfartebnit",
+      "url": "https://social.vir.group/@analytics/117774220723701514",
+      "platform": "mastodon",
+      "author": "analytics@social.vir.group",
+      "published": "2026-12-12T16:13:11.000Z",
+      "date": "2026-12-12",
+      "geocode": {
+        "lat": 33.923,
+        "lon": 35.88,
+        "place": "Ліван",
+        "country": "LB",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-2cf77ba07b40",
+      "text": "Nach Explosionen in einer serbischen Sprengstofffabrik gibt es viele Tote und Verletzte. Wie Serben in NRW helfen wollen. # WDR # Serbien # Explosion # Belgrad # Baric # NRW # Köln # verein \"Wir sind alle geschockt\": Serbischstämmige in NRW wollen nach Explosion in Belgrad helfen",
+      "url": "https://squeet.me/display/962c3e10-c932053d-2fb0090ff76c4bc8",
+      "platform": "mastodon",
+      "author": "wdr@squeet.me",
+      "published": "2026-12-12T16:12:44.000Z",
+      "date": "2026-12-12",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-31ead7e1af61",
+      "text": "ICE and DHS are trying to get a restraining order and ankle monitor for human rights activist Arturo Gonzalez. (San Diego, CA 12/11/2026) For 2 years, Arturo has spent every day documenting and filming ICE's terror in San Diego County. And now they are trying to silence him. Official Instagram https://www. instagram.com/officialarturoo Video Source https:// reddit.com/comments/1yiqsvz # ice # iceo",
+      "url": "https://social.linux.pizza/@CubitOom/117774181689065704",
+      "platform": "mastodon",
+      "author": "CubitOom@social.linux.pizza",
+      "published": "2026-12-12T16:03:15.000Z",
+      "date": "2026-12-12",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-48fdabe0b8df",
+      "text": "Andernach (ots) - Am 11.12.2026 kam es gegen 19:00 Uhr zu einem Verkehrsunfall mit Personenschaden auf der B9, Höhe Urmitz-Bahnhof, in Fahrtrichtung Andernach. Eine 25 jährige Fahrzeugführerin aus dem Raum Koblenz befuhr mit ihrem PKW den linken ... https://www. presseportal.de/blaulicht/pm/1 17712/6408983 # B9 # Bahn # Bahnunglück # Explosion # Fahrtrichtung # Fahrzeug # Gesetz # Invalidität # Pe",
+      "url": "https://freie-re.de/@blaulicht/117774137620037786",
+      "platform": "mastodon",
+      "author": "blaulicht@freie-re.de",
+      "published": "2026-12-12T15:52:02.000Z",
+      "date": "2026-12-12",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-ad9707d66009",
+      "text": "„Nach Siegmund-Wahl: 30.000 Menschen demonstrieren in #Hamburg gegen die AfD“ so die Mopo in ihrem Ticker zu #HH1212 &nbsp; www.mopo.de/hamburg/poli... #noafd #Faschismus #Neonazis #Demokratie #Protest",
+      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:vhfmrojqpyjqlrfh3ev3rmdp/post/3n4ib6ixvg22g",
+      "platform": "mastodon",
+      "author": "fkasten.bsky.social@bsky.brid.gy",
+      "published": "2026-12-12T15:51:42.191Z",
+      "date": "2026-12-12",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-552f6430a8c1",
+      "text": "Düren (ots) - Am Freitagabend kam es gegen 21:35 Uhr an der Ausfahrt des Kreisverkehrs Friedrich-Ebert-Platz / Schoellerstraße zu einem Verkehrsunfall. Ein 39-jähriger Fußgänger überquerte am Kreisverkehr die Schoellerstraße über den ... https://www. presseportal.de/blaulicht/pm/8 /6408979 # Explosion # Friedrich -Ebert-Platz # Fußgänger # Fußgängerüberweg # Invalidität # Kreisverkehr # PKW # Pers",
+      "url": "https://freie-re.de/@blaulicht/117774126077585219",
+      "platform": "mastodon",
+      "author": "blaulicht@freie-re.de",
+      "published": "2026-12-12T15:49:06.000Z",
+      "date": "2026-12-12",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-c25624b41f32",
+      "text": "Regarding the # explosion at Prva Iskra / Barič near # Belgrade : \"Stay at home and close your windows\" — unfortunately, that doesn't help much when almost the entire roof is missing :(",
+      "url": "https://mastodon.online/@guidol70/117774064923507323",
+      "platform": "mastodon",
+      "author": "guidol70@mastodon.online",
+      "published": "2026-12-12T15:33:33.000Z",
+      "date": "2026-12-12",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-3886b38a5e54",
+      "text": "People asking for help by using their clothes to form an SOS inside of Krome concentration camp (Miami, FL, 12/11/2026) A group of abductees is protesting outside the Krome concentration camp in southwest Miami-Dade and is reportedly refusing to return inside the facility. They allege irregularities in their immigration cases, restrictive imprisonment conditions and a lack of answers about their p",
+      "url": "https://social.linux.pizza/@CubitOom/117774046028951484",
+      "platform": "mastodon",
+      "author": "CubitOom@social.linux.pizza",
+      "published": "2026-12-12T15:28:45.000Z",
+      "date": "2026-12-12",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-2697afce2e82",
+      "text": "Düren (ots) - Am Freitagabend kam es gegen 21:35 Uhr an der Ausfahrt des Kreisverkehrs Friedrich-Ebert-Platz / Schoellerstraße zu einem Verkehrsunfall. Ein 39-jähriger Fußgänger überquerte am Kreisverkehr die Schoellerstraße über den ... https://www. presseportal.de/blaulicht/pm/8 /6408979 # Explosion # FriedrichEbertPlatz # Fußgänger # Fußgängerüberweg # Invalidität # Kreisverkehr # PKW # Persone",
+      "url": "https://freie-re.de/@blaulicht/117774039359705601",
+      "platform": "mastodon",
+      "author": "blaulicht@freie-re.de",
+      "published": "2026-12-12T15:27:03.000Z",
+      "date": "2026-12-12",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-57f9c6d208fc",
+      "text": "✊ Proteste in Graz gegen Sparpläne In Graz haben am Samstag tausende Menschen gegen die Kürzungspläne der blau-schwarzen Landesregierung der Steiermark demonstriert. Der Protestzug führte vom Europaplatz über die Annenstraße zum Griesplatz, wo die Abschlusskundgebung am frühen Nachmittag endete. Organisiert wurde die Demo von der Plattform # steiermarkretten , auch SPÖ, Grüne und KPÖ unterstützten",
+      "url": "https://mastodon.social/@notexx/117774009621955696",
+      "platform": "mastodon",
+      "author": "notexx",
+      "published": "2026-12-12T15:19:29.867Z",
+      "date": "2026-12-12",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-ed667f0de447",
+      "text": "There are 696 days until the next theoretical Presidential Election and 770 days until the next optional Inauguration Day. Presidency/Regime progress: ████▒▒▒▒▒▒ 49% Until Next Inauguration : ████▒▒▒▒▒▒ 47% #protest Trump Action Tracker | Keeping...",
+      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:r73kjlwfdyge5x2laitip3pc/post/3n4i6hgyjjr2d",
+      "platform": "mastodon",
+      "author": "uspol.skyfleet.blue@bsky.brid.gy",
+      "published": "2026-12-12T15:03:00.811Z",
+      "date": "2026-12-12",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-d2360f867161",
+      "text": "Local police say more than 1,300 people are already known to be injured after an explosion at an ammunition plant in Serbia. Seven people died.",
+      "url": "https://t.me/wartranslated/21028",
+      "platform": "telegram",
+      "author": "WarTranslated",
+      "published": "2026-12-12T14:56:37.000Z",
+      "date": "2026-12-12",
+      "geocode": {
+        "lat": 44.222,
+        "lon": 20.789,
+        "place": "Сербія",
+        "country": "RS",
         "precision": "країна"
       },
       "confidence": "неперевірений сигнал"
@@ -347,125 +1552,6 @@
       "published": "2026-12-12T14:36:38.000Z",
       "date": "2026-12-12",
       "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-e77bc39d1280",
-      "text": "📰 Attacks on Zaporizhzhia on 11 December: death toll has risen to 27 people, including child. PHOTOS 🔗 https:// censor.net/en/news/4038335/att acks-on-zaporizhzhia-on-11-december-death-toll-has-risen-to-27-people-including-child # News # RussianInvasion # RussianWar # Ukraine",
-      "url": "https://masto.ai/@ukraine/117773838739829159",
-      "platform": "mastodon",
-      "author": "ukraine@masto.ai",
-      "published": "2026-12-12T14:36:02.000Z",
-      "date": "2026-12-12",
-      "geocode": {
-        "lat": 49.16,
-        "lon": 31.253,
-        "place": "Україна",
-        "country": "UA",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-95f3d5eea8ce",
-      "text": "Диверсія у Сербії: загинули 11 людей У Сербії під час вибухів на оборонному заводі Prva Iskra загинули 11 людей, загалом за допомогою звернулися 1 642 людини, а з-під завалів витягли 21 постраждалого, розповів голова Департаменту з надзвичайних ситуацій Лука Чаушич, слова якого цитує N1 . Біля блоку А, на території якого сталася детонація, розташовані житлові будинки, з газових установок в них вит",
-      "url": "https://zn.ua/ukr/WORLD/vibukh-na-prva-iskra-shchonajmenshe-11-ljudej-zahinuli.html",
-      "platform": "mastodon",
-      "author": "zn_ua@rss.anyfeed.cc",
-      "published": "2026-12-12T14:31:06.000Z",
-      "date": "2026-12-12",
-      "geocode": {
-        "lat": 44.222,
-        "lon": 20.789,
-        "place": "Сербія",
-        "country": "RS",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-cea0cb65cf85",
-      "text": "Zelenskyy thanks Mark Carney, people of Canada for their support, response to attacks on Zaporizhia #Ukraine Zelenskyy thanks Mark Carney, ...",
-      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:yx2nfpytmmze4fau2qxw2c5a/post/j5ntvqlkc2xtz",
-      "platform": "mastodon",
-      "author": "amplifyukraine.eu@bsky.brid.gy",
-      "published": "2026-12-12T14:30:37.116Z",
-      "date": "2026-12-12",
-      "geocode": {
-        "lat": 49.16,
-        "lon": 31.253,
-        "place": "Україна",
-        "country": "UA",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-7ea8b9521a3c",
-      "text": "💥 Al menos 11 muertos y más de 1,600 heridos dejó la explosión de una fábrica de explosivos en Barič, cerca de Belgrado, con evacuación total y estado de emergencia. # Serbia # Belgrado # Explosión # Mundo https:// escena.news/mundo/explosion-en -fabrica-de-serbia/?utm_source=mastodon&utm_medium=jetpack_social",
-      "url": "https://mastodon.social/@jnthnprez/117773815183378801",
-      "platform": "mastodon",
-      "author": "jnthnprez",
-      "published": "2026-12-12T14:30:02.975Z",
-      "date": "2026-12-12",
-      "geocode": {
-        "lat": 44.222,
-        "lon": 20.789,
-        "place": "Сербія",
-        "country": "RS",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-8cbf65bd1285",
-      "text": "🔴 Industrial Explosion | 10/10 🇷🇸 Explosions at Prva Iskra explosives factory in Barič, Serbia - 11 killed, 1,600+ injured Series of explosions at Prva Iskra ammunition factory in Barič, southwest of Belgrade, Serbia. At least 11 killed and over 1,600 injured. Factory heavily destroyed. # OSINT # NewsGroup # Serbia # Explosion # IndustrialDisaster # Casualties",
-      "url": "https://social.vir.group/@analytics/117773793214550253",
-      "platform": "mastodon",
-      "author": "analytics@social.vir.group",
-      "published": "2026-12-12T14:24:27.000Z",
-      "date": "2026-12-12",
-      "geocode": {
-        "lat": 44.222,
-        "lon": 20.789,
-        "place": "Сербія",
-        "country": "RS",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-f185f58ac2b6",
-      "text": "Уже відомо про 11 загиблих внаслідок вибухів на оборонному заводі «Prva Iskra» в селищі Барич у Сербії, серед них один пожежник. Ще понад 1600 людей постраждали, повідомив керівник Сектору з надзвичайних ситуацій країни Чаушича.",
-      "url": "https://t.me/suspilnenews/80896",
-      "platform": "telegram",
-      "author": "СУСПІЛЬНЕ НОВИНИ",
-      "published": "2026-12-12T14:23:55.000Z",
-      "date": "2026-12-12",
-      "geocode": {
-        "lat": 44.222,
-        "lon": 20.789,
-        "place": "Сербія",
-        "country": "RS",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-baad081611fd",
-      "text": "Уже відомо про 11 загиблих внаслідок вибухів на оборонному заводі «Prva Iskra» в селищі Барич у Сербії, серед них один пожежник. Ще понад 1600 людей постраждали, повідомив керівник Сектору з надзвичайних ситуацій країни Чаушича. #Ukraine #Україна #News #Новини",
-      "url": "https://tg.anyfeed.cc/post/suspilnenews-80896",
-      "platform": "mastodon",
-      "author": "suspilnenews@tg.anyfeed.cc",
-      "published": "2026-12-12T14:23:55.000Z",
-      "date": "2026-12-12",
-      "geocode": {
-        "lat": 49.16,
-        "lon": 31.253,
-        "place": "Україна",
-        "country": "UA",
-        "precision": "країна"
-      },
       "confidence": "неперевірений сигнал"
     },
     {
@@ -548,85 +1634,12 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-196189a50335",
-      "text": "Cuxhaven (ots) - Diverse Glätteunfälle Geestland/BAB27. Am Freitag, den 11.12.2026 ereigneten sich im Zuständigkeitsbereich des Polizeikommissariats diverse Glätteunfälle. Um 06:58 Uhr wurde der Polizei ein Unfall auf der Richtungsfahrbahn ... https://www. presseportal.de/blaulicht/pm/6 8437/6408967 # A27 # BMW # Elektromobilität # Explosion # Ford # Invalidität # Opel # Personenkraftwagen # Seat ",
-      "url": "https://freie-re.de/@blaulicht/117773781579471220",
-      "platform": "mastodon",
-      "author": "blaulicht@freie-re.de",
-      "published": "2026-12-12T14:21:30.000Z",
-      "date": "2026-12-12",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-a20ef8addf1a",
-      "text": "Кількість загиблих унаслідок вибухів у Сербії зросла до семи Як повідомила поліція Белграда, унаслідок вибухів на заводі Prva Iskra у містечку Барич загинули семеро людей, серед них пожежник. Кількість поранених зросла до близько 1300. У громаді Обреновац оголосили надзвичайний стан, евакуація Барича триває. UPD: кількість загиблих зросла до 11 #Ukraine #Україна #News #DW",
-      "url": "https://tg.anyfeed.cc/post/dw_ukraina-52629",
-      "platform": "mastodon",
-      "author": "dw_ukraina@tg.anyfeed.cc",
-      "published": "2026-12-12T14:21:01.000Z",
-      "date": "2026-12-12",
-      "geocode": {
-        "lat": 49.16,
-        "lon": 31.253,
-        "place": "Україна",
-        "country": "UA",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
       "id": "s-d24c816bfb49",
       "text": "Several Kh-22 missiles launched in a morning attack never reached Ukraine and fell in Bryansk region, monitors say.",
       "url": "https://t.me/wartranslated/21027",
       "platform": "telegram",
       "author": "WarTranslated",
       "published": "2026-12-12T14:12:37.000Z",
-      "date": "2026-12-12",
-      "geocode": {
-        "lat": 49.16,
-        "lon": 31.253,
-        "place": "Україна",
-        "country": "UA",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-ed6ff3d83fcc",
-      "text": "Cuxhaven (ots) - Diverse Glätteunfälle Geestland/BAB27. Am Freitag, den 11.12.2026 ereigneten sich im Zuständigkeitsbereich des Polizeikommissariats diverse Glätteunfälle. Um 06:58 Uhr wurde der Polizei ein Unfall auf der Richtungsfahrbahn ... https://www. presseportal.de/blaulicht/pm/6 8437/6408967 # A27 # BMW # Elektromobilität # Explosion # Ford # Invalidität # Opel # Personenkraftwagen # Seat ",
-      "url": "https://freie-re.de/@blaulicht/117773724759504393",
-      "platform": "mastodon",
-      "author": "blaulicht@freie-re.de",
-      "published": "2026-12-12T14:07:03.000Z",
-      "date": "2026-12-12",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-98390963e0fa",
-      "text": "🟡 Industrial Explosion - Sabotage Investigation | 9/10 🇷🇸 Explosion in Barič, Serbia: 11 dead, 1,642 wounded; sabotage suspected Explosion in Barič, Serbia killed 11 and wounded 1,642. Serbian Emergency Services investigating possibility of sabotage as cause. Footage of aftermath released. # OSINT # NewsGroup # Serbia # Explosion # Sabotage # Balkans",
-      "url": "https://social.vir.group/@analytics/117773707952376341",
-      "platform": "mastodon",
-      "author": "analytics@social.vir.group",
-      "published": "2026-12-12T14:02:46.000Z",
-      "date": "2026-12-12",
-      "geocode": {
-        "lat": 44.222,
-        "lon": 20.789,
-        "place": "Сербія",
-        "country": "RS",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-342bbd549c39",
-      "text": "Russian attack damages 36 private homes in Kropyvnytskyi In Kropyvnytskyi, municipal services are continuing to deal with the aftermath of the Russian attack – 36 private homes have been damaged. ukrinform.net/rubric-ato/4194574-russian-attack-damages-36-private-homes-in-kropyvnytskyi.html #Ukraine #News #UkraineWar",
-      "url": "https://www.ukrinform.net/rubric-ato/4194574-russian-attack-damages-36-private-homes-in-kropyvnytskyi.html",
-      "platform": "mastodon",
-      "author": "Ukrinform@rss.anyfeed.cc",
-      "published": "2026-12-12T13:58:00.000Z",
       "date": "2026-12-12",
       "geocode": {
         "lat": 49.16,
@@ -694,39 +1707,6 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-f3dc744b7784",
-      "text": "Die Zahl der Toten wird von offizieller Seite mittlerweile mit elf angegeben, die Zahl der Verletzten mit 1.642. Nach Einschätzung des Verantwortlichen für außergewöhnliche Situationen im Innenministerium, Čaušić, wurde eine noch größere Katastrophe verhindert, die durch das Übergreifen des Feuers auf einen benachbarten Lagerort für Explosivstoffe verhindert wurde. # Barič # Obrenovac # Belgrad # ",
-      "url": "https://berlin.social/@oliverknabe/117773542985454026",
-      "platform": "mastodon",
-      "author": "oliverknabe@berlin.social",
-      "published": "2026-12-12T13:20:49.000Z",
-      "date": "2026-12-12",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-b2d0f10ee3b4",
-      "text": "У Генштабі підтвердили, що вночі Сили оборони уразили підприємство «ОКБ-Планета» у російському Великому Новгороді. На його території зафіксували вибухи та пожежу. Крім того, українські військові били по складах боєприпасів армії РФ у районах Криничної та Покровська на Донеччині.",
-      "url": "https://t.me/suspilnenews/80894",
-      "platform": "telegram",
-      "author": "СУСПІЛЬНЕ НОВИНИ",
-      "published": "2026-12-12T13:11:40.000Z",
-      "date": "2026-12-12",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-8c8946343515",
-      "text": "Сотни жителей Белграда сформировали более чем километровую очередь , чтобы сдать кровь для пострадавших при взрыве на оборонном предприятии. 🔹 Подписаться / Мы в \"Максе\"",
-      "url": "https://t.me/rian_ru/351483",
-      "platform": "telegram",
-      "author": "РИА Новости",
-      "published": "2026-12-12T13:04:38.000Z",
-      "date": "2026-12-12",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
       "id": "s-9ed9c0c2a1b6",
       "text": "Ukraine's Defense Ministry confirms Defense Forces hit the OKB-Planeta plant in Veliky Novgorod, which makes microstrip boards for Iskander missiles and is part of Kinzhal production cooperation. A fire broke out on the site after the attack. The enterprise also makes semiconductor devices, microcircuits and other electronic components. Its products are used in Iskander-M and Kinzhal missile syste",
       "url": "https://t.me/wartranslated/21025",
@@ -741,84 +1721,6 @@
         "country": "UA",
         "precision": "країна"
       },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-da2e47f331bf",
-      "text": "У Чернігові було чутно вибух, повідомляють кореспонденти Суспільного.",
-      "url": "https://t.me/suspilnenews/80893",
-      "platform": "telegram",
-      "author": "СУСПІЛЬНЕ НОВИНИ",
-      "published": "2026-12-12T12:59:41.000Z",
-      "date": "2026-12-12",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-087ccfb6a0a3",
-      "text": "TRAGEDIA EN SERBIA: al menos siete muertos y cientos de heridos por las explosiones en una fábrica cerca de&nbsp;Belgrado Una serie de explosiones arrasó en la madrugada de este sábado la fábrica Prva Iskra, en el pueblo serbio de Barič, a unos 30 kilómetros de Belgrado. Según la Policía, murieron al menos siete personas, entre ellas un bombero, y unas 1.300 tuvieron que recibir atención médica. h",
-      "url": "https://noticiaslainsuperable.com.ar/2026/12/12/tragedia-en-serbia-explosion-fabrica-baric/",
-      "platform": "mastodon",
-      "author": "noticiaslainsuperable.com.ar@noticiaslainsuperable.com.ar",
-      "published": "2026-12-12T12:57:02.000Z",
-      "date": "2026-12-12",
-      "geocode": {
-        "lat": 44.222,
-        "lon": 20.789,
-        "place": "Сербія",
-        "country": "RS",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-2a271356673a",
-      "text": "A huge blast tore through the Prva Iskra explosives factory in Baric, about 30 km from Belgrade, early Saturday. Serbia has declared a state of emergency and the town has been evacuated, in case more explosives go off. At least seven people are dead, including a firefighter, and more than 1,300 are hurt, police say. People nearby are told not to drink the tap water. The EU has offered help. The ca",
-      "url": "https://social.i47i.cc/@i47i/statuses/01M9N54B50J2D1G6PGXET7NRFW",
-      "platform": "mastodon",
-      "author": "i47i@social.i47i.cc",
-      "published": "2026-12-12T12:55:00.000Z",
-      "date": "2026-12-12",
-      "geocode": {
-        "lat": 44.222,
-        "lon": 20.789,
-        "place": "Сербія",
-        "country": "RS",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-61192d587330",
-      "text": "Minst sju personer har omkommit och över 1 300 skadats efter explosionerna vid en sprängämnesfabrik i Serbien. En hel ort har evakuerats. # Serbien # Explosion Efter de förödande explosionerna i Serbien – detta vet vi",
-      "url": "https://friendica.helvetet.eu/display/a7e70941-d25d04e3-f674350be36b9dd7",
-      "platform": "mastodon",
-      "author": "nyheter24@friendica.helvetet.eu",
-      "published": "2026-12-12T12:49:47.000Z",
-      "date": "2026-12-12",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-e53e7b9db870",
-      "text": "Krieg trifft Menschen eben nicht immer nur in Kriegsgebieten. Eine # fedikerze für all die Opfer von Kriegen in dieser Welt. --- Serbien: Tote und Verletzte bei Rüstungsfabrik-Explosion https://www. zdfheute.de/video/serbien-tote -verletzte-bei-ruestungsfabrik-explosion-video-100.html # Serbien # ruestungsfabrik # krieg # makepeacenotwar # explosion",
-      "url": "https://mastodon.online/@oldperl/117773416514463621",
-      "platform": "mastodon",
-      "author": "oldperl@mastodon.online",
-      "published": "2026-12-12T12:48:39.000Z",
-      "date": "2026-12-12",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-4d6842f5b99a",
-      "text": "Frankfurt (ots) - (rü) Am Freitagmorgen kam es in der Straße Am Industriehof auf Höhe der Tilsiter Straße um 08:10 Uhr zu einem Verkehrsunfall zwischen einem PKW und einem Schienenfahrzeug. Die 51-Jährige befuhr mit ihrem PKW die Straße Am ... https://www. presseportal.de/blaulicht/pm/4 970/6408954 # Bahn # Bahnunglück # Explosion # Invalidität # Straßenbahn # Transport # Verkehrsbericht # Verkehr",
-      "url": "https://freie-re.de/@blaulicht/117773399603699812",
-      "platform": "mastodon",
-      "author": "blaulicht@freie-re.de",
-      "published": "2026-12-12T12:44:21.000Z",
-      "date": "2026-12-12",
-      "geocode": null,
       "confidence": "неперевірений сигнал"
     },
     {
@@ -850,34 +1752,12 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-c7c0a48545ef",
-      "text": "Семь человек погибли, 1,3 тысячи пострадали из-за взрыва на оборонном предприятии недалеко от Белграда, сообщили в полиции. 🔹 Подписаться / Мы в \"Максе\"",
-      "url": "https://t.me/rian_ru/351482",
-      "platform": "telegram",
-      "author": "РИА Новости",
-      "published": "2026-12-12T12:34:55.000Z",
-      "date": "2026-12-12",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
       "id": "s-4b5378c06540",
       "text": "По последним данным, более тысячи человек пострадало при взрыве на заводе по производству взрывчатых веществ около Белграда Служба сейсмологических наблюдений Сербии сообщает, что в районе, где произошли взрывы, за 15 минут было зафиксировано более 10 детонаций. В субботу утром также было зарегистрировано землетрясение магнитудой 2,8 по шкале Рихтера, которое, по мнению ученых, было вызвано взрыво",
       "url": "https://t.me/bbcrussian/102414",
       "platform": "telegram",
       "author": "BBC News Russian",
       "published": "2026-12-12T12:23:02.000Z",
-      "date": "2026-12-12",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-aa50acc7a2bb",
-      "text": "Frankfurt (ots) - (rü) Am Freitagmorgen kam es in der Straße Am Industriehof auf Höhe der Tilsiter Straße um 08:10 Uhr zu einem Verkehrsunfall zwischen einem PKW und einem Schienenfahrzeug. Die 51-Jährige befuhr mit ihrem PKW die Straße Am ... https://www. presseportal.de/blaulicht/pm/4 970/6408954 # Bahn # Bahnunglück # Explosion # Invalidität # Straßenbahn # Transport # Verkehrsbericht # Verkehr",
-      "url": "https://freie-re.de/@blaulicht/117773292317939407",
-      "platform": "mastodon",
-      "author": "blaulicht@freie-re.de",
-      "published": "2026-12-12T12:17:04.000Z",
       "date": "2026-12-12",
       "geocode": null,
       "confidence": "неперевірений сигнал"
@@ -894,163 +1774,12 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-49df310ddaa7",
-      "text": "В.о. міністра оборони Сербії Гашич не виключає , що вибух на заводі в Баричі міг бути диверсією. Він додав, що на момент інциденту на підприємстві перебувала невелика кількість працівників, передає Nova. rs. Мер Обреноваця розповів, що в центрі Барича все зруйновано. За даними Міністерства охорони здоров’я, допомогу в медзакладах Белграда вже отримала понад тисяча людей. Президентка Єврокомісії фо",
-      "url": "https://t.me/suspilnenews/80887",
-      "platform": "telegram",
-      "author": "СУСПІЛЬНЕ НОВИНИ",
-      "published": "2026-12-12T12:03:10.000Z",
-      "date": "2026-12-12",
-      "geocode": {
-        "lat": 44.222,
-        "lon": 20.789,
-        "place": "Сербія",
-        "country": "RS",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-316864dcbe6e",
-      "text": "📰 Impresionante explosión en fábrica militar serbia deja más de 700 heridos, un muerto y provoca sismo 🔗 https://www. biobiochile.cl/noticias/intern acional/europa/2026/12/12/impresionante-explosion-en-fabrica-militar-en-serbia-provoca-sismo-de-3-1-grados-mas-de-300-heridos.shtml # fabrica # militar # explosion # serbia # sismo",
-      "url": "https://mastodon.cl/@biobiochile/117773229002663287",
-      "platform": "mastodon",
-      "author": "biobiochile@mastodon.cl",
-      "published": "2026-12-12T12:00:58.000Z",
-      "date": "2026-12-12",
-      "geocode": {
-        "lat": 44.222,
-        "lon": 20.789,
-        "place": "Сербія",
-        "country": "RS",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-b1f43a67ffd4",
-      "text": "Die # Explosion einer Munitionsfabrik , ausgerechnet in # Serbien , lädt natürlich zu Spekulationen ein. Menschliches Versagen oder schlechte Sicherheitsstandards? - i.d.R. ist das die Ursache. Aber wegen der langjährigen Russland-Unterstützung, die mit dem kürzlichen Regierungswechsel wohl beendet sein wird, wäre ein Anschlag aus unterschiedlichen Richtungen auch sehr gut denkbar.",
-      "url": "https://digitalcourage.social/@boran_gregovic/117773224992565300",
-      "platform": "mastodon",
-      "author": "boran_gregovic@digitalcourage.social",
-      "published": "2026-12-12T11:59:57.000Z",
-      "date": "2026-12-12",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-8533678f4ae6",
-      "text": "Unterdessen meldet das serbische Gesundheitsministerium, dass die Zahl der registrierten Verletzten mittlerweile bei über 1000 Personen liegt. In allen Belgrader Krankenhäusern einschließlich eine Kinderklinik werden zwei bis dreistellige Zahlen an Patient*innen als Folge der Explosionen behandelt. Die verlinkte Drohnenaufnahme zeigt erneut das enorme Ausmaß der Verwüstung: https://www. theguardia",
-      "url": "https://berlin.social/@oliverknabe/117773149654910950",
-      "platform": "mastodon",
-      "author": "oliverknabe@berlin.social",
-      "published": "2026-12-12T11:40:47.000Z",
-      "date": "2026-12-12",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
       "id": "s-05a76e031bf9",
       "text": "Число пострадавших при взрыве на заводе в Бариче превысило 1000 122 человека госпитализированы, среди них 41 ребенок, сообщает РТС со ссылкой на Минздрав Сербии. Представитель Управления по чрезвычайным ситуациям МВД Лука Чаушич подтвердил журналистам, что погиб один пожарный. 🔗 Сайт без ВПН | YouTube | Х | Instagram | Рассылка",
       "url": "https://t.me/radiosvoboda/108143",
       "platform": "telegram",
       "author": "Radio Svoboda",
       "published": "2026-12-12T11:37:34.000Z",
-      "date": "2026-12-12",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-c7f566051175",
-      "text": "Dos emergencias en la industria militar de Serbia en una misma jornada. Arde la fábrica Zastava TERVO mientras las autoridades investigan las devastadoras explosiones de Barič y no descartan un sabotaje en esta última planta. # Serbia # UltimaHora # Baric # Kragujevac # ZastavaTERVO # Incendio # Explosion # Belgrado # Defensa # Europa # Balcanes # NoticiasInternacionales # FelizSabado # 12DeDiciem",
-      "url": "https://mastodon.social/@elfolio/117773108888592112",
-      "platform": "mastodon",
-      "author": "elfolio",
-      "published": "2026-12-12T11:30:25.767Z",
-      "date": "2026-12-12",
-      "geocode": {
-        "lat": 44.222,
-        "lon": 20.789,
-        "place": "Сербія",
-        "country": "RS",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-e7c5acfd9a1a",
-      "text": "Barič besteht als Ort nicht mehr, so ein Augenzeuge. In diesem Artikel heisst es, dass nahezu alle Häuser in diesem Ortsteil von Obrenovac beschädigt sind. Die Bilder sprechen für sich. Unterdessen sind die Menschen in Belgrad aufgerufen, heute und in der kommenden Woche Blut zu spenden, um die Vielzahl an Verletzten versorgen zu können. Das Rote Kreuz von Serbien hat ein Spendenkonto eingerichtet",
-      "url": "https://berlin.social/@oliverknabe/117773069246577981",
-      "platform": "mastodon",
-      "author": "oliverknabe@berlin.social",
-      "published": "2026-12-12T11:20:20.000Z",
-      "date": "2026-12-12",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-bf4b862c31fe",
-      "text": "Andreas Bachmann, ARD Wien, mit Informationen zur Explosion in Serbien # schnellinformiert # Serbien # Explosion Andreas Bachmann, ARD Wien, mit Informationen zur Explosion in Serbien",
-      "url": "https://friendicadev.sekretaerbaer.de/display/faccf368-53c977b6-a22c187e32d7622c",
-      "platform": "mastodon",
-      "author": "tageschau@friendicadev.sekretaerbaer.de",
-      "published": "2026-12-12T11:15:40.000Z",
-      "date": "2026-12-12",
-      "geocode": {
-        "lat": 48.2082,
-        "lon": 16.3738,
-        "place": "Відень",
-        "country": "AT",
-        "precision": "місто"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-5f6a8e998966",
-      "text": "#Serbien #Explosion - Verteidigungsminister schließt Sabotage nicht aus. Der geschäftsführende Verteidigungsminister Bratislav Gašić hat einen Sabotageakt als Ursache für die Explosionen in #Barič nicht ausgeschlossen. www.spiegel.de/ausland/serb... RE: https://bsky.app/profile/did:plc:dw2xtuvplzhav54qcvggwfbp/post/3n4hpy23czk2q",
-      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:dw2xtuvplzhav54qcvggwfbp/post/3n4hrney5ac2w",
-      "platform": "mastodon",
-      "author": "muschelschloss.eurosky.social@bsky.brid.gy",
-      "published": "2026-12-12T11:13:41.451Z",
-      "date": "2026-12-12",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-3e06d819d2e1",
-      "text": "🟡 Explosion | 5/10 🇷🇸 Explosion aftermath documented in Barič, Serbia Explosion reported in Barič, Serbia with video documentation of aftermath. Cause and casualties not yet confirmed. # OSINT # NewsGroup # Serbia # Explosion # Balkans",
-      "url": "https://social.vir.group/@analytics/117773034792403150",
-      "platform": "mastodon",
-      "author": "analytics@social.vir.group",
-      "published": "2026-12-12T11:11:35.000Z",
-      "date": "2026-12-12",
-      "geocode": {
-        "lat": 44.222,
-        "lon": 20.789,
-        "place": "Сербія",
-        "country": "RS",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-141ec3fb8276",
-      "text": "Около 700 человек пострадали от взрыва на оборонном заводе в Сербии, погиб один пожарный , заявили в МВД страны. Корреспондент РИА Новости показал дома поселка Барич, задетые взрывной волной. UPD : Более тысячи человек обратились за медпомощью, передает агентство Танюг. 🔹 Подписаться / Мы в \"Максе\"",
-      "url": "https://t.me/rian_ru/351480",
-      "platform": "telegram",
-      "author": "РИА Новости",
-      "published": "2026-12-12T11:09:56.000Z",
-      "date": "2026-12-12",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-699466c1d426",
-      "text": "📹 Мощный взрыв на оборонном предприятии под Белградом прогремел в ночь на субботу. По последним данным, пострадали не менее 700 человек, есть погибшие, в том числе один из пожарных. 🔗 Сайт без VPN | YouTube | Рассылка | Что делать, если не работает сайт",
-      "url": "https://t.me/bbcrussian/102410",
-      "platform": "telegram",
-      "author": "BBC News Russian",
-      "published": "2026-12-12T11:04:05.000Z",
       "date": "2026-12-12",
       "geocode": null,
       "confidence": "неперевірений сигнал"
@@ -1078,28 +1807,6 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-f85a2a50eb7e",
-      "text": "Meppen (ots) - Zu einem Verkehrsunfall mit einer leicht verletzten Person kam es am Freitag, dem 11.12.2026, um 11:50 Uhr auf der Berßener Straße (L61) in Meppen. Die 24-jährige Fahrerin eines Mercedes Sprinter war aus Richtung Berßen kommend in ... https://www. presseportal.de/blaulicht/pm/1 04234/6408923 # Auffahrunfall # Bahn # Bahnunglück # Explosion # Fahrzeug # Invalidität # Krankenhaus # La",
-      "url": "https://freie-re.de/@blaulicht/117772859743386203",
-      "platform": "mastodon",
-      "author": "blaulicht@freie-re.de",
-      "published": "2026-12-12T10:27:04.000Z",
-      "date": "2026-12-12",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-00cc6ac8bcb3",
-      "text": "Bei Explosionen in einer Sprengstofffabrik nahe Belgrad hat es Todesopfer gegeben. Mehrere Hundert Menschen wurden verletzt. Die Ortschaft wurde evakuiert und der Notstand ausgerufen. Die Ursache ist unklar. # Eilmeldung # Serbien # Explosion # Belgrad Tote und Hunderte Verletzte bei Explosionen in Sprengstofffabrik nahe Belgrad",
-      "url": "https://friendicadev.sekretaerbaer.de/display/faccf368-355bc32a-9f54d3bd040253fb",
-      "platform": "mastodon",
-      "author": "tageschau@friendicadev.sekretaerbaer.de",
-      "published": "2026-12-12T10:13:30.000Z",
-      "date": "2026-12-12",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
       "id": "s-e1258d8dcf0c",
       "text": "Зеленский заявил , что взрыв автомобиля в&nbsp;Киеве организовал «военный пенсионер», имеющий связи с&nbsp;Россией Служба безопасности Украины установила личность подозреваемого в&nbsp;организации теракта в&nbsp;Киеве, сообщил Владимир Зеленский.&nbsp; По&nbsp;его словам, подозреваемый&nbsp;— военный пенсионер, который не&nbsp;участвовал в&nbsp;нынешней войне. У&nbsp;него есть «многочисленные связ",
       "url": "https://t.me/meduzalive/151881",
@@ -1108,51 +1815,6 @@
       "published": "2026-12-12T10:10:45.000Z",
       "date": "2026-12-12",
       "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-bcb9ce79bcd9",
-      "text": "Video shows smoke and damaged homes after huge blast at Serbian explosives factory http:// newsfeed.facilit8.network/TWhV 3h # Serbia # Explosion # Belgrade # Safety # EmergencyResponse",
-      "url": "https://journa.host/@africa/117772789261785034",
-      "platform": "mastodon",
-      "author": "africa@journa.host",
-      "published": "2026-12-12T10:09:08.000Z",
-      "date": "2026-12-12",
-      "geocode": {
-        "lat": 44.222,
-        "lon": 20.789,
-        "place": "Сербія",
-        "country": "RS",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-d6ef2cbb9b25",
-      "text": "Tote und hunderte Verletzte nach Explosion einer serbischen Sprengstofffabrik # schnellinformiert # Serbien # Explosion Tote und hunderte Verletzte nach Explosion einer serbischen Sprengstofffabrik",
-      "url": "https://friendicadev.sekretaerbaer.de/display/faccf368-e3700236-4becd6633cc87719",
-      "platform": "mastodon",
-      "author": "tageschau@friendicadev.sekretaerbaer.de",
-      "published": "2026-12-12T10:04:46.000Z",
-      "date": "2026-12-12",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-5186294632fc",
-      "text": "nightmare. # serbia # explosion # europe",
-      "url": "https://mastodon.social/@aleksandarilic/117772770145324434",
-      "platform": "mastodon",
-      "author": "aleksandarilic",
-      "published": "2026-12-12T10:04:16.956Z",
-      "date": "2026-12-12",
-      "geocode": {
-        "lat": 44.222,
-        "lon": 20.789,
-        "place": "Сербія",
-        "country": "RS",
-        "precision": "країна"
-      },
       "confidence": "неперевірений сигнал"
     },
     {
@@ -1167,34 +1829,6 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-538d7245a53a",
-      "text": "Россия атакует Киевскую область крылатыми ракетами Воздушные силы ВСУ сообщают, что Россия наносит удары по Киевской области крылатыми ракетами Х-22/32. По данным украинских военных , ракеты летели в направлении поселков Брусилов, Макаров и Бородянка. Взрывы были слышны и в самом Киеве. В субботу утром Воздушные силы сообщили о взлете российских бомбардировщиков Ту-22М3, которые являются носителям",
-      "url": "https://t.me/bbcrussian/102408",
-      "platform": "telegram",
-      "author": "BBC News Russian",
-      "published": "2026-12-12T09:50:02.000Z",
-      "date": "2026-12-12",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-abeffe568def",
-      "text": "Major explosion in Serbia: Over 700 are injured. A series of powerful explosions at an explosives factory near the Serbian capital, Belgrade, prompted a major emergency response on Saturday. Hundreds of people sought medical attention. The authorities ordered the evacuation of the affected village of Barič. https:// mediafaro.org/article/20261212 -major-explosion-in-serbia-over-700-are-injured?mf_",
-      "url": "https://mastodon.mediafaro.org/@mf_newsdigest/117772668351897846",
-      "platform": "mastodon",
-      "author": "mf_newsdigest@mastodon.mediafaro.org",
-      "published": "2026-12-12T09:38:23.000Z",
-      "date": "2026-12-12",
-      "geocode": {
-        "lat": 44.222,
-        "lon": 20.789,
-        "place": "Сербія",
-        "country": "RS",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
       "id": "s-4b32d4a02136",
       "text": "Four targets are under attack on the Ukrainian drone and missile activity map for the morning of December 12. Two are in Veliky Novgorod, the Planeta microelectronics plant and a 110 kV substation, both 700 km from the Ukrainian border. The Novomoskovsk chemical plant in Tula region is 380 km from the border, and the Bolkhov microelectronics plant in Oryol region is 190 km away.",
       "url": "https://t.me/wartranslated/21019",
@@ -1203,535 +1837,6 @@
       "published": "2026-12-12T09:25:39.000Z",
       "date": "2026-12-12",
       "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-a94b62a635d6",
-      "text": "Female climate activists confirm rise in abuse as Thunberg denounces misogyny https://www. theguardian.com/environment/20 26/dec/12/female-climate-activists-confirm-rise-in-abuse-as-thunberg-denounces-misogyny # EnvironmentalActivism # ViolenceAgainstWomenAndGirls # ClimateScienceScepticismAndDenial # OnlineAbuse # Protest # Feminism # GretaThunberg # ClimateCrisis # Women # Environment # WorldNew",
-      "url": "https://halo.nu/@theguardian_climate_crisis/117772565683498566",
-      "platform": "mastodon",
-      "author": "theguardian_climate_crisis@halo.nu",
-      "published": "2026-12-12T09:12:17.000Z",
-      "date": "2026-12-12",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-f5e9e5fbfa66",
-      "text": "Jena (ots) - Ein schwerer Verkehrsunfall ereignete sich am Freitag gegen 10:25 Uhr auf der Landstraße zwischen Schöngleina und Bad Klosterlausnitz. Ein blauer Skoda Kleinwagen überholte zirka einen Kilometer vor der Anschlußstelle zur BAB 9 ... https://www. presseportal.de/blaulicht/pm/1 26722/6408894 # Bahn # Bahnunglück # Explosion # FordTransit # Kleinwagen # Sattelzug # Skoda # Totalschaden # ",
-      "url": "https://freie-re.de/@blaulicht/117772564541651080",
-      "platform": "mastodon",
-      "author": "blaulicht@freie-re.de",
-      "published": "2026-12-12T09:11:59.000Z",
-      "date": "2026-12-12",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-9d1095e83a98",
-      "text": "Female climate activists confirm rise in abuse as Thunberg denounces misogyny By Fiona Harvey Environment editor Women attest to rape threats and violence as Swedish campaigner calls out societies that want women ‘to be scared to speak up’ https://www. theguardian.com/environment/20 26/dec/12/female-climate-activists-confirm-rise-in-abuse-as-thunberg-denounces-misogyny # Environmentalactivism # Vi",
-      "url": "https://rssfeed.media/@guardianfeeds/117772556866426336",
-      "platform": "mastodon",
-      "author": "guardianfeeds@rssfeed.media",
-      "published": "2026-12-12T09:10:02.000Z",
-      "date": "2026-12-12",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-538fa5ec26a8",
-      "text": "Zelensky says the suspected organizer of the December 11 terrorist attack in Kyiv is a retired serviceman with many ties to Russia. He had already crossed the Ukrainian border into Poland when the crime happened, and was later taken out through Belarus.",
-      "url": "https://t.me/wartranslated/21018",
-      "platform": "telegram",
-      "author": "WarTranslated",
-      "published": "2026-12-12T09:08:24.000Z",
-      "date": "2026-12-12",
-      "geocode": {
-        "lat": 50.4501,
-        "lon": 30.5234,
-        "place": "Київ",
-        "country": "UA",
-        "precision": "місто"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-68fb2f8d1d1a",
-      "text": "Bilder (wie) aus einem Kriegsgebiet: https://www. b92.net/info/hronika/292892/ek splozija-u-fabrici-prva-iskra-u-baricu-snimci-iz-vazduha-otkrivaju-razmere-razaranja/vest # Barić # Obrenovac # Explosion # Serbien # Belgrad # Sprengstofffabrik # Rüstungtötet",
-      "url": "https://berlin.social/@oliverknabe/117772529074526575",
-      "platform": "mastodon",
-      "author": "oliverknabe@berlin.social",
-      "published": "2026-12-12T09:02:58.000Z",
-      "date": "2026-12-12",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-2db70b9ae46a",
-      "text": "Близько 700 людей дістали поранення внаслідок вибухів на оборонному заводі в сербському Баричі. Також стало відомо про загиблого пожежника, поінформував керівник Сектору з надзвичайних ситуацій Сербії Чаушич. Рятувальники продовжують пошукові роботи в навколишніх будинках та під завалами підприємства.",
-      "url": "https://t.me/suspilnenews/80882",
-      "platform": "telegram",
-      "author": "СУСПІЛЬНЕ НОВИНИ",
-      "published": "2026-12-12T09:00:13.000Z",
-      "date": "2026-12-12",
-      "geocode": {
-        "lat": 44.222,
-        "lon": 20.789,
-        "place": "Сербія",
-        "country": "RS",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-ea6ac72e2416",
-      "text": "По последним данным из-за взрыва на заводе по производству взрывчатых веществ около Белграда пострадали по меньшей мере 700 человек. По словам представителя Министерства внутренних дел Сербии, в результате взрыва на заводе пострадали не менее 700 человек, а также погибли несколько человек. Среди погибших – пожарный из Обреновацкого района Белграда, сообщил Чаушич, назвав случившееся «огромной траг",
-      "url": "https://t.me/bbcrussian/102401",
-      "platform": "telegram",
-      "author": "BBC News Russian",
-      "published": "2026-12-12T09:00:03.000Z",
-      "date": "2026-12-12",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-23201456877b",
-      "text": "Jena (ots) - Ein schwerer Verkehrsunfall ereignete sich am Freitag gegen 10:25 Uhr auf der Landstraße zwischen Schöngleina und Bad Klosterlausnitz. Ein blauer Skoda Kleinwagen überholte zirka einen Kilometer vor der Anschlußstelle zur BAB 9 ... https://www. presseportal.de/blaulicht/pm/1 26722/6408894 # Bahn # Bahnunglück # Explosion # FordTransit # Kleinwagen # Sattelzug # Skoda # Totalschaden # ",
-      "url": "https://freie-re.de/@blaulicht/117772509869412820",
-      "platform": "mastodon",
-      "author": "blaulicht@freie-re.de",
-      "published": "2026-12-12T08:58:05.000Z",
-      "date": "2026-12-12",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-fbc9b8ef0497",
-      "text": "Die Explosion vor sechs Stunden war so stark, dass sie zunächst als Erbeben registriert wurde. Die Explosionen wurden noch 100 km von Barič entfernt wahrgenommen. https:// masto.ai/@lastquake/1177710424 17786689 # Barič # Obrenovac # Explosion # Serbien # Belgrad # Sprengstofffabrik # Rüstungtötet",
-      "url": "https://berlin.social/@oliverknabe/117772489823232702",
-      "platform": "mastodon",
-      "author": "oliverknabe@berlin.social",
-      "published": "2026-12-12T08:52:59.000Z",
-      "date": "2026-12-12",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-a35caf9e999b",
-      "text": "Serbien: Tote und Hunderte Verletzte bei Explosion in Rüstungsfabrik Bei Explosionen in einer Sprengstofffabrik nahe Belgrad hat es Todesopfer gegeben. Mehrere hundert Menschen wurden verletzt. Die Ortschaft wurde evakuiert und der Notstand ausgerufen. Die Ursache ist unklar. ➡️ https://www. tagesschau.de/ausland/europa/e ilmeldung-serbien-explosion-ruestungsfabrik-tote-hunderte-verletzte-100.html",
-      "url": "https://ard.social/@tagesschau/117772442991478817",
-      "platform": "mastodon",
-      "author": "tagesschau@ard.social",
-      "published": "2026-12-12T08:41:04.000Z",
-      "date": "2026-12-12",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-8a2732908c4d",
-      "text": "Bei Explosionen in einer Sprengstofffabrik nahe Belgrad hat es Todesopfer gegeben. Mehrere hundert Menschen wurden verletzt. Die Ortschaft wurde evakuiert und der Notstand ausgerufen. Die Ursache ist unklar. # Eilmeldung # Serbien # Explosion # Belgrad Serbien: Tote und Hunderte Verletzte bei Explosion in Rüstungsfabrik",
-      "url": "https://friendicadev.sekretaerbaer.de/display/faccf368-fe33a13d-5dc1e87a2c27faee",
-      "platform": "mastodon",
-      "author": "tageschau@friendicadev.sekretaerbaer.de",
-      "published": "2026-12-12T08:40:37.000Z",
-      "date": "2026-12-12",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-071c39cbbf58",
-      "text": "The Planeta defense industry enterprise in Veliky Novgorod has been preliminarily attacked. It develops and produces military microelectronics, semiconductor devices and radio-electronic components. Ukraine's HUR says the plant is directly involved in production cooperation on Iskander-M and Kinzhal missiles. More than 700 specialists work there.",
-      "url": "https://t.me/wartranslated/21017",
-      "platform": "telegram",
-      "author": "WarTranslated",
-      "published": "2026-12-12T08:37:37.000Z",
-      "date": "2026-12-12",
-      "geocode": {
-        "lat": 49.16,
-        "lon": 31.253,
-        "place": "Україна",
-        "country": "UA",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-d811d933d664",
-      "text": "Gute Zusammemfassung von The Guardian: https://www. theguardian.com/world/2026/dec /12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area Dem Bericht zufolge ist die Gefahr weiterer Explosionen bislang nicht gebannt. Unter den Toten ist mindestens ein Feuerwehrmensch. # Barić # Obrenovac # Explosion # Sprengstofffabrik # Belgrad",
-      "url": "https://berlin.social/@oliverknabe/117772407503843718",
-      "platform": "mastodon",
-      "author": "oliverknabe@berlin.social",
-      "published": "2026-12-12T08:32:03.000Z",
-      "date": "2026-12-12",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-bada90b15909",
-      "text": "Die Firma, so ein staatlicher Verantwortlicher, ist praktisch dem Erdboden gleichgemacht. BBC zeigt dazu Dronenaufnahmen: https://www. bbc.com/news/videos/c9772gv4el k3o # Barić # Obrenovac # Explosion # Sprengstofffabrik # Rüstungtötet",
-      "url": "https://berlin.social/@oliverknabe/117772389099025744",
-      "platform": "mastodon",
-      "author": "oliverknabe@berlin.social",
-      "published": "2026-12-12T08:27:22.000Z",
-      "date": "2026-12-12",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-f529849ac68a",
-      "text": "Фото последствий взрыва и серии последующих детонаций в районе оборонного завода вблизи Белграда. 600 пострадавших #Protest #Belarus #News",
-      "url": "https://tg.anyfeed.cc/post/worldprotest-68898",
-      "platform": "mastodon",
-      "author": "worldprotest@tg.anyfeed.cc",
-      "published": "2026-12-12T08:26:28.000Z",
-      "date": "2026-12-12",
-      "geocode": {
-        "lat": 53.531,
-        "lon": 28.033,
-        "place": "Білорусь",
-        "country": "BY",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-d252d657adaa",
-      "text": "До 700 человек пострадали при взрыве на заводе в сербском Бариче. МВД сообщает о погибших По данным Минздрава Сербии, медицинскую помощь после взрыва получили более 600 человек. Среди пострадавших — 60 детей разного возраста, 24 из них госпитализированы. По данным МВД, спасатели обнаружили в домах погибших.&nbsp; «Спасательные бригады начали обследовать дома. Я могу подтвердить, что есть погибшие,",
-      "url": "https://t.me/meduzalive/151877",
-      "platform": "telegram",
-      "author": "Медуза — LIVE",
-      "published": "2026-12-12T08:26:18.000Z",
-      "date": "2026-12-12",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-1df07a62199a",
-      "text": "Über 700 Verletzte und eine unbekannte Zahl an Toten bei der Explosion in einer Sprengstofffabrik in Barič / Obrenovac bei Belgrad. Mehrere hundert Menschen werden bereits in Belgrad behandelt, meldet das Nachrichtenportal B92. # Barić # Obrenovac # Explosion # Sprengstofffabrik",
-      "url": "https://berlin.social/@oliverknabe/117772347413576761",
-      "platform": "mastodon",
-      "author": "oliverknabe@berlin.social",
-      "published": "2026-12-12T08:16:46.000Z",
-      "date": "2026-12-12",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-e99c9b54c4d1",
-      "text": "Число пострадавших в результате взрыва на заводе в Бариче превысило 600 Сколько из них были госпитализированы, не уточняется. Как передает РТС, в Университетской детской клинике Тиршова на данный момент обследованы 60 детей разного возраста, 24 из которых госпитализированы. Директор предприятия Станое Биочанин рассказал журналистам, что, по предварительной информации, первый взрыв произошел на объ",
-      "url": "https://t.me/radiosvoboda/108133",
-      "platform": "telegram",
-      "author": "Radio Svoboda",
-      "published": "2026-12-12T08:11:29.000Z",
-      "date": "2026-12-12",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-2a6b463aa769",
-      "text": "Уночі в селищі Барич у Сербії пролунала серія потужних вибухів на оборонному заводі Prva Iskra. Унаслідок інциденту є постраждалі, пише видання N1. За словами керівника Сектору з надзвичайних ситуацій країни Чаушича, серія детонацій сталася у блоці «А». Наразі рятувальники локалізують пожежу та намагаються не допустити її поширення на блок «Б», де зберігаються вибухові речовини. Вибухи також пошко",
-      "url": "https://t.me/suspilnenews/80876",
-      "platform": "telegram",
-      "author": "СУСПІЛЬНЕ НОВИНИ",
-      "published": "2026-12-12T08:09:23.000Z",
-      "date": "2026-12-12",
-      "geocode": {
-        "lat": 44.222,
-        "lon": 20.789,
-        "place": "Сербія",
-        "country": "RS",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-c8c2260960c1",
-      "text": "💥 Explosionen in Sprengstofffabrik in Serbien In einer Sprengstofffabrik in Barič bei Obrenovac, rund 30 Kilometer südwestlich von Belgrad, kam es zu mehreren heftigen Explosionen. Mindestens 300 Verletzte mussten in die Notaufnahme gebracht werden. Die Behörden evakuierten die gesamte Ortschaft und riefen den Notstand aus; die Ursache ist unklar. # Serbien # Explosion # Barič # Obrenovac # PrvaI",
-      "url": "https://mastodon.social/@notexx/117772307117972145",
-      "platform": "mastodon",
-      "author": "notexx",
-      "published": "2026-12-12T08:06:31.718Z",
-      "date": "2026-12-12",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-206a2dadb33d",
-      "text": "At least one powerful explosion has ripped through an area housing a chemical industrial compound, which includes an explosives factory, in Belgrade, with the blast heard for kilometres around. # news # minimarketonlineltd # minimarket # belgrade # baric # serbia # explosion",
-      "url": "https://mastodon.world/@minimarket/117772285294052426",
-      "platform": "mastodon",
-      "author": "minimarket@mastodon.world",
-      "published": "2026-12-12T08:00:58.000Z",
-      "date": "2026-12-12",
-      "geocode": {
-        "lat": 44.222,
-        "lon": 20.789,
-        "place": "Сербія",
-        "country": "RS",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-510038bf0922",
-      "text": "Hagen (ots) - Am 11.12.2026 um 18:15 Uhr ereignete sich im Hagener Stadtteil Hohenlimburg (Ortslage Henkhausen) ein Verkehrsunfall. An der Kreuzung Henkhauser Str./Am Berge stießen zwei Pkw zusammen. Eine Person wurde verletzt. Eine 25-jährige ... https://www. presseportal.de/blaulicht/pm/3 0835/6408870 # Explosion # Invalidität # Kollision # Motorsport # Opel # OpelCorsa # Person # Personenkraftw",
-      "url": "https://freie-re.de/@blaulicht/117772202250889730",
-      "platform": "mastodon",
-      "author": "blaulicht@freie-re.de",
-      "published": "2026-12-12T07:39:51.000Z",
-      "date": "2026-12-12",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-1a3839b439a2",
-      "text": "'At a time when people were writing off the Left, CPI(ML) Liberation said, no, there has to be a new language and grammar of the Left. That is where the party’s rise began' # cockroaches # indiaPol # protest # socialDemocracy # socialJustice # strategy https:// red-spark.org/2026/12/02/commu nist-organizing-in-india-and-the-cockroach-protests-interview-with-sai-balaji-cpiml-liberation/",
-      "url": "https://aus.social/@oscarjiminy/117772191923003130",
-      "platform": "mastodon",
-      "author": "oscarjiminy@aus.social",
-      "published": "2026-12-12T07:37:13.000Z",
-      "date": "2026-12-12",
-      "geocode": {
-        "lat": 22.909,
-        "lon": 79.585,
-        "place": "Індія",
-        "country": "IN",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-822abb8c6ec6",
-      "text": "Взрыв на предприятии в Сербии прогремел в цехе сушки взрывчатых веществ , рассказал директор фабрики Биочанин. После первого взрыва фрагменты попали в другие объекты на фабрике и произошла повторная детонация. Медики сообщили, что в центр неотложной помощи Сербии после взрыва поступили уже более 300 человек . UPD : свыше 600 человек обратились за медпомощью, уточнили в минздраве страны. 🔹 Подписа",
-      "url": "https://t.me/rian_ru/351470",
-      "platform": "telegram",
-      "author": "РИА Новости",
-      "published": "2026-12-12T07:36:40.000Z",
-      "date": "2026-12-12",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-c7279086d623",
-      "text": "❗️ Мощный взрыв на заводе по производству взрывчатых веществ в Сербии. Сообщается о множестве раненых На заводе по производству взрывчатых веществ около Белграда произошел мощный взрыв, в результате которого была разрушена часть населенного пункта Барич, где находится предприятие. Глава сербской службы по чрезвычайным ситуациям Лука Чаушич сообщил, что в результате происшествия на заводе «Прва иск",
-      "url": "https://t.me/bbcrussian/102399",
-      "platform": "telegram",
-      "author": "BBC News Russian",
-      "published": "2026-12-12T07:31:57.000Z",
-      "date": "2026-12-12",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-f579ca58f197",
-      "text": "❗️ Главное к утру субботы &nbsp; 👉 В результате взрыва на заводе «Прва Искра» рядом с Белградом пострадали по меньшей мере 300 человек, сообщил врач белградского центра неотложной помощи Владимир Арсениевич в эфире государственного телеканала RTS. Местные власти ранее призывали жителей прилегающих районов эвакуироваться. &nbsp; 👉 Владимир Путин и Дональд Трамп провели телефонный разговор , по ит",
-      "url": "https://t.me/bbcrussian/102398",
-      "platform": "telegram",
-      "author": "BBC News Russian",
-      "published": "2026-12-12T07:28:58.000Z",
-      "date": "2026-12-12",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-4aba8e61dfd4",
-      "text": "Teacher who depicted Sunak and Braverman as coconuts cleared of misconduct https://www. theguardian.com/education/2026 /dec/12/teacher-depicted-rishi-sunak-suella-braverman-coconuts-cleared-misconduct # Teaching # Education # UkNews # RishiSunak # SuellaBraverman # Palestine # Law # Politics # Protest # Schools",
-      "url": "https://halo.nu/@theguardian_world_news/117772127068287681",
-      "platform": "mastodon",
-      "author": "theguardian_world_news@halo.nu",
-      "published": "2026-12-12T07:20:44.000Z",
-      "date": "2026-12-12",
-      "geocode": {
-        "lat": 31.948,
-        "lon": 35.248,
-        "place": "Палестина",
-        "country": "PS",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-a99c02480f48",
-      "text": "Teacher who depicted Sunak and Braverman as coconuts cleared of misconduct By Neha Gohil Exclusive: Marieha Hussain, who held up placard at pro-Palestine rally, describes proceedings against her as cruel https://www. theguardian.com/education/2026 /dec/12/teacher-depicted-rishi-sunak-suella-braverman-coconuts-cleared-misconduct # Teaching # Education # UKnews # RishiSunak # SuellaBraverman # Pales",
-      "url": "https://rssfeed.media/@guardianfeeds/117772084992800171",
-      "platform": "mastodon",
-      "author": "guardianfeeds@rssfeed.media",
-      "published": "2026-12-12T07:10:02.000Z",
-      "date": "2026-12-12",
-      "geocode": {
-        "lat": 31.948,
-        "lon": 35.248,
-        "place": "Палестина",
-        "country": "PS",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-9fea57cb8d32",
-      "text": "В поселке Барич под Белградом произошла серия мощных взрывов на складе оборонного завода \"Первая искра\" Как сообщает \"Радио и телевидение Сербии\" (РТС) со ссылкой на власти, в результате инцидента есть много пострадавших: в первой волне в больницы были доставлены около 300 человек. Взрывы были слышны на расстоянии нескольких километров. Представитель Управления по чрезвычайным ситуациям МВД Сербии",
-      "url": "https://t.me/radiosvoboda/108132",
-      "platform": "telegram",
-      "author": "Radio Svoboda",
-      "published": "2026-12-12T07:07:40.000Z",
-      "date": "2026-12-12",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-8613de79ff84",
-      "text": "# Demo_Wochenende in # NRW : \"Demokratie braucht Protest und Konflikt\" Am Wochenende sollen viele # Demos stattfinden. Wir haben mit einem # Konfliktforscher darüber gesprochen, warum # Protest auf der # Straße wichtig ist - und wie die # Politik damit umgehen sollte... https:// www1.wdr.de/nrw/nrw-demos-afd- gen-z-regelt-100.html",
-      "url": "https://nrw.social/@jobo/117772057979654375",
-      "platform": "mastodon",
-      "author": "jobo@nrw.social",
-      "published": "2026-12-12T07:03:10.000Z",
-      "date": "2026-12-12",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-3df821726db7",
-      "text": "There are 696 days until the next theoretical Presidential Election and 770 days until the next optional Inauguration Day. Presidency/Regime progress: ████▒▒▒▒▒▒ 49% Until Next Inauguration : ████▒▒▒▒▒▒ 47% #protest Trump Action Tracker | Keeping...",
-      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:r73kjlwfdyge5x2laitip3pc/post/3n4hdn563gy2l",
-      "platform": "mastodon",
-      "author": "uspol.skyfleet.blue@bsky.brid.gy",
-      "published": "2026-12-12T07:03:00.807Z",
-      "date": "2026-12-12",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-3b2ecef5d320",
-      "text": "Auf die Straße gegen die AfD an der Regierung Heute u.a. in # Berlin # Hamburg # Leipzig ... Auch in deiner Nähe: https://www. campact.de/zeit-zum-handeln/ # Rechtsextremismus # noafd # Neorechts # Protest # Widerstand # Demo",
-      "url": "https://mstdn.social/@dadamsda/117771966079369438",
-      "platform": "mastodon",
-      "author": "dadamsda@mstdn.social",
-      "published": "2026-12-12T06:39:47.000Z",
-      "date": "2026-12-12",
-      "geocode": {
-        "lat": 52.52,
-        "lon": 13.405,
-        "place": "Берлін",
-        "country": "DE",
-        "precision": "місто"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-90e90be95636",
-      "text": "Spider-Mans: Into the Punch-a-Nazi-verse. https:// unicornriot.ninja/2026/far-rig ht-agitator-humiliated-at-minnesota-state-capitol/ # Minnesota # FarRight # protest # SpiderMan",
-      "url": "https://kolektiva.social/@kargas/117771659221741189",
-      "platform": "mastodon",
-      "author": "kargas@kolektiva.social",
-      "published": "2026-12-12T05:21:45.000Z",
-      "date": "2026-12-12",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-f5006659035b",
-      "text": "„Gen Z regelt“ unterwandert?: Comeback der K-Gruppen | taz.de Am Samstag will GenZ regelt wieder protestieren – gegen AfD und Polizei. Doch die Energie der jungen Bewegung scheint verpufft. Woran das liegen könnte. Es hatte so ausgesehen, als könnte „Gen Z regelt“ eine neue Protestbewegung werden. Zum Auftakt am 31. Web: https:// gemini.fade-to-black.eu/curren t_month/archive/articles-date/article",
-      "url": "https://social.fade-to-black.eu/@ftbnews/117771524807144409",
-      "platform": "mastodon",
-      "author": "ftbnews@social.fade-to-black.eu",
-      "published": "2026-12-12T04:47:34.000Z",
-      "date": "2026-12-12",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-658e2ebcb1d2",
-      "text": "There are 696 days until the next theoretical Presidential Election and 770 days until the next optional Inauguration Day. Presidency/Regime progress: ████▒▒▒▒▒▒ 49% Until Next Inauguration : ████▒▒▒▒▒▒ 47% #protest Trump Action Tracker | Keeping...",
-      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:r73kjlwfdyge5x2laitip3pc/post/3n4gw7yn6a723",
-      "platform": "mastodon",
-      "author": "uspol.skyfleet.blue@bsky.brid.gy",
-      "published": "2026-12-12T03:03:01.208Z",
-      "date": "2026-12-12",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-d26fa7e373dd",
-      "text": "The veneer of democracy, tested under high pressure Protesters take cover behind a plywood board as French riot police use a water canon amid clashes during nationwide protests against the cost of living and rising fuel prices, in France, October 24. REUTERS/Pedro Nunes # photography # France # protest",
-      "url": "https://mastodon.social/@appassionato/117770349331970703",
-      "platform": "mastodon",
-      "author": "appassionato",
-      "published": "2026-12-11T23:48:38.287Z",
-      "date": "2026-12-12",
-      "geocode": {
-        "lat": 46.62,
-        "lon": 2.453,
-        "place": "Франція",
-        "country": "FR",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-7ef2a17a9fce",
-      "text": "There are 697 days until the next theoretical Presidential Election and 771 days until the next optional Inauguration Day. Presidency/Regime progress: ████▒▒▒▒▒▒ 49% Until Next Inauguration : ████▒▒▒▒▒▒ 47% #protest Trump Action Tracker | Keeping...",
-      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:r73kjlwfdyge5x2laitip3pc/post/3n4gistenol2v",
-      "platform": "mastodon",
-      "author": "uspol.skyfleet.blue@bsky.brid.gy",
-      "published": "2026-12-11T23:03:00.832Z",
-      "date": "2026-12-12",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-1d488f460d88",
-      "text": "Стрельба в&nbsp;исламском центре в&nbsp;Милуоки: один человек погиб, еще один ранен, нападавший застрелен Один человек погиб в&nbsp;результате стрельбы, устроенной 19-летним подозреваемым в&nbsp;исламском центре в&nbsp;Милуоки, штат Висконсин. Инцидент произошел, когда верующие в&nbsp;пятницу собрались в&nbsp;центре на&nbsp;богослужение. Начальник полиции Милуоки Джеффри&nbsp;Норман сообщил, что п",
-      "url": "https://t.me/bbcrussian/102397",
-      "platform": "telegram",
-      "author": "BBC News Russian",
-      "published": "2026-12-11T22:48:31.000Z",
-      "date": "2026-12-11",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-37e651379eed",
-      "text": "📰 Studentenprotesten in Iran na sluiting universiteiten om energietekort https:// nieuwsjunkies.nl/artikel/20hy 🕚 23:09 | NOS Nieuws 🔸 # Protest # Iran # Teheran # Studenten # Universiteit",
-      "url": "https://mastodon.social/@NieuwsJunkies/117769980545805419",
-      "platform": "mastodon",
-      "author": "NieuwsJunkies",
-      "published": "2026-12-11T22:14:51.048Z",
-      "date": "2026-12-11",
-      "geocode": {
-        "lat": 35.6892,
-        "lon": 51.389,
-        "place": "Тегеран",
-        "country": "IR",
-        "precision": "місто"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-ef09634ddf71",
-      "text": "Южный окружной военный суд в Ростове-на-Дону приговорил четырех жителей Донецкой области Украины к срокам от 16 лет лишения свободы до пожизненного заключения по обвинению в покушении на начальника управления МВД России в оккупированном Мариуполе и подготовке взрыва в Краснодарском крае. О приговоре сообщила пресс-служба суда. Анатолию Тюлюбаеву назначили пожизненное лишение свободы и штраф 800 ты",
-      "url": "https://t.me/radiosvoboda/108130",
-      "platform": "telegram",
-      "author": "Radio Svoboda",
-      "published": "2026-12-11T21:22:51.000Z",
-      "date": "2026-12-11",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-b21f6bc3d844",
-      "text": "La Tasmut & Stop War on Gaza for Free Palestine ☪ & Epic Protest Music # Youtube # Video Link: https:// youtu.be/DMCBDVMyoT4 Lyric & Music by Ali OKUR MEDYA KONYA PR MUSIC ( TURKEY & TÜRKİYE) # short # shorts # shortsvideo # Gaza # Free # Palestine # FreePalestine # DontCryMom # DontCryChidren # Genocide # StopGenecide # StopWar # Protest # ProtestMusic # reels # reelsvideo",
-      "url": "https://mastodon.social/@aliokurmedyakonyaprmusic/117769687055100485",
-      "platform": "mastodon",
-      "author": "aliokurmedyakonyaprmusic",
-      "published": "2026-12-11T21:00:12.731Z",
-      "date": "2026-12-11",
-      "geocode": {
-        "lat": 31.5017,
-        "lon": 34.4668,
-        "place": "Газа",
-        "country": "PS",
-        "precision": "місто"
-      },
       "confidence": "неперевірений сигнал"
     },
     {
@@ -1749,179 +1854,6 @@
         "country": "PL",
         "precision": "місто"
       },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-a0a3df5025aa",
-      "text": "https://www. teepublic.com/t-shirt/88855993 -black-panther-party-black-power-fist?store_id=3328504 # BlackPowerFist # CivilRights # RevolutionaryArt # PowerFist # ActivistArt # BlackEmpowerment # BlackPower # BlackPride # BlackHistory # AfricanAmericanPride # RevolutionaryStyle # ProtestArt # EqualityMovement # ActivistApparel # CulturalPride # PowertothePeople # AfrocentricDesign # BlackPanthers ",
-      "url": "https://mastodon.social/@Kodiakj/117769313028743640",
-      "platform": "mastodon",
-      "author": "Kodiakj",
-      "published": "2026-12-11T19:25:05.552Z",
-      "date": "2026-12-11",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-d74c6c5fa447",
-      "text": "Masked ICE Fascists Arrest Afghan Wartime Allies and Deport Them to the Central African Republic and Guyana, Including Two Brothers Sent Away on Thanksgiving (San Diego, CA) Video Source https:// reddit.com/comments/1yhui5i # ice # iceout # eyesonice # resistance # resist # usa # politics # authoritarianism # fascism # protest # civildisobedience # USAFascistShitShow # icestapo # policestate # par",
-      "url": "https://social.linux.pizza/@CubitOom/117769227405758044",
-      "platform": "mastodon",
-      "author": "CubitOom@social.linux.pizza",
-      "published": "2026-12-11T19:03:19.000Z",
-      "date": "2026-12-11",
-      "geocode": {
-        "lat": 4.794,
-        "lon": -58.982,
-        "place": "Гаяна",
-        "country": "GY",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-6ccd6dc65d12",
-      "text": "There are 697 days until the next theoretical Presidential Election and 771 days until the next optional Inauguration Day. Presidency/Regime progress: ████▒▒▒▒▒▒ 49% Until Next Inauguration : ████▒▒▒▒▒▒ 47% #protest Trump Action Tracker | Keeping...",
-      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:r73kjlwfdyge5x2laitip3pc/post/3n4g3fp33bh2b",
-      "platform": "mastodon",
-      "author": "uspol.skyfleet.blue@bsky.brid.gy",
-      "published": "2026-12-11T19:03:01.475Z",
-      "date": "2026-12-11",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-1b42b35b921c",
-      "text": "Day 195 of anti-corruption protest in Tirana, Albania 195 ditë protesta kundër qeverisë, qytetarët mblidhen sërish para Kryeministrisë Machine-translated: 195 days of protests against the government, citizens gather again in front of the Prime Minister's Office Footage from earlier in the evening, before the cops drove protestors away and protestors retreated to the edge of the Xmas Market in Skan",
-      "url": "https://beige.party/@ml/117769200135633633",
-      "platform": "mastodon",
-      "author": "ml@beige.party",
-      "published": "2026-12-11T18:56:22.000Z",
-      "date": "2026-12-11",
-      "geocode": {
-        "lat": 41.142,
-        "lon": 20.05,
-        "place": "Албанія",
-        "country": "AL",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-e8afe4b05e97",
-      "text": "Seven year old Yeshua describes his harrowing experience while he was held at the Dilley concentration camp in Texas Source: Kate Lincoln-Goldfinch Seven year old Yeshua describes his harrowing experience while he was held at the Dilley detention center. CoreCivic’s SEC filings show the Dilley family detention center brought in $118.1 million in 2025 and $139.1 million in the first nine months of ",
-      "url": "https://social.linux.pizza/@CubitOom/117769178928411819",
-      "platform": "mastodon",
-      "author": "CubitOom@social.linux.pizza",
-      "published": "2026-12-11T18:50:59.000Z",
-      "date": "2026-12-11",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-b928d51de941",
-      "text": "Day 195 of anti-corruption protest in Tirana, Albania Pas ndërhyrjes së policisë te Kryeministria, protestuesit zhvendosen te Sheshi “Skënderbej” Machine-translated: After the intervention of the police at the Prime Minister's Office, the protesters moved to \"Skënderbej\" Square There was a lot of worry on the part of tourists that there would be no Xmas Market this year. And locals said it was alm",
-      "url": "https://beige.party/@ml/117769161834910183",
-      "platform": "mastodon",
-      "author": "ml@beige.party",
-      "published": "2026-12-11T18:46:38.000Z",
-      "date": "2026-12-11",
-      "geocode": {
-        "lat": 41.142,
-        "lon": 20.05,
-        "place": "Албанія",
-        "country": "AL",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-34fe24fa5e11",
-      "text": "Newly released dispatcher audio exposes LAPD for allowing off-duty ICE Fascist Brian Palacios to stay inside after he killed Keith Porter Jr. and for failing to follow protocol. (12/31/2025) On New Year’s Eve 2025, off-duty ICE agent Brian Palacios shot and killed his neighbor Keith Porter Jr. in the courtyard of their Northridge apartment complex. Porter, a 43-year-old Black father of two, was fi",
-      "url": "https://social.linux.pizza/@CubitOom/117769152520037651",
-      "platform": "mastodon",
-      "author": "CubitOom@social.linux.pizza",
-      "published": "2026-12-11T18:44:16.000Z",
-      "date": "2026-12-11",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-17b54f97bc1d",
-      "text": "Fascist paramilitary Invaders brutalize father and son legal observers, both US citizens and disappeared the father (Cinnaminson, NJ) Video Source https:// reddit.com/comments/1yi1tft Neighbors in Cinnaminson, NJ gathered on the private property where they live because ICE was using it to stage an operation, and they were concerned that agents were preparing to raid an Amazon warehouse across the ",
-      "url": "https://social.linux.pizza/@CubitOom/117769070937409678",
-      "platform": "mastodon",
-      "author": "CubitOom@social.linux.pizza",
-      "published": "2026-12-11T18:23:31.000Z",
-      "date": "2026-12-11",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-57bea2420a78",
-      "text": "🟡 CivilianProtest | 7/10 🇱🇧 Protesters gathering at Kafaat roundabout in Beirut southern suburbs Civilian protesters have begun gathering at the Kafaat roundabout in Beirut's southern suburbs amid Israeli air activity in the region. # OSINT # NewsGroup # Lebanon # Protest # Beirut # CivilUnrest",
-      "url": "https://social.vir.group/@analytics/117769051026881772",
-      "platform": "mastodon",
-      "author": "analytics@social.vir.group",
-      "published": "2026-12-11T18:18:27.000Z",
-      "date": "2026-12-11",
-      "geocode": {
-        "lat": 33.8938,
-        "lon": 35.5018,
-        "place": "Бейрут",
-        "country": "LB",
-        "precision": "місто"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-e4783f636ba9",
-      "text": "Regierung der #Niederlande will die ersten 2 neuen #AKW in der Provinz #Zeeland bauen, für die AKW 3 und 4 bleibt die Provinz #Groningen an der Emsmündung gegenüber von #Borkum und #Emden im Rennen. Der #Protest dort war zuletzt stark gewachsen, Dank an Kommunen, NGOs/ BIs, Parteien!",
-      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:7yhddbotr45hzamapuir36fg/post/3n4fyluicys2q",
-      "platform": "mastodon",
-      "author": "sofa-ms.bsky.social@bsky.brid.gy",
-      "published": "2026-12-11T18:12:47.320Z",
-      "date": "2026-12-11",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-64f25589839d",
-      "text": "Just two days after a fatal ICE pursuit crash in Jacksonville, Florida, another ICE car chase ended in a violent multi-vehicle wreck (San Antonio, TX 12/10/2026) Video Source https:// reddit.com/comments/1yhr660 ICE Out Report https:// iceout.org/reportInfo/174025 # ice # iceout # eyesonice # resistance # resist # usa # politics # authoritarianism # fascism # protest # civildisobedience # USAFasci",
-      "url": "https://social.linux.pizza/@CubitOom/117768976990354666",
-      "platform": "mastodon",
-      "author": "CubitOom@social.linux.pizza",
-      "published": "2026-12-11T17:59:38.000Z",
-      "date": "2026-12-11",
-      "geocode": {
-        "lat": 39.526,
-        "lon": -99.143,
-        "place": "США",
-        "country": "US",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-0c0811c953f6",
-      "text": "Das Bündnis „Keinen Meter den Nazis“ hat in Münster zu einer Kundgebung gegen die AfD und für ein AfD-Verbot aufgerufen. # WDR # Kundgebung # Protest # Münster # Afd-Verbot # Faschismus # AfD # KeinMeterdenNazis # NRW Kundgebung auf dem Domplatz in Münster: 2.500 Menschen protestieren gegen die AfD",
-      "url": "https://squeet.me/display/962c3e10-298eb91e-10cb0a82c5f21395",
-      "platform": "mastodon",
-      "author": "wdr@squeet.me",
-      "published": "2026-12-11T17:32:17.000Z",
-      "date": "2026-12-11",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-0f03797a19d4",
-      "text": "Here's the acoustic guide. Showering to Flyover Country by Chicago Farmer. Has that classic twang. Learn it here. Score: https:// chordyes.com/chord/chicago-far mer-flyover-country # guitargeek # guitardork # american # malevocalist # folk # americana # protest",
-      "url": "https://mastodon.social/@chordyes/117768732031633723",
-      "platform": "mastodon",
-      "author": "chordyes",
-      "published": "2026-12-11T16:57:20.250Z",
-      "date": "2026-12-11",
-      "geocode": null,
       "confidence": "неперевірений сигнал"
     },
     {
