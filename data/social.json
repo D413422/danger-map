@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T00:09:52.754Z",
+  "generatedAt": "2026-12-17T05:57:38.185Z",
   "windowDays": 7,
   "note": "Неофіційні сигнали з публічних сторінок. Кожен запис має мітку «неперевірений сигнал». Текст — уривок джерела, не переказ.",
   "sources": [
@@ -196,7 +196,7 @@
       "name": "Mastodon #ukraine",
       "platform": "mastodon",
       "ok": true,
-      "received": 4,
+      "received": 5,
       "error": null
     },
     {
@@ -237,40 +237,124 @@
   ],
   "items": [
     {
+      "id": "s-5bd80b3951d6",
+      "text": "У МО Сербії заперечують, що Prva Iskra був перевантажений: використовувалися лише 59% складів У Міністерстві оборони Сербії спростували інформацію про те, що вибухи на заводі Prva Iskra минулого тижня сталися через те, що обʼєкт був перевантажений, хоча офіційна причина катастрофи все ще не встановлена, пише&nbsp; Balkan Insight . У відомстві розповіли, що МО разом із сербською армією ухвалило ріш",
+      "url": "https://zn.ua/ukr/WORLD/u-mo-serbiji-zaerechujut-shcho-prva-iskra-buv-perevantazhenij-bojepripasami-vikoristovuvalisja-lishe-59-skladiv.html",
+      "platform": "mastodon",
+      "author": "zn_ua@rss.anyfeed.cc",
+      "published": "2026-12-17T05:45:00.000Z",
+      "date": "2026-12-17",
+      "geocode": {
+        "lat": 44.222,
+        "lon": 20.789,
+        "place": "Сербія",
+        "country": "RS",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-f37eeb2aaba6",
+      "text": "🔴 Air Alert - Drone Attack | 9/10 🇺🇦 Reactive drone en route to Slavgorod, Dnipropetrovsk region Alert channel reported reactive drone en route to Slavgorod, Dnipropetrovsk region. Active air threat. # OSINT # NewsGroup # AirAlert # Drone # Dnipropetrovsk # Ukraine",
+      "url": "https://social.vir.group/@analytics/117800042945855993",
+      "platform": "mastodon",
+      "author": "analytics@social.vir.group",
+      "published": "2026-12-17T05:40:06.000Z",
+      "date": "2026-12-17",
+      "geocode": {
+        "lat": 49.16,
+        "lon": 31.253,
+        "place": "Україна",
+        "country": "UA",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-0b6bac28ca3c",
+      "text": "📰 Russian jet-powered drones attack Ukraine: air raid alerts issued in several regions (updated) 🔗 https:// censor.net/en/news/4039071/rus sian-jet-powered-drones-attack-ukraine-air-raid-alerts-issued-in-several-regions # News # RussianInvasion # RussianWar # Ukraine",
+      "url": "https://masto.ai/@ukraine/117800019813949516",
+      "platform": "mastodon",
+      "author": "ukraine@masto.ai",
+      "published": "2026-12-17T05:34:13.000Z",
+      "date": "2026-12-17",
+      "geocode": {
+        "lat": 49.16,
+        "lon": 31.253,
+        "place": "Україна",
+        "country": "UA",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-6ee47135d40f",
+      "text": "Дрони атакували російську Рязань, ймовірно, уразили підстанцію, яка живить залізницю У ніч на 17 грудня безпілотники атакували російське місто Рязань, де, за даними OSINT-аналітика видання ASTRA, ймовірно, уразили тягову підстанцію \"Лісок\", яка забезпечує електропостачання залізниці. Джерело: ASTRA , губернатор Рязанської області Павло Малков , Медуза Деталі: ASTRA проаналізувала надіслане підписн",
+      "url": "https://www.pravda.com.ua/news/2026/12/17/8068139/",
+      "platform": "mastodon",
+      "author": "ukrpravda@rss.anyfeed.cc",
+      "published": "2026-12-17T05:34:00.000Z",
+      "date": "2026-12-17",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-81767ca12537",
+      "text": "Injury toll in Russian attack on Zaporizhzhia rises to 23, including children The number of people injured in a Russian attack on two districts of Zaporizhzhia has risen to 23, including women and children. ukrinform.net/rubric-ato/4196133-injury-toll-in-russian-attack-on-zaporizhzhia-rises-to-23-including-children.html #Ukraine #News #UkraineWar",
+      "url": "https://www.ukrinform.net/rubric-ato/4196133-injury-toll-in-russian-attack-on-zaporizhzhia-rises-to-23-including-children.html",
+      "platform": "mastodon",
+      "author": "Ukrinform@rss.anyfeed.cc",
+      "published": "2026-12-17T05:18:00.000Z",
+      "date": "2026-12-17",
+      "geocode": {
+        "lat": 49.16,
+        "lon": 31.253,
+        "place": "Україна",
+        "country": "UA",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-0077e82e3959",
+      "text": "There are 691 days until the next theoretical Presidential Election and 765 days until the next optional Inauguration Day. Presidency/Regime progress: █████▒▒▒▒▒ 50% Until Next Inauguration : ████▒▒▒▒▒▒ 47% #protest Trump Action Tracker | Keeping...",
+      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:r73kjlwfdyge5x2laitip3pc/post/3n4tikm3kvy2h",
+      "platform": "mastodon",
+      "author": "uspol.skyfleet.blue@bsky.brid.gy",
+      "published": "2026-12-17T03:03:01.372Z",
+      "date": "2026-12-17",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-3c17e8a435a1",
+      "text": "# Neue Schweig Nicht!.. Deine Zeit Wird Kommen!.. Ich Widerspreche! Nr 01 # Youtube Link https:// music.youtube.com/watch?v=JfFV gsIUPfg # shortsvideo # neuemusik # neu # music # protest # protestmusik Provided to YouTube by Ditto Music # SchweigNicht !.. Deine Zeit Wird Kommen!.. Ich Widerspreche! · Lied Schreibe & Musik von Ali OKUR MEDYA KONYA PR MUSIC",
+      "url": "https://mastodon.social/@aliokurmedyakonyaprmusic/117799226514640880",
+      "platform": "mastodon",
+      "author": "aliokurmedyakonyaprmusic",
+      "published": "2026-12-17T02:12:29.123Z",
+      "date": "2026-12-17",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-a676d04eb71c",
+      "text": "Schweig Nicht!.. Deine Zeit Wird Kommen!.. Ich Widerspreche! Nr 01 # short # shortsvideo # neuemusik # neu # music # protest # protestmusik Provided to YouTube by Ditto Music Schweig Nicht!.. Deine Zeit Wird Kommen!.. Ich Widerspreche! · Ali OKUR MEDYA KONYA PR MUSIC https://www. youtube.com/shorts/lA4AqMDy26c",
+      "url": "https://mastodon.social/@aliokurmedyakonyaprmusic/117799205580152124",
+      "platform": "mastodon",
+      "author": "aliokurmedyakonyaprmusic",
+      "published": "2026-12-17T02:07:09.687Z",
+      "date": "2026-12-17",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
       "id": "s-d1ea992ee308",
       "text": "# graffiti # activism # Protest # FuckColonisation # FuckIsrael # DeathToTheIDF # trans # queer",
       "url": "https://aus.social/@aby/117798741727292349",
       "platform": "mastodon",
       "author": "aby@aus.social",
       "published": "2026-12-17T00:09:11.000Z",
-      "date": "2026-12-17",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-6ca2b0ab926e",
-      "text": "🔴 Drone_Attack | 9/10 🇺🇦 Massive Russian drone strike on Kharkiv, Zaporizhzhia, and Odesa regions Russian unmanned aerial vehicles targeted Staryi Merchyk and Balakliia in Kharkiv region (2 UAVs), Mykhaylo-Lukasheve in Zaporizhzhia (1 UAV), and Shyriayevo and Ananiv in Odesa region (5 UAVs). Total of 9 drones detected across regions. Active air alert ongoing. # OSINT # NewsGroup # Ukraine # Air",
-      "url": "https://social.vir.group/@analytics/117798674620362539",
-      "platform": "mastodon",
-      "author": "analytics@social.vir.group",
-      "published": "2026-12-16T23:52:07.000Z",
-      "date": "2026-12-17",
-      "geocode": {
-        "lat": 49.9935,
-        "lon": 36.2304,
-        "place": "Харків",
-        "country": "UA",
-        "precision": "місто"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-8452dd10d7ea",
-      "text": "Google запустила Gemini Titanium для кіберзахисту і розслідування кібератак Google представила Gemini Titanium, спеціалізовану модель штучного інтелекту для кіберзахисту. Під час випробувань вона виявила 140 раніше невідомих вразливостей у коді Chromium. Про це повідомила компанія Google в офіційному блозі. Зростання кількості кібератак із застосуванням штучного інтелекту змушує організації перегл",
-      "url": "https://zn.ua/ukr/TECHNOLOGIES/google-zapustila-gemini-titanium-dlja-kiberzakhistu-i-rozsliduvannja-kiberatak.html",
-      "platform": "mastodon",
-      "author": "zn_ua@rss.anyfeed.cc",
-      "published": "2026-12-16T23:52:00.000Z",
       "date": "2026-12-17",
       "geocode": null,
       "confidence": "неперевірений сигнал"
@@ -289,40 +373,6 @@
         "place": "Україна",
         "country": "UA",
         "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-0406ac052015",
-      "text": "Вибух на заводі Prva Iskra у Сербії стався&nbsp;за два дні до запланованого експорту 16 тонн вибухових речовин чеському виробнику зброї, який постачає її Україні, повідомляє The Times з посиланням на внутрішній документ. Попри те, що в документі не вказано кінцевий пункт призначення, вантаж планували вивезти за межі країни транспортним підрозділом STV Group — чеського конгломерату, який виробляє т",
-      "url": "https://tg.anyfeed.cc/post/suspilnenews-81171",
-      "platform": "mastodon",
-      "author": "suspilnenews@tg.anyfeed.cc",
-      "published": "2026-12-16T23:43:32.000Z",
-      "date": "2026-12-17",
-      "geocode": {
-        "lat": 49.16,
-        "lon": 31.253,
-        "place": "Україна",
-        "country": "UA",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-ba8896900ed4",
-      "text": "🔴 Drone Attack | 8/10 🇺🇦 🇷🇺 Russian Drones Targeting Odesa Region (Buyalyk, Raukhivka) Russian unmanned aerial vehicles (UAVs) detected heading toward Buyalyk and Raukhivka settlements in Odesa Region. Active air threat. # OSINT # NewsGroup # Ukraine # AirAlert # Drone # Odesa",
-      "url": "https://social.vir.group/@analytics/117798589574043959",
-      "platform": "mastodon",
-      "author": "analytics@social.vir.group",
-      "published": "2026-12-16T23:30:30.000Z",
-      "date": "2026-12-17",
-      "geocode": {
-        "lat": 46.4825,
-        "lon": 30.7233,
-        "place": "Одеса",
-        "country": "UA",
-        "precision": "місто"
       },
       "confidence": "неперевірений сигнал"
     },
@@ -751,7 +801,7 @@
     },
     {
       "id": "s-14755fb5464b",
-      "text": "🔁 Forwarded from Ігор Лосик І ще один 🤨️ #Protest #Belarus #News",
+      "text": "І ще один 🤨️ #Protest #Belarus #News",
       "url": "https://uk.tg.anyfeed.cc/post/worldprotest-68909",
       "platform": "mastodon",
       "author": "worldprotest@uk.tg.anyfeed.cc",
@@ -768,7 +818,7 @@
     },
     {
       "id": "s-80019760599d",
-      "text": "🔁 Forwarded from Игорь Лосик И ещё один 🤨️ #Protest #Belarus #News",
+      "text": "И ещё один 🤨️ #Protest #Belarus #News",
       "url": "https://tg.anyfeed.cc/post/worldprotest-68909",
       "platform": "mastodon",
       "author": "worldprotest@tg.anyfeed.cc",
@@ -785,7 +835,7 @@
     },
     {
       "id": "s-de6629ba04cd",
-      "text": "🔁 Forwarded from Ігор Лосик Тим часом, літак радіоелектронної розвідки Королівських ВПС Великобританії облітає Калінінград 😉️ #Protest #Belarus #News",
+      "text": "Тим часом, літак радіоелектронної розвідки Королівських ВПС Великобританії облітає Калінінград 😉️ #Protest #Belarus #News",
       "url": "https://uk.tg.anyfeed.cc/post/worldprotest-68908",
       "platform": "mastodon",
       "author": "worldprotest@uk.tg.anyfeed.cc",
@@ -802,7 +852,7 @@
     },
     {
       "id": "s-be437410b1fc",
-      "text": "🔁 Forwarded from Игорь Лосик Тем временем самолёт радиоэлектронной разведки Королевских ВВС Великобритании облетает Калининград 😉️ #Protest #Belarus #News",
+      "text": "Тем временем самолёт радиоэлектронной разведки Королевских ВВС Великобритании облетает Калининград 😉️ #Protest #Belarus #News",
       "url": "https://tg.anyfeed.cc/post/worldprotest-68908",
       "platform": "mastodon",
       "author": "worldprotest@tg.anyfeed.cc",
@@ -904,7 +954,7 @@
     },
     {
       "id": "s-c56acfe43745",
-      "text": "🔁 Forwarded from Ігор Лосик Цікаво як прапори розташували #Protest #Belarus #News",
+      "text": "Цікаво як прапори розташували #Protest #Belarus #News",
       "url": "https://uk.tg.anyfeed.cc/post/worldprotest-68906",
       "platform": "mastodon",
       "author": "worldprotest@uk.tg.anyfeed.cc",
@@ -921,7 +971,7 @@
     },
     {
       "id": "s-4c1e69f5ba10",
-      "text": "🔁 Forwarded from Игорь Лосик Интересно как флаги расположили #Protest #Belarus #News",
+      "text": "Интересно как флаги расположили #Protest #Belarus #News",
       "url": "https://tg.anyfeed.cc/post/worldprotest-68906",
       "platform": "mastodon",
       "author": "worldprotest@tg.anyfeed.cc",
@@ -1004,7 +1054,7 @@
     },
     {
       "id": "s-85d57c906972",
-      "text": "🔁 Forwarded from Ігор Лосик Джона Коула на борту делегації не виявилося, держ. ЗМІ поспішили про нього написати, але потім підчистили посади. Натомість зараз над Білоруссю з Росії летить якийсь VIP бізнес-джет (Gulfstream IV) без даних #Protest #Belarus #News",
+      "text": "Джона Коула на борту делегації не виявилося, держ. ЗМІ поспішили про нього написати, але потім підчистили посади. Натомість зараз над Білоруссю з Росії летить якийсь VIP бізнес-джет (Gulfstream IV) без даних #Protest #Belarus #News",
       "url": "https://uk.tg.anyfeed.cc/post/worldprotest-68905",
       "platform": "mastodon",
       "author": "worldprotest@uk.tg.anyfeed.cc",
@@ -1021,7 +1071,7 @@
     },
     {
       "id": "s-72ea0235efdc",
-      "text": "🔁 Forwarded from Игорь Лосик Джона Коула на борту делегации не оказалось, гос. СМИ поспешили про него написать, но потом подчистили посты. Зато сейчас над Беларусью из России летит какой-то VIP бизнес-джет (Gulfstream IV) без данных #Protest #Belarus #News",
+      "text": "Джона Коула на борту делегации не оказалось, гос. СМИ поспешили про него написать, но потом подчистили посты. Зато сейчас над Беларусью из России летит какой-то VIP бизнес-джет (Gulfstream IV) без данных #Protest #Belarus #News",
       "url": "https://tg.anyfeed.cc/post/worldprotest-68905",
       "platform": "mastodon",
       "author": "worldprotest@tg.anyfeed.cc",
@@ -1038,7 +1088,7 @@
     },
     {
       "id": "s-e323ff554617",
-      "text": "🔁 Forwarded from Ігор Лосик Цей загадковий літак перелетів Білорусь і вже над територією Польщі #Protest #Belarus #News",
+      "text": "Цей загадковий літак перелетів Білорусь і вже над територією Польщі #Protest #Belarus #News",
       "url": "https://uk.tg.anyfeed.cc/post/worldprotest-68904",
       "platform": "mastodon",
       "author": "worldprotest@uk.tg.anyfeed.cc",
@@ -1055,7 +1105,7 @@
     },
     {
       "id": "s-6818bc4364c7",
-      "text": "🔁 Forwarded from Игорь Лосик Этот загадочный самолёт перелетел Беларусь и уже над территорией Польши #Protest #Belarus #News",
+      "text": "Этот загадочный самолёт перелетел Беларусь и уже над территорией Польши #Protest #Belarus #News",
       "url": "https://tg.anyfeed.cc/post/worldprotest-68904",
       "platform": "mastodon",
       "author": "worldprotest@tg.anyfeed.cc",
@@ -1187,45 +1237,6 @@
       "platform": "mastodon",
       "author": "MarieClaudeS@mastodon.top",
       "published": "2026-12-16T04:44:50.000Z",
-      "date": "2026-12-16",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-c3a7612cd74b",
-      "text": "》》》》 Wohnraum MISERE ⛑️ Der Trend vom Rosetten-LOCH-Besitz hin zum Rosetten-LOCH-Vertreter❗️ Als ik im # GenZ Alter war, hatte ich auch kein Eigentum, aber dafür war ich jung. 🥦 feat. 🎄 # Alternative & # dieAnstalt # gutenmorgen # europa # trend # mode # cannabis # therapie # pov # eu # blog # gesellschaft # transparenz # antifa # minimalismus # winter # wetter # kaffee # jerusalem # psychologie",
-      "url": "https://wehavecookies.social/@dyskalkulie/117794120140986277",
-      "platform": "mastodon",
-      "author": "dyskalkulie@wehavecookies.social",
-      "published": "2026-12-16T04:33:52.000Z",
-      "date": "2026-12-16",
-      "geocode": {
-        "lat": 31.7683,
-        "lon": 35.2137,
-        "place": "Єрусалим",
-        "country": "IL",
-        "precision": "місто"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-8ad819189fed",
-      "text": "There are 692 days until the next theoretical Presidential Election and 766 days until the next optional Inauguration Day. Presidency/Regime progress: █████▒▒▒▒▒ 50% Until Next Inauguration : ████▒▒▒▒▒▒ 47% #protest Trump Action Tracker | Keeping...",
-      "url": "https://bsky.brid.gy/r/https://bsky.app/profile/did:plc:r73kjlwfdyge5x2laitip3pc/post/3n4qy3oay3623",
-      "platform": "mastodon",
-      "author": "uspol.skyfleet.blue@bsky.brid.gy",
-      "published": "2026-12-16T03:03:00.990Z",
-      "date": "2026-12-16",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-89a2127806b2",
-      "text": "Protesters Celebrate Half-Birthday for Trump's Covered Tarp at Kennedy Center 📰 Original title: Glee as protesters throw half-birthday party for Trump's 'weird' tarp: 'Just give it back' 🤖 IA: It's not clickbait ✅ 👥 Users: It's not clickbait ✅ 👇👇👇 https:// en.killbait.com/protesters-cel ebrate-half-birthday-for-trump-s-covered-tarp-at-kennedy-center.html?utm_source=mastodon_social&utm_medium",
-      "url": "https://mastodon.social/@killbait/117793705493067080",
-      "platform": "mastodon",
-      "author": "killbait",
-      "published": "2026-12-16T02:48:25.009Z",
       "date": "2026-12-16",
       "geocode": null,
       "confidence": "неперевірений сигнал"
