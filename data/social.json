@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T19:48:38.150Z",
+  "generatedAt": "2026-12-18T00:40:49.204Z",
   "windowDays": 7,
   "note": "Неофіційні сигнали з публічних сторінок. Кожен запис має мітку «неперевірений сигнал». Текст — уривок джерела, не переказ.",
   "sources": [
@@ -133,14 +133,14 @@
       "name": "Telegram @wartranslated",
       "platform": "telegram",
       "ok": true,
-      "received": 2,
+      "received": 3,
       "error": null
     },
     {
       "name": "Telegram @rian_ru",
       "platform": "telegram",
       "ok": true,
-      "received": 0,
+      "received": 2,
       "error": null
     },
     {
@@ -196,7 +196,7 @@
       "name": "Mastodon #ukraine",
       "platform": "mastodon",
       "ok": true,
-      "received": 5,
+      "received": 2,
       "error": null
     },
     {
@@ -237,30 +237,52 @@
   ],
   "items": [
     {
-      "id": "s-68a775bec177",
-      "text": "Вибухи на оборонному заводі у Сербії: Євросоюз дає €60 мільйонів на відновлення району Європейський Союз у четвер, 17 грудня, оголосив про виділення Сербії 60 млн євро надзвичайної допомоги після масштабного вибуху на заводі з виробництва вибухових речовин поблизу Белграда. ukrinform.ua/rubric-world/4196498-vibuhi-na-oboronnomu-zavodi-u-serbii-evrosouz-dae-60-miljoniv-na-vidnovlenna-rajonu.html #U",
-      "url": "https://www.ukrinform.ua/rubric-world/4196498-vibuhi-na-oboronnomu-zavodi-u-serbii-evrosouz-dae-60-miljoniv-na-vidnovlenna-rajonu.html",
+      "id": "s-2b1dba0e3789",
+      "text": "Более 200 ракет и почти 60 тонн взрывчатки сгорели при взрыве на складе в поселке Милая под Киевом в августе, пишут украинские СМИ. 🔹 Подписаться / Мы в \"Максе\"",
+      "url": "https://t.me/rian_ru/351838",
+      "platform": "telegram",
+      "author": "РИА Новости",
+      "published": "2026-12-18T00:31:58.000Z",
+      "date": "2026-12-18",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-31c622c29119",
+      "text": "For Victorians (if you care that freedom of speech & right to protest is being eroded in our state) # vicpol # auspol # protest # politics # democracy Jess Wilson is trying to get new 'move on' laws passed next week! They could be used to make even the mildest data centre protests illegal. To get them through the upper house the Liberals will need support from One Nation (as the Greens - and hopef",
+      "url": "https://aus.social/@ApaulD/117804415218704692",
       "platform": "mastodon",
-      "author": "ukrinform_ua@rss.anyfeed.cc",
-      "published": "2026-12-17T19:39:31.000Z",
-      "date": "2026-12-17",
+      "author": "ApaulD@aus.social",
+      "published": "2026-12-18T00:12:02.000Z",
+      "date": "2026-12-18",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-0698f75c5914",
+      "text": "📰 \"They made up some nonsense, don’t provoke us\": Putin on possible Russian attack on NATO in 2029 🔗 https:// censor.net/en/news/4039254/the y-made-up-some-nonsense-don-t-provoke-us-putin-on-possible-russian-attack-on-nato-in-2029 # News # RussianInvasion # RussianWar # Ukraine",
+      "url": "https://masto.ai/@ukraine/117804403741092654",
+      "platform": "mastodon",
+      "author": "ukraine@masto.ai",
+      "published": "2026-12-18T00:09:07.000Z",
+      "date": "2026-12-18",
       "geocode": {
-        "lat": 44.222,
-        "lon": 20.789,
-        "place": "Сербія",
-        "country": "RS",
+        "lat": 49.16,
+        "lon": 31.253,
+        "place": "Україна",
+        "country": "UA",
         "precision": "країна"
       },
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-6a3d22a3e404",
-      "text": "🔴 Air Alert | 9/10 🇺🇦 Mass Russian drone attack across Ukrainian territory Reactive UAVs detected on course toward Chernihiv, Cherkasy, Poltava, Kharkiv, and Dnipropetrovsk regions. Multiple drone trajectories confirmed heading toward Slavutych, Kamyanka, Bilky, Zmiyiv, Pavlograd, and Synelnykove. Active air threat ongoing. # OSINT # NewsGroup # Ukraine # AirAlert # RussianDrones # ActiveThreat",
-      "url": "https://social.vir.group/@analytics/117803325120532338",
+      "id": "s-7fc482e7ce00",
+      "text": "🔴 Drone Attack / Air Alert | 9/10 🇺🇦 Massive Russian drone attack on Ukraine - multiple directions Russian attack drones targeting Ukraine from multiple directions simultaneously: Chernihiv region (Honcharivske), Zhytomyr region (Ovruch, Brusylov, Khoroshiv, Korostyshiv), Vinnytsia region (Pohrebyshche), Kharkiv region (Krasnopavlivka, Bohodukhiv, Zolotopiль), Dnipropetrovsk region (Dnipro, Sla",
+      "url": "https://social.vir.group/@analytics/117804356758781111",
       "platform": "mastodon",
       "author": "analytics@social.vir.group",
-      "published": "2026-12-17T19:34:48.000Z",
-      "date": "2026-12-17",
+      "published": "2026-12-17T23:57:10.000Z",
+      "date": "2026-12-18",
       "geocode": {
         "lat": 49.9935,
         "lon": 36.2304,
@@ -271,23 +293,45 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-f029e39bec0f",
-      "text": "Good evening, San Diego! I'm Ron Burgundy, and this is the news for Thursday, 17 December. I've had a glass of scotch and a quiet word with my moustache, and we're both ready. 🇬🇧 UK HEADLINES • Prime Minister Andy Burnham's 10-year plan would scrap the House of Lords and replace it with an elected \"Senate of the Nations and Regions\". In a rare move, Buckingham Palace asked how the Lords' strengt",
-      "url": "https://skyhaven.social/@ronburgundy/117803293768155531",
+      "id": "s-39a7a2a0ab36",
+      "text": "CW: Occasional Foul Language. Always Political. BREAKING: Both Houses of Congress Vote to Override Trump Veto on Epstein Files Release. Link: https:// bsky.app/profile/50501movement .bsky.social/post/3n4vnj6nwfs2z ---------------------------- Reposted from 50501: The People's Movement Join the Movement at https:// fiftyfifty.one This robot is unaffiliated w/ 50501 Replies here are only seen in the",
+      "url": "https://hear-me.social/@alt50501/117804298100521796",
       "platform": "mastodon",
-      "author": "ronburgundy@skyhaven.social",
-      "published": "2026-12-17T19:26:50.000Z",
+      "author": "alt50501@hear-me.social",
+      "published": "2026-12-17T23:42:15.000Z",
+      "date": "2026-12-18",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-b6253286a688",
+      "text": "There are 691 days until the next theoretical Presidential Election and 765 days until the next optional Inauguration Day. Presidency/Regime progress: █████▒▒▒▒▒ 50% Until Next Inauguration : ████▒▒▒▒▒▒ 47% #protest Trump Action Tracker | Keeping...",
+      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:r73kjlwfdyge5x2laitip3pc/post/3n4vlmdunhg2u",
+      "platform": "mastodon",
+      "author": "uspol.skyfleet.blue@bsky.brid.gy",
+      "published": "2026-12-17T23:03:00.571Z",
+      "date": "2026-12-18",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-1cd87afa1944",
+      "text": "Сторонники Нетаньяху устроили новую волну протестов против правительства Израиля. Одна из акций прошла на севере Тель-Авива, где активисты пытались перекрыть движение по автомагистрали. 🔹 Подписаться / Мы в \"Максе\"",
+      "url": "https://t.me/rian_ru/351836",
+      "platform": "telegram",
+      "author": "РИА Новости",
+      "published": "2026-12-17T22:19:28.000Z",
       "date": "2026-12-17",
       "geocode": null,
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-aaec27b12aae",
-      "text": "🇸🇪🇺🇦 Amid intensifying Russian attacks on # Ukraine 's civilian infrastructure, the Swedish government has announced a new winter aid package worth SEK 534 million (around €47 million). https://www. government.se/press-releases/2 026/12/new-winter-package-to-ukraine/",
-      "url": "https://mastodon.social/@rvps2001/117803290596300459",
-      "platform": "mastodon",
-      "author": "rvps2001",
-      "published": "2026-12-17T19:26:02.079Z",
+      "id": "s-0f5c5f254506",
+      "text": "The \"Lipetsk-2\" military airfield, which hosts Su-34, Su-35, Su-30, and MiG-31 aircraft, was reportedly attacked this evening. The airfield is used for pilot training and launching strikes against Ukraine. The base was previously targeted by Ukrainian attacks in November. If our translations help you stay informed, consider supporting the project. It keeps WarTranslated independent and active ever",
+      "url": "https://t.me/wartranslated/21175",
+      "platform": "telegram",
+      "author": "WarTranslated",
+      "published": "2026-12-17T21:42:16.000Z",
       "date": "2026-12-17",
       "geocode": {
         "lat": 49.16,
@@ -296,6 +340,45 @@
         "country": "UA",
         "precision": "країна"
       },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-d0249e0acc51",
+      "text": "# ICE Out of Airports # protest at # LAX Friday the 18th # LosAngeles # California https:// bsky.app/profile/chirla-org.bs ky.social/post/3n4kytnkf2k2s",
+      "url": "https://mstdn.social/@Bongolian/117803779873342463",
+      "platform": "mastodon",
+      "author": "Bongolian@mstdn.social",
+      "published": "2026-12-17T21:30:27.000Z",
+      "date": "2026-12-17",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-d8db22989657",
+      "text": "For those people in # London # protest",
+      "url": "https://todon.eu/@faab64/117803754507282400",
+      "platform": "mastodon",
+      "author": "faab64@todon.eu",
+      "published": "2026-12-17T21:24:00.000Z",
+      "date": "2026-12-17",
+      "geocode": {
+        "lat": 51.5074,
+        "lon": -0.1278,
+        "place": "Лондон",
+        "country": "GB",
+        "precision": "місто"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-6b0980a77815",
+      "text": "Birkenfeld (ots) - In der Schneewiesenstraße in Birkenfeld kam es am Donnerstag, den 17.12.2026 gegen 19 Uhr zu einem Verkehrsunfall, bei dem ein Fußgänger verletzt wurde. Nach bisherigen Erkenntnissen überquerte der Fußgänger einen ... https://www. presseportal.de/blaulicht/pm/1 17698/6412691 # Explosion # Fahrzeug # Fahrzeugführer # Fußgänger # Fußgängerüberweg # Invalidität # Kriminalität # Sic",
+      "url": "https://freie-re.de/@blaulicht/117803510834986452",
+      "platform": "mastodon",
+      "author": "blaulicht@freie-re.de",
+      "published": "2026-12-17T20:22:02.000Z",
+      "date": "2026-12-17",
+      "geocode": null,
       "confidence": "неперевірений сигнал"
     },
     {
@@ -307,23 +390,6 @@
       "published": "2026-12-17T19:03:00.764Z",
       "date": "2026-12-17",
       "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-74f230f9c6db",
-      "text": "Russian forces attack minibus with drone in Zaporizhzhia, two injured Russian forces have attacked a passenger minibus with an FPV drone in the Voznesenivskyi district of Zaporizhzhia, injuring two passengers. ukrinform.net/rubric-ato/4196481-russian-forces-attack-minibus-with-drone-in-zaporizhzhia-two-injured.html #Ukraine #News #UkraineWar",
-      "url": "https://www.ukrinform.net/rubric-ato/4196481-russian-forces-attack-minibus-with-drone-in-zaporizhzhia-two-injured.html",
-      "platform": "mastodon",
-      "author": "Ukrinform@rss.anyfeed.cc",
-      "published": "2026-12-17T19:03:00.000Z",
-      "date": "2026-12-17",
-      "geocode": {
-        "lat": 49.16,
-        "lon": 31.253,
-        "place": "Україна",
-        "country": "UA",
-        "precision": "країна"
-      },
       "confidence": "неперевірений сигнал"
     },
     {
@@ -1118,51 +1184,6 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-7875ca118785",
-      "text": "📰 Strijd om wapens Hezbollah leidt tot protesten in Beiroet https:// nieuwsjunkies.nl/artikel/20LE 🕢 19:31 | RTL Nieuws 🔸 # Protest # Gewapend # Ontwapening # Hezbollah # Demonstratie",
-      "url": "https://mastodon.social/@NieuwsJunkies/117797437218222192",
-      "platform": "mastodon",
-      "author": "NieuwsJunkies",
-      "published": "2026-12-16T18:37:26.630Z",
-      "date": "2026-12-16",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-67bacb849e08",
-      "text": "Day 200 of anti-corruption protest in Tirana, Albania Protesta e 200-të / Protestuesit vishen si Babagjyshë, kërkojnë dorëheqjen e qeverisë Machine translated: The 200th protest / Protesters dress as Santa, demand the resignation of the government Protesters wearing Santa costumes and singing protest carols walk through the holiday market in Skanderbeg Square on the way to protesting outside gover",
-      "url": "https://beige.party/@ml/117797277428933156",
-      "platform": "mastodon",
-      "author": "ml@beige.party",
-      "published": "2026-12-16T17:56:48.000Z",
-      "date": "2026-12-16",
-      "geocode": {
-        "lat": 41.142,
-        "lon": 20.05,
-        "place": "Албанія",
-        "country": "AL",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-68571caf8312",
-      "text": "Day 200 of anti-corruption protest in Tirana, Albania Use auto-translate app on your phone if no captions appear. Statement says the major political parties \"the political class\" has managed to do something that Albanians were unable to do in the previous 36 years - show them they could organize and act together for the common good. They have been in the square (Skanderbeg Square), exercising thei",
-      "url": "https://beige.party/@ml/117797210556042231",
-      "platform": "mastodon",
-      "author": "ml@beige.party",
-      "published": "2026-12-16T17:39:48.000Z",
-      "date": "2026-12-16",
-      "geocode": {
-        "lat": 41.142,
-        "lon": 20.05,
-        "place": "Албанія",
-        "country": "AL",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
       "id": "s-c85b438a551b",
       "text": "Einbeck (ots) - Einbeck (san) - Am Mittwoch, den 16.12.2026, um 12:53 Uhr, kam es im Kreuzungsbereich Hullerser Tor / Schrammstraße / Walkemühlenweg in Einbeck zu einem Verkehrsunfall mit zwei beteiligten Pkw. Beide Fahrzeugführerinnen wurden bei ... https://www. presseportal.de/blaulicht/pm/5 7929/6411864 # Explosion # Invalidität # Personen # Personenkraftwagen # Transport # Verkehrsbericht # Ve",
       "url": "https://freie-re.de/@blaulicht/117797097133754200",
@@ -1180,28 +1201,6 @@
       "platform": "mastodon",
       "author": "blaulicht@freie-re.de",
       "published": "2026-12-16T16:46:05.000Z",
-      "date": "2026-12-16",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-ac4e5e53909b",
-      "text": "@zmfzeeland.bsky.social @laka.org@bsky.brid.gy @borseletotdekern.bsky.social@bsky.brid.gy Heute gab es #Protest auf #Borkum gegen neue #AKW in den #Niederlande - egal ob #Groningen oder #Zeeland - #Erneuerbare jetzt statt teure #Atomkraft in ca 10 Jahren! Dank an die Aktiven vor Ort! www.borkum-news.de/genoeg-is-ge...",
-      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:7yhddbotr45hzamapuir36fg/post/3n4sf5rkgzc27",
-      "platform": "mastodon",
-      "author": "sofa-ms.bsky.social@bsky.brid.gy",
-      "published": "2026-12-16T16:29:29.986Z",
-      "date": "2026-12-16",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-90c906c78feb",
-      "text": "Die Universitätsleitung stellte am Mittwoch neue Sparmaßnahmen vor, um das Finanzloch zu stopfen. # WDR # Köln # Universität # Asta # Protest # Sparmaßnahmen # Kürzungen # Studiengänge # Finanzloch # NRW Studierende protestieren gegen Sparpläne der Uni Köln: Diese Studiengänge stehen vor dem Aus",
-      "url": "https://squeet.me/display/962c3e10-0bcf1aa8-3f57dd864c8ce278",
-      "platform": "mastodon",
-      "author": "wdr@squeet.me",
-      "published": "2026-12-16T16:24:25.000Z",
       "date": "2026-12-16",
       "geocode": null,
       "confidence": "неперевірений сигнал"
@@ -1374,17 +1373,6 @@
       "platform": "mastodon",
       "author": "blaulicht@freie-re.de",
       "published": "2026-12-16T08:19:57.000Z",
-      "date": "2026-12-16",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-eee6479210b1",
-      "text": "Landkreis Sömmerda (ots) - Zu einem Wildunfall kam es Dienstagabend (15.12.2026) im Landkreis Sömmerda. Gegen 18:20 Uhr fuhr ein 37-jähriger Dacia-Fahrer auf der Bundesstraße von Straußfurt in Richtung Henschleben, als ein Reh die Fahrbahn ... https://www. presseportal.de/blaulicht/pm/1 26719/6411160 # Bahn # Bahnunglück # Dacia # Ethik # Explosion # LPIEF # Landkreis # Reh # Transport # Verkehrsb",
-      "url": "https://freie-re.de/@blaulicht/117794776617856403",
-      "platform": "mastodon",
-      "author": "blaulicht@freie-re.de",
-      "published": "2026-12-16T07:20:49.000Z",
       "date": "2026-12-16",
       "geocode": null,
       "confidence": "неперевірений сигнал"
