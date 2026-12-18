@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T17:46:41.498Z",
+  "generatedAt": "2026-12-18T22:03:31.630Z",
   "windowDays": 7,
   "note": "Неофіційні сигнали з публічних сторінок. Кожен запис має мітку «неперевірений сигнал». Текст — уривок джерела, не переказ.",
   "sources": [
@@ -7,7 +7,7 @@
       "name": "Telegram @suspilnenews",
       "platform": "telegram",
       "ok": true,
-      "received": 4,
+      "received": 5,
       "error": null
     },
     {
@@ -119,21 +119,21 @@
       "name": "Telegram @meduzalive",
       "platform": "telegram",
       "ok": true,
-      "received": 1,
+      "received": 2,
       "error": null
     },
     {
       "name": "Telegram @radiosvoboda",
       "platform": "telegram",
       "ok": true,
-      "received": 0,
+      "received": 1,
       "error": null
     },
     {
       "name": "Telegram @wartranslated",
       "platform": "telegram",
       "ok": true,
-      "received": 4,
+      "received": 7,
       "error": null
     },
     {
@@ -196,7 +196,7 @@
       "name": "Mastodon #ukraine",
       "platform": "mastodon",
       "ok": true,
-      "received": 4,
+      "received": 8,
       "error": null
     },
     {
@@ -237,6 +237,359 @@
   ],
   "items": [
     {
+      "id": "s-bb73ffaffeb7",
+      "text": "KYIV INDEPENDENT: Suspect arrested for Odesa car bomb attack that injured 1, with 'easy money' the motive https:// kyivindependent.com/suspect-ar rested-for-odesa-car-bomb-attack-that-injured-1-with-easy-money-the-motive/ Financially incentivizing young or vulnerable people to carry out terrorist attacks has increasingly become part of Russia's playbook as its efforts to advance on the battlefield",
+      "url": "https://mstdn.social/@ukrdef/117809565854551512",
+      "platform": "mastodon",
+      "author": "ukrdef@mstdn.social",
+      "published": "2026-12-18T22:01:54.000Z",
+      "date": "2026-12-18",
+      "geocode": {
+        "lat": 46.4825,
+        "lon": 30.7233,
+        "place": "Одеса",
+        "country": "UA",
+        "precision": "місто"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-55f5893d80ff",
+      "text": "У Парижі заборонили проводити ходу проти зростання вартості життя Адміністративний суд Парижа підтвердив заборону на проведення 19 грудня демонстрації за традиційним маршрутом від площі Республіки до площі Нації. У Франції цього дня відбудеться нова загальнонаціональна акція протесту проти дорожнечі, для забезпечення порядку залучать 70 тисяч поліцейських і жандармів. ukrinform.ua/rubric-world/419",
+      "url": "https://www.ukrinform.ua/rubric-world/4196889-u-parizi-zaboronili-provoditi-hodu-proti-zrostanna-vartosti-zitta.html",
+      "platform": "mastodon",
+      "author": "ukrinform_ua@rss.anyfeed.cc",
+      "published": "2026-12-18T21:55:00.000Z",
+      "date": "2026-12-18",
+      "geocode": {
+        "lat": 48.8566,
+        "lon": 2.3522,
+        "place": "Париж",
+        "country": "FR",
+        "precision": "місто"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-5ef4d208f863",
+      "text": "# Explosionen an der # KrimBrücke : # Ukraine greift # Putins Prestigeprojekt mit # Neptun Raketen an https://www. msn.com/de-de/nachrichten/othe r/explosionen-an-der-krim-br%C3%BCcke-ukraine-greift-putins-prestigeprojekt-mit-neptun-raketen-an/ar-AA2jRqHl?ocid=socialshare",
+      "url": "https://mastodon.social/@wernerkeil/117809522587318523",
+      "platform": "mastodon",
+      "author": "wernerkeil",
+      "published": "2026-12-18T21:50:54.745Z",
+      "date": "2026-12-18",
+      "geocode": {
+        "lat": 49.16,
+        "lon": 31.253,
+        "place": "Україна",
+        "country": "UA",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-90b42b98e58c",
+      "text": "🔴 Drone Attack | 10/10 🇺🇦 Massive drone strike on Dnipro - explosions confirmed Explosions confirmed in Dnipro (Ukraine). Two reactive UAVs en route to Dnipropetrovsk region. Active air alert ongoing. # OSINT # NewsGroup # Ukraine # AirAlert # DroneStrike # Dnipro",
+      "url": "https://social.vir.group/@analytics/117809507134738974",
+      "platform": "mastodon",
+      "author": "analytics@social.vir.group",
+      "published": "2026-12-18T21:46:58.000Z",
+      "date": "2026-12-18",
+      "geocode": {
+        "lat": 48.4647,
+        "lon": 35.0462,
+        "place": "Дніпро",
+        "country": "UA",
+        "precision": "місто"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-983e7a49c195",
+      "text": "У Росії повідомляють про атаку на Ільський НПЗ в Краснодарському краї Увечері 18 грудня Telegram-канали повідомили про атаку безпілотників на Ільський НПЗ в Краснодарському краї РФ. Джерело: Медуза , Exilenova +, Supernova+ Деталі: Мешканці Краснодара повідомили про вибухи. За даними українських моніторингових Telegram-каналів Exilenova+ та Supernova+, під атаку потрапив Ільський нафтопереробний з",
+      "url": "https://www.pravda.com.ua/news/2026/12/18/8068453/",
+      "platform": "mastodon",
+      "author": "ukrpravda@rss.anyfeed.cc",
+      "published": "2026-12-18T21:28:00.000Z",
+      "date": "2026-12-18",
+      "geocode": {
+        "lat": 61.699,
+        "lon": 99.728,
+        "place": "Росія",
+        "country": "RU",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-67dc501d45c4",
+      "text": "‼️Explosions near Kaniv and power outages in the city are reported during a Russian ballistic missile attack on Cherkasy Oblast. One impact is reported near the Kaniv hydroelectric plant, but it’s unclear whether the plant was hit. # Ukraine",
+      "url": "https://mstdn.social/@noelreports/117809431031642021",
+      "platform": "mastodon",
+      "author": "noelreports@mstdn.social",
+      "published": "2026-12-18T21:27:37.000Z",
+      "date": "2026-12-18",
+      "geocode": {
+        "lat": 49.16,
+        "lon": 31.253,
+        "place": "Україна",
+        "country": "UA",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-fea2f174e7b1",
+      "text": "📚 📖 «Війна Росії проти України тепер стала війною проти Європи». Світові медіа про російсько-українську війну 18 грудня 🖌Володимир Путін розуміє, що перемога Росії у війні проти України залежить не лише від ситуації на полі бою, а й від того, чи вдасться Москві зруйнувати єдність Європи. Тому Європа фактично вже стала окремим напрямком російської війни, пише у своїй колонці оглядач Bloomberg Ге",
+      "url": "https://tg.anyfeed.cc/post/babel-93960",
+      "platform": "mastodon",
+      "author": "babel@tg.anyfeed.cc",
+      "published": "2026-12-18T21:23:01.000Z",
+      "date": "2026-12-18",
+      "geocode": {
+        "lat": 55.7558,
+        "lon": 37.6173,
+        "place": "Москва",
+        "country": "RU",
+        "precision": "місто"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-89cd7d76aea1",
+      "text": "Dozens of Haredim are demonstrating on Bar-Ilan Street in Jerusalem, causing extensive damage to light rail stations. The protesters managed to flip over a private car that was parked there. STILL NOT MUCH REPORTING IN WESTERN MEDIA. SPECIALLY THE HORRIBLE RACIST ATTACKS. # Israel # Protest # Racism # Election # JewishKKK",
+      "url": "https://todon.eu/@faab64/117809375196992880",
+      "platform": "mastodon",
+      "author": "faab64@todon.eu",
+      "published": "2026-12-18T21:13:25.000Z",
+      "date": "2026-12-18",
+      "geocode": {
+        "lat": 31.7683,
+        "lon": 35.2137,
+        "place": "Єрусалим",
+        "country": "IL",
+        "precision": "місто"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-8a5b59bb7a7f",
+      "text": "🟡 Explosion Report | 6/10 🇮🇷 Initial reports of explosion in Jask, Iran Initial reports indicate an explosion in Jask, Iran. Details are being clarified. Cause and scale unknown. # OSINT # NewsGroup # Iran # Explosion # Unconfirmed",
+      "url": "https://social.vir.group/@analytics/117809334811444184",
+      "platform": "mastodon",
+      "author": "analytics@social.vir.group",
+      "published": "2026-12-18T21:03:09.000Z",
+      "date": "2026-12-18",
+      "geocode": {
+        "lat": 32.58,
+        "lon": 54.273,
+        "place": "Іран",
+        "country": "IR",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-b60e2eb39158",
+      "text": "Russian strike on Zhytomyr residential buildings injures four, including child Russian forces attacked residential buildings in Zhytomyr, injuring four people, including a child. ukrinform.net/rubric-ato/4196882-russian-strike-on-zhytomyr-residential-buildings-injures-four-including-child.html #Ukraine #News #UkraineWar",
+      "url": "https://www.ukrinform.net/rubric-ato/4196882-russian-strike-on-zhytomyr-residential-buildings-injures-four-including-child.html",
+      "platform": "mastodon",
+      "author": "Ukrinform@rss.anyfeed.cc",
+      "published": "2026-12-18T21:02:00.000Z",
+      "date": "2026-12-18",
+      "geocode": {
+        "lat": 49.16,
+        "lon": 31.253,
+        "place": "Україна",
+        "country": "UA",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-aba9c3ee6aac",
+      "text": "Protester Interrupts Heritage Foundation Event Honoring Project 2025 Architect 📰 Original title: Chaos as protester ambushes Project 2025 architect at his own tribute 🤖 IA: It's not clickbait ✅ 👥 Users: It's not clickbait ✅ 👇👇👇 https:// en.killbait.com/protester-inte rrupts-heritage-foundation-event-honoring-project-2025-architect.html?utm_source=mastodon_social&utm_medium=social&utm_campaig",
+      "url": "https://mastodon.social/@killbait/117809312120870099",
+      "platform": "mastodon",
+      "author": "killbait",
+      "published": "2026-12-18T20:57:23.252Z",
+      "date": "2026-12-18",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-e2b4cb1277de",
+      "text": "# uk # israel # palestine : # gaza / # genocide / # protest / # civilsociety / # repression / # humanrights / # government / # democracy / # ngo / # hrw „Government Should Rethink Broad Protest Restrictions“ https://www. hrw.org/news/2026/12/17/uk-act ivists-set-to-appeal-peaceful-protest-convictions",
+      "url": "https://mastodon.social/@Gerd_Brodowski/117809285294200229",
+      "platform": "mastodon",
+      "author": "Gerd_Brodowski",
+      "published": "2026-12-18T20:50:33.924Z",
+      "date": "2026-12-18",
+      "geocode": {
+        "lat": 31.5017,
+        "lon": 34.4668,
+        "place": "Газа",
+        "country": "PS",
+        "precision": "місто"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-c6f5205877e4",
+      "text": "Украинские беспилотники атаковали Краснодарский край. Телеграм-каналы сообщают о пожаре на Ильском НПЗ Украинские дроны вечером 18 декабря атаковали Краснодарский край. Жители Краснодара сообщили о взрывах, пишет местное издание 93.ru . По данным украинских мониторинговых телеграм-каналов Exilenova+ и Supernova+, под атаку попал Ильский нефтеперерабатывающий завод. Каналы публикуют видео пожара, к",
+      "url": "https://t.me/meduzalive/152168",
+      "platform": "telegram",
+      "author": "Медуза — LIVE",
+      "published": "2026-12-18T20:49:30.000Z",
+      "date": "2026-12-18",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-576114ce5c57",
+      "text": "Серія вибухів у Миколаєві, повідомляють наші кореспонденти.",
+      "url": "https://t.me/suspilnenews/81250",
+      "platform": "telegram",
+      "author": "СУСПІЛЬНЕ НОВИНИ",
+      "published": "2026-12-18T20:24:41.000Z",
+      "date": "2026-12-18",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-a7267431fc19",
+      "text": "CW: Occasional Foul Language. Always Political. Breaking: Stephen Miller, agent Jonathan Ross, and other top Trump officials sued for violating the KKK ACT in death of Renée Nicole Good. Link: https:// bsky.app/profile/50501movement .bsky.social/post/3n4xsarepl22i ---------------------------- Reposted from 50501: The People's Movement Join the Movement at https:// fiftyfifty.one This robot is unaf",
+      "url": "https://hear-me.social/@alt50501/117809129632810864",
+      "platform": "mastodon",
+      "author": "alt50501@hear-me.social",
+      "published": "2026-12-18T20:10:58.000Z",
+      "date": "2026-12-18",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-e03b938ae23c",
+      "text": "На Вінниччині було чутно звук вибуху, повідомляють кореспонденти Суспільного.",
+      "url": "https://t.me/suspilnenews/81249",
+      "platform": "telegram",
+      "author": "СУСПІЛЬНЕ НОВИНИ",
+      "published": "2026-12-18T19:57:52.000Z",
+      "date": "2026-12-18",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-17b206d4b59a",
+      "text": "More video of the attack on the Ilsky oil refinery right now.",
+      "url": "https://t.me/wartranslated/21212",
+      "platform": "telegram",
+      "author": "WarTranslated",
+      "published": "2026-12-18T19:56:18.000Z",
+      "date": "2026-12-18",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-a6f795276624",
+      "text": "Ukraine has just attacked the Ilsky oil refinery.",
+      "url": "https://t.me/wartranslated/21211",
+      "platform": "telegram",
+      "author": "WarTranslated",
+      "published": "2026-12-18T19:36:23.000Z",
+      "date": "2026-12-18",
+      "geocode": {
+        "lat": 49.16,
+        "lon": 31.253,
+        "place": "Україна",
+        "country": "UA",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-38c5008a5f50",
+      "text": "Ilsky/Afipsky is under attack right now, according to Exile+.",
+      "url": "https://t.me/wartranslated/21210",
+      "platform": "telegram",
+      "author": "WarTranslated",
+      "published": "2026-12-18T19:23:30.000Z",
+      "date": "2026-12-18",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-84d348fa63a5",
+      "text": "Es läuft so mies für uns Armutsbetroffene, jeden Tag ein bisschen mehr, und nach dem Willen der Bundesregierung soll es noch mieser werden. Meinst du nicht, es wäre doch mal an der Zeit, die Klappe aufzumachen und sich zu solidarisieren? Morgen, 14:00h, Breslauer Platz, Köln @ koelngruppe # armut # protest # köln",
+      "url": "https://social.cologne/@why_not/117808876213164454",
+      "platform": "mastodon",
+      "author": "why_not@social.cologne",
+      "published": "2026-12-18T19:06:31.000Z",
+      "date": "2026-12-18",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-63c62955c067",
+      "text": "Day 202 of anti-corruption protest in Tirana, Albania 🇦🇱 🦩 Dita 202 e protestës qytetare në Tiranë Machine translated: Day 202 of the citizen protest in Tirana # FlamingoRevolution # Albania # Balkans # Corruption # Europe # Protest https://www. youtube.com/watch?v=sn0yWiXubQI",
+      "url": "https://beige.party/@ml/117808867848561920",
+      "platform": "mastodon",
+      "author": "ml@beige.party",
+      "published": "2026-12-18T19:04:24.000Z",
+      "date": "2026-12-18",
+      "geocode": {
+        "lat": 41.142,
+        "lon": 20.05,
+        "place": "Албанія",
+        "country": "AL",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-940f5d1d72cc",
+      "text": "There are 690 days until the next theoretical Presidential Election and 764 days until the next optional Inauguration Day. Presidency/Regime progress: █████▒▒▒▒▒ 50% Until Next Inauguration : ████▒▒▒▒▒▒ 47% #protest Trump Action Tracker | Keeping...",
+      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:r73kjlwfdyge5x2laitip3pc/post/3n4xoo4kjfo2k",
+      "platform": "mastodon",
+      "author": "uspol.skyfleet.blue@bsky.brid.gy",
+      "published": "2026-12-18T19:03:00.708Z",
+      "date": "2026-12-18",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-94a7771c5462",
+      "text": "The missile and drone attack on Crimea continues. Missiles and drones are also striking the Krasnodar region and Rostov-on-Don.",
+      "url": "https://t.me/wartranslated/21208",
+      "platform": "telegram",
+      "author": "WarTranslated",
+      "published": "2026-12-18T18:58:05.000Z",
+      "date": "2026-12-18",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-2a89a2ed50f1",
+      "text": "🇷🇸 Число погибших при взрыве на заводе взрывчатых веществ в посёлке Барич в Сербии возросло до 16 Об этом сообщило сербское МВД. Один погибший был пожарным, остальные – гражданские лица. 48 человек были спасены из-под завалов. Всего же число пострадавших составляет около 1800 человек, в основном это жители Барича, в котором, по свидетельствам очевидцев, после взрыва почти не осталось целых домов",
+      "url": "https://t.me/radiosvoboda/108454",
+      "platform": "telegram",
+      "author": "Radio Svoboda",
+      "published": "2026-12-18T18:20:02.000Z",
+      "date": "2026-12-18",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-d61113666ebb",
+      "text": "https://www. youtube.com/shorts/HA0VvWjFflM # AI # LLM # DataCenters # Activism # Protest # Congress",
+      "url": "https://mastodon.social/@donhawkins/117808692703789399",
+      "platform": "mastodon",
+      "author": "donhawkins",
+      "published": "2026-12-18T18:19:51.702Z",
+      "date": "2026-12-18",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
       "id": "s-cd29889ae1ce",
       "text": "Animation of the air situation during the overnight attack on the Crimean Bridge. At least five drones hit, one of them a jet drone. Russian monitoring resources report more hits, without independent confirmation. The attack lasted about five hours, with no missile strike reported afterward.",
       "url": "https://t.me/wartranslated/21206",
@@ -245,23 +598,6 @@
       "published": "2026-12-18T17:44:55.000Z",
       "date": "2026-12-18",
       "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-67c0ffdc2c02",
-      "text": "KYIV INDEPENDENT: Russian attack on Zaporizhzhia kills ballerina Nataliia Korobochka https:// kyivindependent.com/ballerina- nataliia-korobochka-killed-in-russian-attack-on-zaporizhzhia/ \"We remember Natalia as a calm, sincere and kind-hearted person. A talented artist who loved her profession and dedicated 20 years of her life to it,\" the House of the Actor said in its statement. # Ukraine",
-      "url": "https://mstdn.social/@ukrdef/117808537700199085",
-      "platform": "mastodon",
-      "author": "ukrdef@mstdn.social",
-      "published": "2026-12-18T17:40:26.000Z",
-      "date": "2026-12-18",
-      "geocode": {
-        "lat": 50.4501,
-        "lon": 30.5234,
-        "place": "Київ",
-        "country": "UA",
-        "precision": "місто"
-      },
       "confidence": "неперевірений сигнал"
     },
     {
@@ -323,57 +659,6 @@
         "place": "Литва",
         "country": "LT",
         "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-ff43a45e392a",
-      "text": "📰 Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia 🔗 https://www. theguardian.com/world/2026/dec /18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia # News # RussianInvasion # RussianWar # Ukraine",
-      "url": "https://masto.ai/@ukraine/117808489597045989",
-      "platform": "mastodon",
-      "author": "ukraine@masto.ai",
-      "published": "2026-12-18T17:28:12.000Z",
-      "date": "2026-12-18",
-      "geocode": {
-        "lat": 49.16,
-        "lon": 31.253,
-        "place": "Україна",
-        "country": "UA",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-0e6839df23b8",
-      "text": "https:// youtu.be/AYPGyubGDmI ⚡️🇺🇸The Realty of Russia's Illegal Genocidal Invasion of Ukraine | Adam Kinzinger & Shaun Pinner Interview (Adam Kinzinger Media VIDEO) # Ukraine # Press # Kyiv # Odesa # Lviv # Kharkiv # Vote2028 # Democrats # Kherson # Berlin # Brussels # USA # America # France # Germany # UK # US # PACE # CoE # Paris # London # Media # News # Headlines # NATO # MAGASupportsRussia",
-      "url": "https://mastodon.online/@SocraticEthics/117808485321320863",
-      "platform": "mastodon",
-      "author": "SocraticEthics@mastodon.online",
-      "published": "2026-12-18T17:27:07.000Z",
-      "date": "2026-12-18",
-      "geocode": {
-        "lat": 50.8503,
-        "lon": 4.3517,
-        "place": "Брюссель",
-        "country": "BE",
-        "precision": "місто"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-32b5a29661e9",
-      "text": "СБУ та Нацполіція затримали 17-річного підлітка, якого підозрюють у підриві автівки в Одесі 16 грудня. Слідство зʼясувало, що хлопець шукав легкого заробітку в телеграмі. Там із ним звʼязався анонімний замовник і запропонував гроші за підрив автівки. Хлопець приховано приєднав саморобну вибухівку до авто та дистанційно активував її, коли водій виїжджав з паркінгу. Від вибуху 50-річний чоловік діст",
-      "url": "https://tg.anyfeed.cc/post/babel-93945",
-      "platform": "mastodon",
-      "author": "babel@tg.anyfeed.cc",
-      "published": "2026-12-18T17:20:41.000Z",
-      "date": "2026-12-18",
-      "geocode": {
-        "lat": 46.4825,
-        "lon": 30.7233,
-        "place": "Одеса",
-        "country": "UA",
-        "precision": "місто"
       },
       "confidence": "неперевірений сигнал"
     },
@@ -467,17 +752,6 @@
       "platform": "telegram",
       "author": "BBC News Russian",
       "published": "2026-12-18T14:44:01.000Z",
-      "date": "2026-12-18",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-2772fc5cb6e9",
-      "text": "Ukrainian President Volodymyr Zelensky says the ceasefire will take effect in three stages, starting on December 24, December 31 and January 6. The military will discuss the details, and Zelensky says there is every chance it will work. He also says he and Drapatyi reconfirmed the list of occupied settlements from which civilians are planned to be evacuated, following the example of Oleshky. In Kh",
-      "url": "https://t.me/wartranslated/21193",
-      "platform": "telegram",
-      "author": "WarTranslated",
-      "published": "2026-12-18T14:33:54.000Z",
       "date": "2026-12-18",
       "geocode": null,
       "confidence": "неперевірений сигнал"
@@ -655,17 +929,6 @@
       "platform": "mastodon",
       "author": "blaulicht@freie-re.de",
       "published": "2026-12-18T08:15:13.000Z",
-      "date": "2026-12-18",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-71f09bc7dc04",
-      "text": "У Миколаєві пролунав вибух, повідомляють кореспонденти Суспільного.",
-      "url": "https://t.me/suspilnenews/81225",
-      "platform": "telegram",
-      "author": "СУСПІЛЬНЕ НОВИНИ",
-      "published": "2026-12-18T07:55:31.000Z",
       "date": "2026-12-18",
       "geocode": null,
       "confidence": "неперевірений сигнал"
@@ -1133,62 +1396,6 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-b37d139ab8bf",
-      "text": "Лукашенко розповів, як його молодший син Микола під час візиту до В'єтнаму у «літак президентський завантажив боєприпаси», щоб «відстріляти». «Я не встиг там по ВПК із В'єтнамом поговорити. Він (Микола) вже зібрав наради з військово-промислового комплексу. Микола сказав, що нам потрібні боєприпаси. У літак президентський завантажив боєприпаси. Запитав його: \"Куди ти везеш?\" Микола відповів: \"Це на",
-      "url": "https://uk.tg.anyfeed.cc/post/worldprotest-68913",
-      "platform": "mastodon",
-      "author": "worldprotest@uk.tg.anyfeed.cc",
-      "published": "2026-12-17T10:20:20.000Z",
-      "date": "2026-12-17",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-4f58ea9442e1",
-      "text": "Лукашенко рассказал, как его младший сын Николай во&nbsp;время визита во&nbsp;Вьетнам в&nbsp;«самолет президентский загрузил боеприпасы», чтобы «отстрелять». «Я&nbsp;не&nbsp;успел там по&nbsp;ВПК с&nbsp;Вьетнамом поговорить. Он (Николай) уже собрал совещания по военно-промышленному комплексу. Николай сказал, что нам надо боеприпасы. В&nbsp;самолет президентский загрузил боеприпасы. Спросил его: „К",
-      "url": "https://tg.anyfeed.cc/post/worldprotest-68913",
-      "platform": "mastodon",
-      "author": "worldprotest@tg.anyfeed.cc",
-      "published": "2026-12-17T10:20:20.000Z",
-      "date": "2026-12-17",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-3b8ce218a873",
-      "text": "Порівняно з минулим роком, голова тремтить, звичайно, набагато сильніше #Protest #Білорусь #News",
-      "url": "https://uk.tg.anyfeed.cc/post/worldprotest-68912",
-      "platform": "mastodon",
-      "author": "worldprotest@uk.tg.anyfeed.cc",
-      "published": "2026-12-17T10:08:07.000Z",
-      "date": "2026-12-17",
-      "geocode": {
-        "lat": 53.531,
-        "lon": 28.033,
-        "place": "Білорусь",
-        "country": "BY",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-c0934e5432ec",
-      "text": "По сравнению с прошлым годом, голова трясётся конечно гораздо сильнее #Protest #Belarus #News",
-      "url": "https://tg.anyfeed.cc/post/worldprotest-68912",
-      "platform": "mastodon",
-      "author": "worldprotest@tg.anyfeed.cc",
-      "published": "2026-12-17T10:08:07.000Z",
-      "date": "2026-12-17",
-      "geocode": {
-        "lat": 53.531,
-        "lon": 28.033,
-        "place": "Білорусь",
-        "country": "BY",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
       "id": "s-8f3fa8e39ef8",
       "text": "Mayen (ots) - In der Zeit zwischen Sonntag, 13.12.2026 und Dienstag, 15.12.2026 ereignete sich in der Gartenstraße in Mayen ein Verkehrsunfall bei dem sich der Unfallverursacher unerlaubt von der Unfallstelle entfernte. Ein schwarzer Opel Adam, ... https://www. presseportal.de/blaulicht/pm/1 17711/6412184 # Explosion # Fahrzeug # Invalidität # Opel # Transport # Unfallstelle # Verkehrsbericht # Ve",
       "url": "https://freie-re.de/@blaulicht/117801085265200906",
@@ -1206,34 +1413,6 @@
       "platform": "mastodon",
       "author": "blaulicht@freie-re.de",
       "published": "2026-12-17T09:48:11.000Z",
-      "date": "2026-12-17",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-4a0de5deed00",
-      "text": "Лукашенко сьогодні ляпнув, що Захід вербує білорусів для \"походу на Мінськ\" і нової \"слов'янської різанини\" Але ми-то знаємо, що для безглуздої різанини білорусів вербує лише Путін. Щонайменше 4,7 тисячі громадян Білорусі завербувалися до російської армії для участі у війні проти України. Загинули щонайменше 730 білорусів, які воювали на боці Росії. Реальні втрати можуть перевищувати тисячу осіб. ",
-      "url": "https://uk.tg.anyfeed.cc/post/worldprotest-68911",
-      "platform": "mastodon",
-      "author": "worldprotest@uk.tg.anyfeed.cc",
-      "published": "2026-12-17T09:37:58.000Z",
-      "date": "2026-12-17",
-      "geocode": {
-        "lat": 53.9006,
-        "lon": 27.559,
-        "place": "Мінськ",
-        "country": "BY",
-        "precision": "місто"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-a1bfcc5958b2",
-      "text": "Лукашенко сегодня ляпнул, что Запад вербует беларусов для \"похода на Минск\" и новой \"славянской резни\" Но мы то знаем, что для бессмысленной резни беларусов вербует только Путин. По меньшей мере 4,7 тысячи граждан Беларуси завербовались в российскую армию для участия в войне против Украины. Не менее 730 белорусов, воевавших на стороне России, погибли. Реальные потери могут превышать тысячу человек",
-      "url": "https://tg.anyfeed.cc/post/worldprotest-68911",
-      "platform": "mastodon",
-      "author": "worldprotest@tg.anyfeed.cc",
-      "published": "2026-12-17T09:37:58.000Z",
       "date": "2026-12-17",
       "geocode": null,
       "confidence": "неперевірений сигнал"
@@ -1272,17 +1451,6 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-2c4e73559b15",
-      "text": "There are 691 days until the next theoretical Presidential Election and 765 days until the next optional Inauguration Day. Presidency/Regime progress: █████▒▒▒▒▒ 50% Until Next Inauguration : ████▒▒▒▒▒▒ 47% #protest Trump Action Tracker | Keeping...",
-      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:r73kjlwfdyge5x2laitip3pc/post/3n4tvxr7t472x",
-      "platform": "mastodon",
-      "author": "uspol.skyfleet.blue@bsky.brid.gy",
-      "published": "2026-12-17T07:03:01.608Z",
-      "date": "2026-12-17",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
       "id": "s-bf60406a7749",
       "text": "🟡 Industrial Incident | 6/10 🇺🇸 Powerful explosion at one of largest US petrochemical plants Powerful explosion reported at US petrochemical facility. Shelter-in-place order issued for surrounding areas, roads closed, ventilation systems shut down in schools. # OSINT # NewsGroup # USA # Industrial # Explosion",
       "url": "https://social.vir.group/@analytics/117800214955028761",
@@ -1314,17 +1482,6 @@
         "country": "US",
         "precision": "країна"
       },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-0077e82e3959",
-      "text": "There are 691 days until the next theoretical Presidential Election and 765 days until the next optional Inauguration Day. Presidency/Regime progress: █████▒▒▒▒▒ 50% Until Next Inauguration : ████▒▒▒▒▒▒ 47% #protest Trump Action Tracker | Keeping...",
-      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:r73kjlwfdyge5x2laitip3pc/post/3n4tikm3kvy2h",
-      "platform": "mastodon",
-      "author": "uspol.skyfleet.blue@bsky.brid.gy",
-      "published": "2026-12-17T03:03:01.372Z",
-      "date": "2026-12-17",
-      "geocode": null,
       "confidence": "неперевірений сигнал"
     },
     {
@@ -1400,17 +1557,6 @@
       "platform": "mastodon",
       "author": "blaulicht@freie-re.de",
       "published": "2026-12-16T17:10:57.000Z",
-      "date": "2026-12-16",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-3bb4c4ecd0de",
-      "text": "Einbeck (ots) - Einbeck (san) - Am Mittwoch, den 16.12.2026, um 12:53 Uhr, kam es im Kreuzungsbereich Hullerser Tor / Schrammstraße / Walkemühlenweg in Einbeck zu einem Verkehrsunfall mit zwei beteiligten Pkw. Beide Fahrzeugführerinnen wurden bei ... https://www. presseportal.de/blaulicht/pm/5 7929/6411864 # Explosion # Invalidität # Personen # Personenkraftwagen # Transport # Verkehrsbericht # Ve",
-      "url": "https://freie-re.de/@blaulicht/117796999367880528",
-      "platform": "mastodon",
-      "author": "blaulicht@freie-re.de",
-      "published": "2026-12-16T16:46:05.000Z",
       "date": "2026-12-16",
       "geocode": null,
       "confidence": "неперевірений сигнал"
