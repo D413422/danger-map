@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T09:42:22.612Z",
+  "generatedAt": "2026-12-18T17:46:41.498Z",
   "windowDays": 7,
   "note": "Неофіційні сигнали з публічних сторінок. Кожен запис має мітку «неперевірений сигнал». Текст — уривок джерела, не переказ.",
   "sources": [
@@ -7,7 +7,7 @@
       "name": "Telegram @suspilnenews",
       "platform": "telegram",
       "ok": true,
-      "received": 1,
+      "received": 4,
       "error": null
     },
     {
@@ -119,28 +119,28 @@
       "name": "Telegram @meduzalive",
       "platform": "telegram",
       "ok": true,
-      "received": 2,
+      "received": 1,
       "error": null
     },
     {
       "name": "Telegram @radiosvoboda",
       "platform": "telegram",
       "ok": true,
-      "received": 2,
+      "received": 0,
       "error": null
     },
     {
       "name": "Telegram @wartranslated",
       "platform": "telegram",
       "ok": true,
-      "received": 3,
+      "received": 4,
       "error": null
     },
     {
       "name": "Telegram @rian_ru",
       "platform": "telegram",
       "ok": true,
-      "received": 1,
+      "received": 0,
       "error": null
     },
     {
@@ -182,7 +182,7 @@
       "name": "Mastodon #explosion",
       "platform": "mastodon",
       "ok": true,
-      "received": 40,
+      "received": 39,
       "error": null
     },
     {
@@ -196,14 +196,14 @@
       "name": "Mastodon #ukraine",
       "platform": "mastodon",
       "ok": true,
-      "received": 2,
+      "received": 4,
       "error": null
     },
     {
       "name": "Mastodon #krakow",
       "platform": "mastodon",
       "ok": true,
-      "received": 1,
+      "received": 0,
       "error": null
     },
     {
@@ -237,29 +237,102 @@
   ],
   "items": [
     {
-      "id": "s-45ae229661c9",
-      "text": "У США російського хакера засудили до восьми років ув'язнення У США до ста місяців ув’язнення засудили російського хакера Артьома Рєвєнского за кібератаки на нафтогазову інфраструктуру в Сполучених Штатах, Україні, Латвії, Франції, Німеччині й інших європейських країнах, а також за шахрайство та крадіжку особистих даних. Про це&nbsp; повідомило Міністерство юстиції США. За першою кібератакою на бри",
-      "url": "https://zn.ua/ukr/usa/u-ssha-rosijskoho-khakera-zasudili-do-vosmi-rokiv-uvjaznennja.html",
+      "id": "s-cd29889ae1ce",
+      "text": "Animation of the air situation during the overnight attack on the Crimean Bridge. At least five drones hit, one of them a jet drone. Russian monitoring resources report more hits, without independent confirmation. The attack lasted about five hours, with no missile strike reported afterward.",
+      "url": "https://t.me/wartranslated/21206",
+      "platform": "telegram",
+      "author": "WarTranslated",
+      "published": "2026-12-18T17:44:55.000Z",
+      "date": "2026-12-18",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-67c0ffdc2c02",
+      "text": "KYIV INDEPENDENT: Russian attack on Zaporizhzhia kills ballerina Nataliia Korobochka https:// kyivindependent.com/ballerina- nataliia-korobochka-killed-in-russian-attack-on-zaporizhzhia/ \"We remember Natalia as a calm, sincere and kind-hearted person. A talented artist who loved her profession and dedicated 20 years of her life to it,\" the House of the Actor said in its statement. # Ukraine",
+      "url": "https://mstdn.social/@ukrdef/117808537700199085",
       "platform": "mastodon",
-      "author": "zn_ua@rss.anyfeed.cc",
-      "published": "2026-12-18T09:38:40.000Z",
+      "author": "ukrdef@mstdn.social",
+      "published": "2026-12-18T17:40:26.000Z",
       "date": "2026-12-18",
       "geocode": {
-        "lat": 51.088,
-        "lon": 10.372,
-        "place": "Німеччина",
-        "country": "DE",
+        "lat": 50.4501,
+        "lon": 30.5234,
+        "place": "Київ",
+        "country": "UA",
+        "precision": "місто"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-5a0ffe322675",
+      "text": "У Києві затримали 17-річного жителя Одещини, якого підозрюють у причетності до підриву автомобіля BMW в Одесі 16 грудня. Внаслідок вибуху травмувався 50-річний водій. За даними слідства, хлопець заклав під машину вибухівку та дистанційно привів її в дію. Суд обрав йому запобіжний захід — тримання під вартою.",
+      "url": "https://t.me/suspilnenews/81244",
+      "platform": "telegram",
+      "author": "СУСПІЛЬНЕ НОВИНИ",
+      "published": "2026-12-18T17:38:40.000Z",
+      "date": "2026-12-18",
+      "geocode": {
+        "lat": 50.4501,
+        "lon": 30.5234,
+        "place": "Київ",
+        "country": "UA",
+        "precision": "місто"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-99fca0044949",
+      "text": "В Грузии ужесточили закон о бездомных животных. Теперь жители страны опасаются, что уличных собак начнут массово усыплять — и прячут их от отлова В Грузии ужесточили законодательство, которое регулирует обращение с бездомными животными. Поправки приняли в ускоренном режиме на фоне протестов. Среди изменений, которые беспокоят жителей страны, — расширение оснований для эвтаназии. В последние дни по",
+      "url": "https://t.me/meduzalive/152162",
+      "platform": "telegram",
+      "author": "Медуза — LIVE",
+      "published": "2026-12-18T17:33:53.000Z",
+      "date": "2026-12-18",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-d5ad5f3766f0",
+      "text": "France to Deploy 70,000 Police Officers Amid Fears of Violent Protests https://www. telesurenglish.net/france-to-d eploy-70000-police-officers-amid-fears-of-violent-protests/",
+      "url": "https://www.telesurenglish.net/france-to-deploy-70000-police-officers-amid-fears-of-violent-protests/",
+      "platform": "mastodon",
+      "author": "telesurenglish.net@web.brid.gy",
+      "published": "2026-12-18T17:30:44.000Z",
+      "date": "2026-12-18",
+      "geocode": {
+        "lat": 46.62,
+        "lon": 2.453,
+        "place": "Франція",
+        "country": "FR",
         "precision": "країна"
       },
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-234356102010",
-      "text": "🔴 Air Alert | 9/10 🇺🇦 Air alert: UAVs detected over Zhytomyr, Cherkasy, Zaporizhzhia regions Russian UAVs detected over Malynivka (Zhytomyr region), Korsun-Shevchenkivskyi (Cherkasy region), and Zaporizhzhia. Active air threat. # OSINT # NewsGroup # AirAlert # Ukraine # Drones # RussianAttack",
-      "url": "https://social.vir.group/@analytics/117806579232136588",
+      "id": "s-381edb835a56",
+      "text": "Russian Z-channels have started warming up the idea that now is the best time to attack NATO. Russians are being sold on a new war not only by officials but by war correspondents too. Fighterbomber, with half a million subscribers, suggests picking NATO's weakest country and attacking it, or better yet three at once, meaning Latvia, Lithuania and Estonia. His text says European aid to Ukraine woul",
+      "url": "https://t.me/wartranslated/21203",
+      "platform": "telegram",
+      "author": "WarTranslated",
+      "published": "2026-12-18T17:28:51.000Z",
+      "date": "2026-12-18",
+      "geocode": {
+        "lat": 55.326,
+        "lon": 23.892,
+        "place": "Литва",
+        "country": "LT",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-ff43a45e392a",
+      "text": "📰 Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia 🔗 https://www. theguardian.com/world/2026/dec /18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia # News # RussianInvasion # RussianWar # Ukraine",
+      "url": "https://masto.ai/@ukraine/117808489597045989",
       "platform": "mastodon",
-      "author": "analytics@social.vir.group",
-      "published": "2026-12-18T09:22:22.000Z",
+      "author": "ukraine@masto.ai",
+      "published": "2026-12-18T17:28:12.000Z",
       "date": "2026-12-18",
       "geocode": {
         "lat": 49.16,
@@ -268,6 +341,267 @@
         "country": "UA",
         "precision": "країна"
       },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-0e6839df23b8",
+      "text": "https:// youtu.be/AYPGyubGDmI ⚡️🇺🇸The Realty of Russia's Illegal Genocidal Invasion of Ukraine | Adam Kinzinger & Shaun Pinner Interview (Adam Kinzinger Media VIDEO) # Ukraine # Press # Kyiv # Odesa # Lviv # Kharkiv # Vote2028 # Democrats # Kherson # Berlin # Brussels # USA # America # France # Germany # UK # US # PACE # CoE # Paris # London # Media # News # Headlines # NATO # MAGASupportsRussia",
+      "url": "https://mastodon.online/@SocraticEthics/117808485321320863",
+      "platform": "mastodon",
+      "author": "SocraticEthics@mastodon.online",
+      "published": "2026-12-18T17:27:07.000Z",
+      "date": "2026-12-18",
+      "geocode": {
+        "lat": 50.8503,
+        "lon": 4.3517,
+        "place": "Брюссель",
+        "country": "BE",
+        "precision": "місто"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-32b5a29661e9",
+      "text": "СБУ та Нацполіція затримали 17-річного підлітка, якого підозрюють у підриві автівки в Одесі 16 грудня. Слідство зʼясувало, що хлопець шукав легкого заробітку в телеграмі. Там із ним звʼязався анонімний замовник і запропонував гроші за підрив автівки. Хлопець приховано приєднав саморобну вибухівку до авто та дистанційно активував її, коли водій виїжджав з паркінгу. Від вибуху 50-річний чоловік діст",
+      "url": "https://tg.anyfeed.cc/post/babel-93945",
+      "platform": "mastodon",
+      "author": "babel@tg.anyfeed.cc",
+      "published": "2026-12-18T17:20:41.000Z",
+      "date": "2026-12-18",
+      "geocode": {
+        "lat": 46.4825,
+        "lon": 30.7233,
+        "place": "Одеса",
+        "country": "UA",
+        "precision": "місто"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-d4f26cc8c2ef",
+      "text": "Mönchengladbach (ots) - Am Freitag, 18. Dezember 2026, kam es gegen 14 Uhr im Kreuzungsbereich Fliethstraße/Rheydter Straße zu einem Verkehrsunfall, bei dem eine 20-jährige Radfahrerin tödlich verletzt wurde. Nach bisherigem Ermittlungsstand ... https://www. presseportal.de/blaulicht/pm/3 0127/6413392 # Explosion # Invalidität # MG # Personenkraftwagen # Radfahrerin # Radsport # Transport # Verkeh",
+      "url": "https://freie-re.de/@blaulicht/117808297038431389",
+      "platform": "mastodon",
+      "author": "blaulicht@freie-re.de",
+      "published": "2026-12-18T16:39:14.000Z",
+      "date": "2026-12-18",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-06d31b48354e",
+      "text": "Limburg (ots) - 1. Häuserbrand in Hadamar, Hadamar, Brückenvorstadt, Freitag, 18.12.2026, 10.40 Uhr (wo)Am Freitagmorgen kam es zu einem Wohngebäudebrand in Hadamar. Gegen 10.40 Uhr wurde die Polizei darüber in Kenntnis gesetzt, dass ein ... https://www. presseportal.de/blaulicht/pm/5 0153/6413383 # Brand # Brandbekämpfung # Explosion # Fahrzeug # Feuer # Feuerwehr # Lastkraftwagen # Personenkraft",
+      "url": "https://freie-re.de/@blaulicht/117808170447963866",
+      "platform": "mastodon",
+      "author": "blaulicht@freie-re.de",
+      "published": "2026-12-18T16:07:02.000Z",
+      "date": "2026-12-18",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-b7c5f25b7bcd",
+      "text": "Another massive missile and drone attack on occupied Crimea and southern Russia is under way right now.",
+      "url": "https://t.me/wartranslated/21199",
+      "platform": "telegram",
+      "author": "WarTranslated",
+      "published": "2026-12-18T16:06:20.000Z",
+      "date": "2026-12-18",
+      "geocode": {
+        "lat": 61.699,
+        "lon": 99.728,
+        "place": "Росія",
+        "country": "RU",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-f23079e4c90d",
+      "text": "October 2026 # CanaryUK Families Across # Europe Gather To # Protest # PoliceKillings https://www. thecanary.co/uk/2026/10/03/pol ice-killings-families/",
+      "url": "https://masto.ai/@MusiqueNow/117808099944012107",
+      "platform": "mastodon",
+      "author": "MusiqueNow@masto.ai",
+      "published": "2026-12-18T15:49:06.000Z",
+      "date": "2026-12-18",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-5fd56b869f58",
+      "text": "RE: https:// mastodon.social/@nicosemsrott/ 117807163580927993 Die besten Witze macht doch, und den trockendsten Humor hat doch immer noch @ nicosemsrott ,ich kringel mich wieder. Aber wenn wir genug gelacht haben, binden wir bei der nächsten # Demo und # Protest für den Effekt auch die # Gewerkschaften mit # Streik ein, nehmen Traktoren mit, und was so dazugehört, und fordern ganz konkret und kom",
+      "url": "https://nrw.social/@Hans_Kastell/117808038565217101",
+      "platform": "mastodon",
+      "author": "Hans_Kastell@nrw.social",
+      "published": "2026-12-18T15:33:30.000Z",
+      "date": "2026-12-18",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-c99b2235b55d",
+      "text": "There are 690 days until the next theoretical Presidential Election and 764 days until the next optional Inauguration Day. Presidency/Regime progress: █████▒▒▒▒▒ 50% Until Next Inauguration : ████▒▒▒▒▒▒ 47% #protest Trump Action Tracker | Keeping...",
+      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:r73kjlwfdyge5x2laitip3pc/post/3n4xbay6ots2w",
+      "platform": "mastodon",
+      "author": "uspol.skyfleet.blue@bsky.brid.gy",
+      "published": "2026-12-18T15:03:01.276Z",
+      "date": "2026-12-18",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-652e0ea5fd5e",
+      "text": "Today in Labor History December 18, 1830: The \"Swing Rioters\" went on trial on this date. The rioters were agricultural laborers who fought for a minimum wage during the early decades of the 19th century. During this time, England shifted from self-sufficient, open fields to farms rented by tenant farmers. Technology, including the increasing use of threshers, and a surplus of labor, drove down wa",
+      "url": "https://kolektiva.social/@MikeDunnAuthor/117807847330816000",
+      "platform": "mastodon",
+      "author": "MikeDunnAuthor@kolektiva.social",
+      "published": "2026-12-18T14:44:52.000Z",
+      "date": "2026-12-18",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-ff87ce736542",
+      "text": "📝 Такого количества кибератак еще никогда не было. Почему их стало так много? Кажется, на фоне беспрецедентного всплеска хакерских атак по всему миру ни одна сфера деятельности от них не защищена. Атакам подверглись важнейшие государственные ведомства, в том числе британское Министерство труда и пенсий (DWP). Пострадали также крупные бренды, туристические и транспортные компании, финансовые и мед",
+      "url": "https://t.me/bbcrussian/102616",
+      "platform": "telegram",
+      "author": "BBC News Russian",
+      "published": "2026-12-18T14:44:01.000Z",
+      "date": "2026-12-18",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-2772fc5cb6e9",
+      "text": "Ukrainian President Volodymyr Zelensky says the ceasefire will take effect in three stages, starting on December 24, December 31 and January 6. The military will discuss the details, and Zelensky says there is every chance it will work. He also says he and Drapatyi reconfirmed the list of occupied settlements from which civilians are planned to be evacuated, following the example of Oleshky. In Kh",
+      "url": "https://t.me/wartranslated/21193",
+      "platform": "telegram",
+      "author": "WarTranslated",
+      "published": "2026-12-18T14:33:54.000Z",
+      "date": "2026-12-18",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-88d4510d2f5f",
+      "text": "Menden (ots) - Am Donnerstag, zwischen 20:00 und 23:00 Uhr, beschädigte ein bislang unbekannter Tatverdächtiger bei einem Verkehrsunfall ein geparktes Auto an der Werler Straße. Jedoch entfernte sich der Unbekannte vom Unfallort ohne seiner ... https://www. presseportal.de/blaulicht/pm/6 5850/6413307 # Auto # Explosion # Fahrzeug # Peugeot # Sport # Tatverdächtiger # Transport # Unfallflucht # Ver",
+      "url": "https://freie-re.de/@blaulicht/117807714829792445",
+      "platform": "mastodon",
+      "author": "blaulicht@freie-re.de",
+      "published": "2026-12-18T14:11:10.000Z",
+      "date": "2026-12-18",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-9900c7e0514e",
+      "text": "Цього року Нацполіція двічі оголошувала підозру громадянину РФ Єгору Буркіну, якого називають ватажком «Хімпрому». Про це Суспільному розповів Ігор Будік, начальник управління розслідування злочинів Головного слідчого управління Нацполіції. У квітні Буркіну інкримінували вимагання, погрози насильством, організацію підпалів і пошкодження майна вибухами. У цій справі затримали ще трьох учасників угр",
+      "url": "https://t.me/suspilnenews/81238",
+      "platform": "telegram",
+      "author": "СУСПІЛЬНЕ НОВИНИ",
+      "published": "2026-12-18T13:53:58.000Z",
+      "date": "2026-12-18",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-168afe843805",
+      "text": "Willstätt / B28 (ots) - Zu einem Unfall mit mehreren Beteiligten kam es am Freitagmittag auf der B28, Höhe der Ausfahrt Odelshofen/Willstätt. Nach bisherigen Erkenntnissen kam es gegen 13 Uhr zur Kollision von vier Pkw auf der Fahrbahn in ... https://www. presseportal.de/blaulicht/pm/1 10975/6413278 # Explosion # Invalidität # Personenkraftwagen # Transport # Transportnotfall # Unfall # Verkehrsbe",
+      "url": "https://freie-re.de/@blaulicht/117807644129758573",
+      "platform": "mastodon",
+      "author": "blaulicht@freie-re.de",
+      "published": "2026-12-18T13:53:11.000Z",
+      "date": "2026-12-18",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-1c24a53c5083",
+      "text": "Вибухи в Києві, повідомляють наші кореспонденти. У столиці оголошена дронова небезпека.",
+      "url": "https://t.me/suspilnenews/81237",
+      "platform": "telegram",
+      "author": "СУСПІЛЬНЕ НОВИНИ",
+      "published": "2026-12-18T13:33:24.000Z",
+      "date": "2026-12-18",
+      "geocode": {
+        "lat": 50.4501,
+        "lon": 30.5234,
+        "place": "Київ",
+        "country": "UA",
+        "precision": "місто"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-0bf606bf9ad0",
+      "text": "Rastatt (ots) - Zu einem Verkehrsunfall kam es am Freitagmittag, als gegen 12:15 Uhr, an der Einmündung B36 / B3 ein Lkw mit einem Pkw kollidierte. Nach bisherigen Erkenntnissen wollte der Lkw-Fahrer von der B 36 in Richtung Autobahn fahren, als er ... https://www. presseportal.de/blaulicht/pm/1 10975/6413248 # B36 # Explosion # Invalidität # Lastkraftwagen # Personenkraftwagen # Transport # Unfal",
+      "url": "https://freie-re.de/@blaulicht/117807533704842878",
+      "platform": "mastodon",
+      "author": "blaulicht@freie-re.de",
+      "published": "2026-12-18T13:25:06.000Z",
+      "date": "2026-12-18",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-09a19d2153b4",
+      "text": "Meanwhile, the union moved to ballot members on a potential general strike , prompting First Vice Minister of Economy and Finance Kwon Dae-young to ... # bankofkorea # BankofKoreaAct # BankofKoreaheadquartersrelocation # BankofKoreaindependence # BOKemployeesprotest # centralbankoperationalindependence # centralbankrelocationfromSeoul # financialinstitutionsheadquartersinSeoul # FinancialSuperviso",
+      "url": "https://libranet.de/display/0b6b25a8-d2ce7151-05f20d882de995d6",
+      "platform": "mastodon",
+      "author": "strike@libranet.de",
+      "published": "2026-12-18T12:54:36.000Z",
+      "date": "2026-12-18",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-af77d86c31bd",
+      "text": "Goslar (ots) - Verkehrsunfallflucht: Nach bisherigen Erkenntnissen beschädigte ein bislang unbekannter Verkehrsteilnehmer in der Zaininger Straße (Höhe Hausnummer 5) in Seesen einen ordnungsgemäß abgestellten Pkw Audi Q6 in grau. Anschließend ... https://www. presseportal.de/blaulicht/pm/5 6518/6413202 # Audi # Explosion # Fahrzeugführer # Invalidität # Kriminalität # Parklücke # Personenkraftwage",
+      "url": "https://freie-re.de/@blaulicht/117807360838665219",
+      "platform": "mastodon",
+      "author": "blaulicht@freie-re.de",
+      "published": "2026-12-18T12:41:09.000Z",
+      "date": "2026-12-18",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-fcf07174e4df",
+      "text": "Wörth am Rhein (ots) - Am Mittwochnachmittag kam es zu einem Verkehrsunfall auf der Bundesstraße 10, im Wörther Trog, in Fahrtrichtung Karlsruhe. Gegen 14.00 Uhr befuhr ein Gefahrgut-LKW die Bundesstraße 10 aus Richtung Landau kommend auf der ... https://www. presseportal.de/blaulicht/pm/1 17686/6413112 # Explosion # Fahrtrichtung # Transport # Verkehrsbericht # Verkehrssicherungspflicht # Verkehr",
+      "url": "https://freie-re.de/@blaulicht/117807152616253014",
+      "platform": "mastodon",
+      "author": "blaulicht@freie-re.de",
+      "published": "2026-12-18T11:48:11.000Z",
+      "date": "2026-12-18",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-503b5f4c3de9",
+      "text": "Sube a 42 número de muertos por explosión en mina de carbón de India https://www. telesurtv.net/sube-42-numero-m uertos-explosion-mina-india/",
+      "url": "https://www.telesurtv.net/sube-42-numero-muertos-explosion-mina-india/",
+      "platform": "mastodon",
+      "author": "telesurtv.net@web.brid.gy",
+      "published": "2026-12-18T11:21:22.000Z",
+      "date": "2026-12-18",
+      "geocode": {
+        "lat": 22.909,
+        "lon": 79.585,
+        "place": "Індія",
+        "country": "IN",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-6ee0199c4ffa",
+      "text": "There are 690 days until the next theoretical Presidential Election and 764 days until the next optional Inauguration Day. Presidency/Regime progress: █████▒▒▒▒▒ 50% Until Next Inauguration : ████▒▒▒▒▒▒ 47% #protest Trump Action Tracker | Keeping...",
+      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:r73kjlwfdyge5x2laitip3pc/post/3n4wtttkb2b2p",
+      "platform": "mastodon",
+      "author": "uspol.skyfleet.blue@bsky.brid.gy",
+      "published": "2026-12-18T11:03:01.562Z",
+      "date": "2026-12-18",
+      "geocode": null,
       "confidence": "неперевірений сигнал"
     },
     {
@@ -326,40 +660,12 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-aa62fb821b72",
-      "text": "Суд в США приговорил гражданина России Артема Ревенского к 100 месяцам лишения свободы по делу о кибератаках на объекты нефтегазовой инфраструктуры в США, Украине, Латвии, Франции, Германии и других странах в 2025 году Его задержали в ноябре 2025 года, впоследствии он заключил сделку со следствием. Американский суд признал его виновным в сговоре с поддерживаемой российскими властями хакерской груп",
-      "url": "https://t.me/radiosvoboda/108415",
-      "platform": "telegram",
-      "author": "Radio Svoboda",
-      "published": "2026-12-18T07:55:58.000Z",
-      "date": "2026-12-18",
-      "geocode": {
-        "lat": 39.526,
-        "lon": -99.143,
-        "place": "США",
-        "country": "US",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
       "id": "s-71f09bc7dc04",
       "text": "У Миколаєві пролунав вибух, повідомляють кореспонденти Суспільного.",
       "url": "https://t.me/suspilnenews/81225",
       "platform": "telegram",
       "author": "СУСПІЛЬНЕ НОВИНИ",
       "published": "2026-12-18T07:55:31.000Z",
-      "date": "2026-12-18",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-e4eb72023612",
-      "text": "Crimea came under a missile and drone attack, with explosions reported near the Kerch Bridge this morning. The consequences are unclear. Russians write that commuter train traffic across the bridge has been suspended. Satellite images are awaited.",
-      "url": "https://t.me/wartranslated/21180",
-      "platform": "telegram",
-      "author": "WarTranslated",
-      "published": "2026-12-18T07:46:15.000Z",
       "date": "2026-12-18",
       "geocode": null,
       "confidence": "неперевірений сигнал"
@@ -382,45 +688,6 @@
       "platform": "mastodon",
       "author": "uspol.skyfleet.blue@bsky.brid.gy",
       "published": "2026-12-18T07:03:01.385Z",
-      "date": "2026-12-18",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-8c656e837c09",
-      "text": "Украина вновь атаковала Крымский мост О взрывах в районе моста, ударах по нему ракетами и попадании со ссылкой на подписчиков сообщал украинский телеграм-канал \"Крымский ветер\". Другой украинский канал Exilenova+ со ссылкой на местных жителей писал, что \"есть повреждения\", но арка над железнодорожной частью моста \"стоит\" . Советник назначенного Россией \"главы\" аннексированного Крыма Сергея Аксенов",
-      "url": "https://t.me/radiosvoboda/108411",
-      "platform": "telegram",
-      "author": "Radio Svoboda",
-      "published": "2026-12-18T06:53:38.000Z",
-      "date": "2026-12-18",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-010dfcac571e",
-      "text": "Суд в США приговорил российского хакера к восьми годам тюрьмы по делу о кибератаках на американские НПЗ Приговор вынесли 31-летнему россиянину Артему Ревенскому. По версии обвинения, он был участником хакерской группировкой «Сектор 16» (Sector16), которую спонсируют власти России, и&nbsp;помогал получать доступ к&nbsp;критически важным системам объектов нефтегазовой инфраструктуры в&nbsp;США, Укра",
-      "url": "https://t.me/meduzalive/152125",
-      "platform": "telegram",
-      "author": "Медуза — LIVE",
-      "published": "2026-12-18T05:39:56.000Z",
-      "date": "2026-12-18",
-      "geocode": {
-        "lat": 39.526,
-        "lon": -99.143,
-        "place": "США",
-        "country": "US",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-2bf5b901c443",
-      "text": "ВСУ снова атаковали Крымский мост. Движение электричек остановили Ночью в районе Крымского моста прозвучали взрывы. ВСУ могли атаковать единственную оставшуюся арку моста, утверждают подписчики телеграм-канала «Крымский ветер». На фоне предполагаемой атаки на мост было остановлено движение пригородных поездов между Керчью и Краснодарским краем. Попадания по Крымскому мосту пока не подтверждены. В ",
-      "url": "https://t.me/meduzalive/152124",
-      "platform": "telegram",
-      "author": "Медуза — LIVE",
-      "published": "2026-12-18T05:32:52.000Z",
       "date": "2026-12-18",
       "geocode": null,
       "confidence": "неперевірений сигнал"
@@ -465,34 +732,6 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-7c2d958d4198",
-      "text": "Россиянин получил в США более восьми лет тюрьмы по делу о кибератаках на нефтегазовую инфраструктуру и мошенничестве &nbsp; Минюст США сообщил, что гражданин России Артем Ревенский был приговорен судом в Калифорнии к 100 месяцам тюремного заключения по обвинению в сговоре с хакерской группой, спонсируемой российским правительством, с целью совершения кибератак на нефтегазовую инфраструктуру в США,",
-      "url": "https://t.me/bbcrussian/102601",
-      "platform": "telegram",
-      "author": "BBC News Russian",
-      "published": "2026-12-18T01:13:46.000Z",
-      "date": "2026-12-18",
-      "geocode": {
-        "lat": 39.526,
-        "lon": -99.143,
-        "place": "США",
-        "country": "US",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-2b1dba0e3789",
-      "text": "Более 200 ракет и почти 60 тонн взрывчатки сгорели при взрыве на складе в поселке Милая под Киевом в августе, пишут украинские СМИ. 🔹 Подписаться / Мы в \"Максе\"",
-      "url": "https://t.me/rian_ru/351838",
-      "platform": "telegram",
-      "author": "РИА Новости",
-      "published": "2026-12-18T00:31:58.000Z",
-      "date": "2026-12-18",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
       "id": "s-31c622c29119",
       "text": "For Victorians (if you care that freedom of speech & right to protest is being eroded in our state) # vicpol # auspol # protest # politics # democracy Jess Wilson is trying to get new 'move on' laws passed next week! They could be used to make even the mildest data centre protests illegal. To get them through the upper house the Liberals will need support from One Nation (as the Greens - and hopef",
       "url": "https://aus.social/@ApaulD/117804415218704692",
@@ -523,23 +762,6 @@
       "published": "2026-12-17T23:03:00.571Z",
       "date": "2026-12-18",
       "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-0f5c5f254506",
-      "text": "The \"Lipetsk-2\" military airfield, which hosts Su-34, Su-35, Su-30, and MiG-31 aircraft, was reportedly attacked this evening. The airfield is used for pilot training and launching strikes against Ukraine. The base was previously targeted by Ukrainian attacks in November. If our translations help you stay informed, consider supporting the project. It keeps WarTranslated independent and active ever",
-      "url": "https://t.me/wartranslated/21175",
-      "platform": "telegram",
-      "author": "WarTranslated",
-      "published": "2026-12-17T21:42:16.000Z",
-      "date": "2026-12-17",
-      "geocode": {
-        "lat": 49.16,
-        "lon": 31.253,
-        "place": "Україна",
-        "country": "UA",
-        "precision": "країна"
-      },
       "confidence": "неперевірений сигнал"
     },
     {
@@ -646,23 +868,6 @@
       "published": "2026-12-17T18:10:02.912Z",
       "date": "2026-12-17",
       "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-f461ba29df2a",
-      "text": "Putin got angry over accusations that Russia plans to attack NATO.",
-      "url": "https://t.me/wartranslated/21169",
-      "platform": "telegram",
-      "author": "WarTranslated",
-      "published": "2026-12-17T18:00:37.000Z",
-      "date": "2026-12-17",
-      "geocode": {
-        "lat": 61.699,
-        "lon": 99.728,
-        "place": "Росія",
-        "country": "RU",
-        "precision": "країна"
-      },
       "confidence": "неперевірений сигнал"
     },
     {
@@ -1123,95 +1328,6 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-3c17e8a435a1",
-      "text": "# Neue Schweig Nicht!.. Deine Zeit Wird Kommen!.. Ich Widerspreche! Nr 01 # Youtube Link https:// music.youtube.com/watch?v=JfFV gsIUPfg # shortsvideo # neuemusik # neu # music # protest # protestmusik Provided to YouTube by Ditto Music # SchweigNicht !.. Deine Zeit Wird Kommen!.. Ich Widerspreche! · Lied Schreibe & Musik von Ali OKUR MEDYA KONYA PR MUSIC",
-      "url": "https://mastodon.social/@aliokurmedyakonyaprmusic/117799226514640880",
-      "platform": "mastodon",
-      "author": "aliokurmedyakonyaprmusic",
-      "published": "2026-12-17T02:12:29.123Z",
-      "date": "2026-12-17",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-a676d04eb71c",
-      "text": "Schweig Nicht!.. Deine Zeit Wird Kommen!.. Ich Widerspreche! Nr 01 # short # shortsvideo # neuemusik # neu # music # protest # protestmusik Provided to YouTube by Ditto Music Schweig Nicht!.. Deine Zeit Wird Kommen!.. Ich Widerspreche! · Ali OKUR MEDYA KONYA PR MUSIC https://www. youtube.com/shorts/lA4AqMDy26c",
-      "url": "https://mastodon.social/@aliokurmedyakonyaprmusic/117799205580152124",
-      "platform": "mastodon",
-      "author": "aliokurmedyakonyaprmusic",
-      "published": "2026-12-17T02:07:09.687Z",
-      "date": "2026-12-17",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-d1ea992ee308",
-      "text": "# graffiti # activism # Protest # FuckColonisation # FuckIsrael # DeathToTheIDF # trans # queer",
-      "url": "https://aus.social/@aby/117798741727292349",
-      "platform": "mastodon",
-      "author": "aby@aus.social",
-      "published": "2026-12-17T00:09:11.000Z",
-      "date": "2026-12-17",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-cd2a662f65d8",
-      "text": "There are 692 days until the next theoretical Presidential Election and 766 days until the next optional Inauguration Day. Presidency/Regime progress: █████▒▒▒▒▒ 50% Until Next Inauguration : ████▒▒▒▒▒▒ 47% #protest Trump Action Tracker | Keeping...",
-      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:r73kjlwfdyge5x2laitip3pc/post/3n4t35gj45c25",
-      "platform": "mastodon",
-      "author": "uspol.skyfleet.blue@bsky.brid.gy",
-      "published": "2026-12-16T23:03:00.676Z",
-      "date": "2026-12-17",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-7dfe1137776c",
-      "text": "Machine translated: On the 200th day of the protest, the protesters gathered again in front of the Prime Minister's Office. Before the march towards her, dozens of citizens dressed as Santa gathered in Skënderbej square with banners demanding transparency and accountability. The resistance continues, while the protesters say that they will not stop until the resignation of the Rama government. Ori",
-      "url": "https://beige.party/@ml/117798184051918740",
-      "platform": "mastodon",
-      "author": "ml@beige.party",
-      "published": "2026-12-16T21:47:22.000Z",
-      "date": "2026-12-16",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-dbb2e2e796ae",
-      "text": "Press Release: Council of Europe tells Albania to stop construction in Vjosa–Narta https://www. birdlife.org/news/2026/12/16/p ress-release-council-of-europe-tells-albania-to-stop-construction-in-vjosa-narta/ \"The Bern Convention calls for an independent investigation in 2027. Meanwhile, more than seven months after the destruction at Zvërnec, the damage has not been repaired. Europe’s top wildlif",
-      "url": "https://beige.party/@ml/117798105854355704",
-      "platform": "mastodon",
-      "author": "ml@beige.party",
-      "published": "2026-12-16T21:27:29.000Z",
-      "date": "2026-12-16",
-      "geocode": {
-        "lat": 41.142,
-        "lon": 20.05,
-        "place": "Албанія",
-        "country": "AL",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-bee73a1f8edb",
-      "text": "Day 200 of anti-corruption protest in Tirana, Albania Edhe në temperatura të ulëta! Protestuesit ndalen tek Drejtoria e Policisë në Tiranë, më pas… Machine translated: Even at low temperatures! The protesters stop at the Police Directorate in Tirana, then... # FlamingoRevolution # Albania # Balkans # Corruption # Europe # Protest https://www. youtube.com/watch?v=eXKcF0PYT80",
-      "url": "https://beige.party/@ml/117798087627288073",
-      "platform": "mastodon",
-      "author": "ml@beige.party",
-      "published": "2026-12-16T21:22:51.000Z",
-      "date": "2026-12-16",
-      "geocode": {
-        "lat": 41.142,
-        "lon": 20.05,
-        "place": "Албанія",
-        "country": "AL",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
       "id": "s-faaea1ead4f2",
       "text": "Adenau (ots) - Am Mittwoch, den 16.12.2026 kam es gegen 19:11 Uhr in der Hauptstraße in Adenau kurz vor der Einmündung zur Schulstraße zu einem Verkehrsunfall im Begegnungsverkehr. Hierbei kollidierte ein bislang unbekannter PKW mit seinem linken ... https://www. presseportal.de/blaulicht/pm/1 17711/6411896 # Explosion # Transport # Unfallflucht # Verkehrsbericht # Verkehrsteilnehmer # Verkehrsunf",
       "url": "https://freie-re.de/@blaulicht/117797920642468323",
@@ -1297,140 +1413,6 @@
       "published": "2026-12-16T16:46:05.000Z",
       "date": "2026-12-16",
       "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-b0134ea12204",
-      "text": "Greifswald (ots) - Am heutigen Nachmittag (16.12.2026) kam es gegen 13:40 Uhr am Kreisverkehr bei der Schönwalder Landstraße zu einem schweren Verkehrsunfall zwischen einem Pkw und einem Radfahrer. Nach derzeitigem Kenntnisstand wurde der ... https://www. presseportal.de/blaulicht/pm/1 08747/6411777 # DEKRA # Explosion # Kreisverkehr # Personenkraftwagen # Radsport # Transport # Verkehrsbericht # ",
-      "url": "https://freie-re.de/@blaulicht/117796559989843482",
-      "platform": "mastodon",
-      "author": "blaulicht@freie-re.de",
-      "published": "2026-12-16T14:54:21.000Z",
-      "date": "2026-12-16",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-821566fa0cee",
-      "text": "Greifswald (ots) - Am heutigen Nachmittag (16.12.2026) kam es gegen 13:40 Uhr am Kreisverkehr bei der Schönwalder Landstraße zu einem schweren Verkehrsunfall zwischen einem Pkw und einem Radfahrer. Nach derzeitigem Kenntnisstand wurde der ... https://www. presseportal.de/blaulicht/pm/1 08747/6411777 # DEKRA # Explosion # Kreisverkehr # Personenkraftwagen # Radsport # Transport # Verkehrsbericht # ",
-      "url": "https://freie-re.de/@blaulicht/117796516938960333",
-      "platform": "mastodon",
-      "author": "blaulicht@freie-re.de",
-      "published": "2026-12-16T14:43:24.000Z",
-      "date": "2026-12-16",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-a3dc29630474",
-      "text": "La explosión # explosión en una # minería de carbón en # India dejó 18 muertos, entre los 50 # mineros atrapados. Las autoridades consideran que las probabilidades de supervivencia son mínimas, mientras se intensifican las labores de rescate. # desastre Más info: https:// news.sagarebel.com/numero-muer tos-explosion-mina-carbon-india/",
-      "url": "https://mastodon.social/@newsbotes/117796503950854773",
-      "platform": "mastodon",
-      "author": "newsbotes",
-      "published": "2026-12-16T14:40:06.091Z",
-      "date": "2026-12-16",
-      "geocode": {
-        "lat": 22.909,
-        "lon": 79.585,
-        "place": "Індія",
-        "country": "IN",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-f7b9fd7af1fb",
-      "text": "Beuren (ots) - Am Mittwoch, den 16. Dezember, ereignete sich auf der Landstraße 3080 ein Verkehrsunfall, bei dem eine Person verletzt wurde. Wie der Polizei bekannt wurde, übersah aus bislang ungeklärten Gründen der Fahrer eines Citroen ein vor ... https://www. presseportal.de/blaulicht/pm/1 26723/6411750 # Auffahrunfall # Bahn # Bahnunglück # Citroën # Explosion # Fahrzeugführer # Invalidität # P",
-      "url": "https://freie-re.de/@blaulicht/117796409676902814",
-      "platform": "mastodon",
-      "author": "blaulicht@freie-re.de",
-      "published": "2026-12-16T14:16:07.000Z",
-      "date": "2026-12-16",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-845d48ef6d15",
-      "text": "📰 Tragedia en India: Unas 55 personas están atrapadas hace más de 60 horas tras explosión en mina que dejó 18 muertos De acuerdo con especialistas, una acumulación de gas metano durante la extracción de carbón pudo haber desencadenado la det... 🔗 https://www. emol.com/noticias/Internaciona l/2026/12/16/1220111/india-explosion-mina-muertos-atrapados.html # minas # explosion # carbon # tragedia # ",
-      "url": "https://mastodon.cl/@emol/117795894012132958",
-      "platform": "mastodon",
-      "author": "emol@mastodon.cl",
-      "published": "2026-12-16T12:04:59.000Z",
-      "date": "2026-12-16",
-      "geocode": {
-        "lat": 22.909,
-        "lon": 79.585,
-        "place": "Індія",
-        "country": "IN",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-4535da74ce04",
-      "text": "💥 Autobombe in Odessa explodiert In der ukrainischen Hafenstadt Odessa ist auf der Ljustdorfer Straße ein BMW explodiert. Nach ersten Erkenntnissen wurde der Fahrer verletzt und wird medizinisch versorgt. Ermittler, Kriminaltechniker und Sprengstoffexperten sind vor Ort, die Umstände werden geklärt. # Odessa # Explosion # Ukraine # Polizei # Ermittlungen",
-      "url": "https://mastodon.social/@notexx/117795734761432408",
-      "platform": "mastodon",
-      "author": "notexx",
-      "published": "2026-12-16T11:24:29.206Z",
-      "date": "2026-12-16",
-      "geocode": {
-        "lat": 46.4825,
-        "lon": 30.7233,
-        "place": "Одеса",
-        "country": "UA",
-        "precision": "місто"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-15bd33035fc6",
-      "text": "Delmenhorst (ots) - Am Mittwoch, 15. Dezember 2026 gegen 06:35 Uhr, erlitten zwei Beteiligte eines Verkehrsunfalls auf der B212 in Stadtland leichte Verletzungen. Zum Unfallzeitpunkt befuhr ein 27-Jähriger aus Bremerhaven mit seinem Renault die ... https://www. presseportal.de/blaulicht/pm/6 8438/6411523 # B212 # Explosion # Formel1 # Invalidität # Mercedes # Motorsport # Renault # Transport # Ver",
-      "url": "https://freie-re.de/@blaulicht/117795700337549813",
-      "platform": "mastodon",
-      "author": "blaulicht@freie-re.de",
-      "published": "2026-12-16T11:15:43.000Z",
-      "date": "2026-12-16",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-72972d802c24",
-      "text": "Ulm (ots) - Der Unfall ereignete sich gegen 11.30 Uhr in der Schnaitheimer Straße. Eine 44-jährige VW-Fahrerin fuhr von der Wiederholdstraße nach links in die Schnaitheimer Straße ein, um in Richtung Schnaitheim weiterzufahren. Hierbei übersah ... https://www. presseportal.de/blaulicht/pm/1 10979/6411488 # Explosion # Fiat # HDH # Heidenheim # Invalidität # Transport # Unfall # Verkehrsbericht # V",
-      "url": "https://freie-re.de/@blaulicht/117795700064165578",
-      "platform": "mastodon",
-      "author": "blaulicht@freie-re.de",
-      "published": "2026-12-16T11:15:39.000Z",
-      "date": "2026-12-16",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-5ecd8cde8f0f",
-      "text": "Cloppenburg/Vechta (ots) - Friesoythe - Auffahrunfall an Ampelkreuzung / Verursacher flüchtet Am Dienstag, den 15.12.2026, hielt ein 48-jähriger PKW-Führer aus dem Saterland gegen 23:20 Uhr vor einer \"rot\" zeigenden Ampelanlage im Bereich der ... https://www. presseportal.de/blaulicht/pm/7 0090/6411483 # Ampel # Auffahrunfall # Bahn # Bahnunglück # Explosion # Polen # Transport # Verkehrsbericht #",
-      "url": "https://freie-re.de/@blaulicht/117795668507167398",
-      "platform": "mastodon",
-      "author": "blaulicht@freie-re.de",
-      "published": "2026-12-16T11:07:38.000Z",
-      "date": "2026-12-16",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-40cbbf30799c",
-      "text": "W pierwszych dniach grudnia # JS2077 # Kraków była gospodarzem zgrupowania „Twierdza 2026″, organizowanego przez Związek Strzelecki „Strzelec” Józefa Piłsudskiego. Przewidziano 60 miejsc na pięciu kursach prowadzonych równolegle. Kurs lekkiej piechoty obejmował orientację w terenie, łączność i przekazywanie meldunków. Uczestnicy działali w składzie sekcji i drużyny w terenie otwartym, leśnym i zur",
-      "url": "https://101010.pl/@js2077/117769514673393788",
-      "platform": "mastodon",
-      "author": "js2077@101010.pl",
-      "published": "2026-12-11T20:16:22.000Z",
-      "date": "2026-12-11",
-      "geocode": {
-        "lat": 50.0617,
-        "lon": 19.9373,
-        "place": "Краків",
-        "country": "PL",
-        "precision": "місто"
-      },
       "confidence": "неперевірений сигнал"
     }
   ]
