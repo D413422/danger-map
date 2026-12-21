@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T19:24:09.364Z",
+  "generatedAt": "2026-12-21T00:29:21.503Z",
   "windowDays": 7,
   "note": "Неофіційні сигнали з публічних сторінок. Кожен запис має мітку «неперевірений сигнал». Текст — уривок джерела, не переказ.",
   "sources": [
@@ -7,7 +7,7 @@
       "name": "Telegram @suspilnenews",
       "platform": "telegram",
       "ok": true,
-      "received": 1,
+      "received": 0,
       "error": null
     },
     {
@@ -133,14 +133,14 @@
       "name": "Telegram @wartranslated",
       "platform": "telegram",
       "ok": true,
-      "received": 6,
+      "received": 5,
       "error": null
     },
     {
       "name": "Telegram @rian_ru",
       "platform": "telegram",
       "ok": true,
-      "received": 3,
+      "received": 1,
       "error": null
     },
     {
@@ -176,13 +176,13 @@
       "platform": "reddit",
       "ok": false,
       "received": 0,
-      "error": "HTTP 404"
+      "error": "HTTP 429"
     },
     {
       "name": "Mastodon #explosion",
       "platform": "mastodon",
       "ok": true,
-      "received": 37,
+      "received": 35,
       "error": null
     },
     {
@@ -196,7 +196,7 @@
       "name": "Mastodon #ukraine",
       "platform": "mastodon",
       "ok": true,
-      "received": 9,
+      "received": 6,
       "error": null
     },
     {
@@ -237,6 +237,321 @@
   ],
   "items": [
     {
+      "id": "s-565ec9296336",
+      "text": "🔴 Drone_Attack | 9/10 🇺🇦 Mass Russian drone strike on Poltava, Dnipropetrovsk, and Mykolaiv regions Multiple Russian attack drones detected on approach to civilian settlements: Globyne, Magdalynivka, Yuriivka, Domakha, Hubynyky (Poltava-Dnipropetrovsk) and Veselynovе (Mykolaiv region). Strike in progress, air alert active. # OSINT # NewsGroup # Ukraine # AirAlert # DroneStrike # RussianAttack",
+      "url": "https://social.vir.group/@analytics/117821435826348753",
+      "platform": "mastodon",
+      "author": "analytics@social.vir.group",
+      "published": "2026-12-21T00:20:36.000Z",
+      "date": "2026-12-21",
+      "geocode": {
+        "lat": 49.16,
+        "lon": 31.253,
+        "place": "Україна",
+        "country": "UA",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-a521d62f4a92",
+      "text": "🔴 Air Alert | 9/10 🇺🇦 Massive drone attack on Ukraine: air alerts across 5 regions Reactive UAVs inbound to Kharkiv region (Lozova), Zaporizhzhia region (Komyshuvakha, Novomykolaivka), Dnipropetrovsk region (Yuriivka, Pereshchepyne), Odesa region (Dobroslav, Bilyar, Kurortne, Tatarbunary), and Mykolaiv region (Rybakivka). Attacks from Black Sea waters and Donetsk territory. # OSINT # NewsGroup ",
+      "url": "https://social.vir.group/@analytics/117821350510977728",
+      "platform": "mastodon",
+      "author": "analytics@social.vir.group",
+      "published": "2026-12-20T23:58:54.000Z",
+      "date": "2026-12-21",
+      "geocode": {
+        "lat": 49.9935,
+        "lon": 36.2304,
+        "place": "Харків",
+        "country": "UA",
+        "precision": "місто"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-bd7a594cd935",
+      "text": "Five killed in Zaporizhzhia as Ukraine attacks Crimean Bridge again Ukraine/Russia # Ukraine # Russia # Breaking # OSINT https://www. globalsconflicts.com/reports/2 02612202238-krieg-ukraine-fuenf-tote-russischen-angriffen-ukrainische-stadt-2f70ac7962/",
+      "url": "https://mastodon.social/@globalsconflicts/117821318562694762",
+      "platform": "mastodon",
+      "author": "globalsconflicts",
+      "published": "2026-12-20T23:50:47.021Z",
+      "date": "2026-12-21",
+      "geocode": {
+        "lat": 49.16,
+        "lon": 31.253,
+        "place": "Україна",
+        "country": "UA",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-ef409220ada2",
+      "text": "⚠️🇷🇺Partisans destroy transformer supplying electricity to Russian airborne invader base in Novorossiysk (more) https://www. ukrinform.net/rubric-ato/41971 65-partisans-destroy-transformer-supplying-electricity-to-russian-airborne-forces-base-in-novorossiysk.html # Ukraine # Press # Kyiv # Odesa # Lviv # Kharkiv # Vote2028 # Democrats # Kherson # Berlin # Brussels # USA # America # France # Germ",
+      "url": "https://mastodon.online/@SocraticEthics/117821315731793935",
+      "platform": "mastodon",
+      "author": "SocraticEthics@mastodon.online",
+      "published": "2026-12-20T23:50:03.000Z",
+      "date": "2026-12-21",
+      "geocode": {
+        "lat": 50.8503,
+        "lon": 4.3517,
+        "place": "Брюссель",
+        "country": "BE",
+        "precision": "місто"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-8d613039e7a7",
+      "text": "⚠️🇺🇸Europe fears Trump-run US Government interference in AFU’s military operations (More) https:// newsukraine.rbc.ua/news/europe -fears-us-interference-in-ukraine-s-1797782764.html # Ukraine # Press # Kyiv # Odesa # Lviv # Kharkiv # Vote2028 # Democrats # Kherson # Berlin # Brussels # USA # America # France # Germany # UK # US # PACE # CoE # Paris # London # Media # News # Headlines # NATO # MA",
+      "url": "https://mastodon.online/@SocraticEthics/117821303864940275",
+      "platform": "mastodon",
+      "author": "SocraticEthics@mastodon.online",
+      "published": "2026-12-20T23:47:02.000Z",
+      "date": "2026-12-21",
+      "geocode": {
+        "lat": 50.8503,
+        "lon": 4.3517,
+        "place": "Брюссель",
+        "country": "BE",
+        "precision": "місто"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-a1e4ea889665",
+      "text": "Estonian FM: Russia’s destruction of Ukraine’s cultural heritage is a loss for all Europe Estonian Foreign Minister Margus Tsahkna has condemned Russian attacks on Ukraine’s cultural heritage, saying its destruction is a loss for Europe as a whole and urging stronger action to hold Russia accountable. ukrinform.net/rubric-society/4197215-estonian-fm-russias-destruction-of-ukraines-cultural-heritag",
+      "url": "https://www.ukrinform.net/rubric-society/4197215-estonian-fm-russias-destruction-of-ukraines-cultural-heritage-is-a-loss-for-all-europe.html",
+      "platform": "mastodon",
+      "author": "Ukrinform@rss.anyfeed.cc",
+      "published": "2026-12-20T23:31:00.000Z",
+      "date": "2026-12-21",
+      "geocode": {
+        "lat": 49.16,
+        "lon": 31.253,
+        "place": "Україна",
+        "country": "UA",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-da7645a34230",
+      "text": "Wittlich (ots) - Am 17.12.2026 ereignete sich in der Zeit zwischen 12:00 Uhr und 12:35 Uhr, auf dem Parkplatz des E center in der Römerstraße in Wittlich ein Verkehrsunfall mit anschließender Verkehrsunfallflucht. Die Geschädigte hatte ihren ... https://www. presseportal.de/blaulicht/pm/1 17697/6413907 # Explosion # Fahrzeugführer # Invalidität # Parkplatz # Transport # VWGolf # Verkehrsbericht # ",
+      "url": "https://freie-re.de/@blaulicht/117821169621240426",
+      "platform": "mastodon",
+      "author": "blaulicht@freie-re.de",
+      "published": "2026-12-20T23:12:54.000Z",
+      "date": "2026-12-21",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-d7b31d7a411b",
+      "text": "Wittlich (ots) - Am 17.12.2026 ereignete sich in der Zeit zwischen 12:00 Uhr und 12:35 Uhr, auf dem Parkplatz des E center in der Römerstraße in Wittlich ein Verkehrsunfall mit anschließender Verkehrsunfallflucht. Die Geschädigte hatte ihren ... https://www. presseportal.de/blaulicht/pm/1 17697/6413907 # Explosion # Fahrzeugführer # Invalidität # Parkplatz # Transport # VWGolf # Verkehrsbericht # ",
+      "url": "https://freie-re.de/@blaulicht/117821146589951007",
+      "platform": "mastodon",
+      "author": "blaulicht@freie-re.de",
+      "published": "2026-12-20T23:07:02.000Z",
+      "date": "2026-12-21",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-f1d401e36839",
+      "text": "Andreas Herz, ARD Wien, zu Reaktionen in Serbien auf US-Bericht zur Sprengstoffexplosion # schnellinformiert # Serbien # Explosion # Russland # Verdacht Andreas Herz, ARD Wien, zu Reaktionen in Serbien auf US-Bericht zur Sprengstoffexplosion",
+      "url": "https://friendicadev.sekretaerbaer.de/display/faccf368-dd3f8d6e-60142b147942b3ec",
+      "platform": "mastodon",
+      "author": "tageschau@friendicadev.sekretaerbaer.de",
+      "published": "2026-12-20T23:04:35.000Z",
+      "date": "2026-12-21",
+      "geocode": {
+        "lat": 48.2082,
+        "lon": 16.3738,
+        "place": "Відень",
+        "country": "AT",
+        "precision": "місто"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-c205347cc0cb",
+      "text": "There are 688 days until the next theoretical Presidential Election and 762 days until the next optional Inauguration Day. Presidency/Regime progress: █████▒▒▒▒▒ 50% Until Next Inauguration : ████▒▒▒▒▒▒ 47% #protest Trump Action Tracker | Keeping...",
+      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:r73kjlwfdyge5x2laitip3pc/post/3n554z5b2n52w",
+      "platform": "mastodon",
+      "author": "uspol.skyfleet.blue@bsky.brid.gy",
+      "published": "2026-12-20T23:03:01.622Z",
+      "date": "2026-12-21",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-408ef51612da",
+      "text": "Love music for Protesters in free download here https:// archive.org/details/refugees-f rom-beyond-aura-love-battle # punk # freemusic # protest # situationist # industrial # synthwave # queer # aura # love # performance # experimental # hiphop # weirdcore # illbient # noiserock # nowave # postpunk # DIY # underground # france # french # activist # weird # music",
+      "url": "https://mastodon.social/@edend/117820742232207286",
+      "platform": "mastodon",
+      "author": "edend",
+      "published": "2026-12-20T21:24:12.947Z",
+      "date": "2026-12-20",
+      "geocode": {
+        "lat": 46.62,
+        "lon": 2.453,
+        "place": "Франція",
+        "country": "FR",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-f070df870958",
+      "text": "Европейский оператор железнодорожных перевозок Eurostar подвергся кибератаке. Как сообщает Frenchbreaches, раскрытая в результате взлома информация может включать в себя имена, номера телефонов, даты и маршруты поездок и номера мест. 🔹 Подписаться / Мы в \"Максе\"",
+      "url": "https://t.me/rian_ru/352011",
+      "platform": "telegram",
+      "author": "РИА Новости",
+      "published": "2026-12-20T21:12:00.000Z",
+      "date": "2026-12-20",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-b9c64f0619b1",
+      "text": "Destroyed Serbian TNT Maker Was Among Russia’s Potential Targets An explosives factory in Serbia, where 16 people died and more than 1,700 were injured following a series of blasts last weekend, was on a Russian intelligence list of potential targets, according to people briefed on the matter. The people, who spoke on condition of anonymity discussing private matters, cautioned that being on the l",
+      "url": "https://piefed.social/c/world@quokk.au/p/2752589/destroyed-serbian-tnt-maker-was-among-russias-potential-targets",
+      "platform": "mastodon",
+      "author": "green@piefed.social",
+      "published": "2026-12-20T21:03:52.589Z",
+      "date": "2026-12-20",
+      "geocode": {
+        "lat": 44.222,
+        "lon": 20.789,
+        "place": "Сербія",
+        "country": "RS",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-47b9f99b684c",
+      "text": "Destroyed Serbian TNT Maker Was Among Russia’s Potential Targets An explosives factory in Serbia, where 16 people died and more than 1,700 were injured following a series of blasts last weekend, was on a Russian intelligence list of potential targets, according to people briefed on the matter. The people, who spoke on condition of anonymity discussing private matters, cautioned that being on the l",
+      "url": "https://piefed.social/c/russia@sopuli.xyz/p/2752582/destroyed-serbian-tnt-maker-was-among-russias-potential-targets",
+      "platform": "mastodon",
+      "author": "green@piefed.social",
+      "published": "2026-12-20T20:59:53.461Z",
+      "date": "2026-12-20",
+      "geocode": {
+        "lat": 44.222,
+        "lon": 20.789,
+        "place": "Сербія",
+        "country": "RS",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-b4873f1d2f1f",
+      "text": "Destroyed Serbian TNT Maker Was Among Russia’s Potential Targets An explosives factory in Serbia, where 16 people died and more than 1,700 were injured following a series of blasts last weekend, was on a Russian intelligence list of potential targets, according to people briefed on the matter. The people, who spoke on condition of anonymity discussing private matters, cautioned that being on the l",
+      "url": "https://piefed.social/c/world@lemmy.world/p/2752576/destroyed-serbian-tnt-maker-was-among-russias-potential-targets",
+      "platform": "mastodon",
+      "author": "green@piefed.social",
+      "published": "2026-12-20T20:57:58.503Z",
+      "date": "2026-12-20",
+      "geocode": {
+        "lat": 44.222,
+        "lon": 20.789,
+        "place": "Сербія",
+        "country": "RS",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-e10cac47e66c",
+      "text": "Destroyed Serbian TNT Maker Was Among Russia’s Potential Targets An explosives factory in Serbia, where 16 people died and more than 1,700 were injured following a series of blasts last weekend, was on a Russian intelligence list of potential targets, according to people briefed on the matter. The people, who spoke on condition of anonymity discussing private matters, cautioned that being on the l",
+      "url": "https://piefed.social/c/europe@feddit.org/p/2752559/destroyed-serbian-tnt-maker-was-among-russias-potential-targets",
+      "platform": "mastodon",
+      "author": "green@piefed.social",
+      "published": "2026-12-20T20:53:18.369Z",
+      "date": "2026-12-20",
+      "geocode": {
+        "lat": 44.222,
+        "lon": 20.789,
+        "place": "Сербія",
+        "country": "RS",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-fc0b4479754c",
+      "text": "\"Individuals and groups that disagree with the aims or methods of protest sometimes ignore protest activity, hoping it will fade away, and sometimes compete with it by more vigorously advocating their own positions and values. Other options for opponents are to attack protest or to co-opt it, incorporating less threatening components, modifying its demands and isolating radical elements. A social ",
+      "url": "https://mastodon.nz/@strypey/117820604344009294",
+      "platform": "mastodon",
+      "author": "strypey@mastodon.nz",
+      "published": "2026-12-20T20:49:08.000Z",
+      "date": "2026-12-20",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-725d3dd3612f",
+      "text": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office : NPR - I saw that Israel was trending, but nothing is Eng here. Posting this if you need an Eng version. https://www. npr.org/2026/12/20/nx-s1-60867 18/israels-biggest-protest-eisenkot # Israel # Netanyahu # Protest",
+      "url": "https://socel.net/@Scofisticated/117820446151810311",
+      "platform": "mastodon",
+      "author": "Scofisticated@socel.net",
+      "published": "2026-12-20T20:08:55.000Z",
+      "date": "2026-12-20",
+      "geocode": {
+        "lat": 31.461,
+        "lon": 35.004,
+        "place": "Ізраїль",
+        "country": "IL",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-fe62e38fe407",
+      "text": "Es könnte sein, dass Teile der konservativen # Jugend aufgewacht sind und sich nicht mehr mit den verblödeten # MAGA -#Kult-#Idioten in einen Topf werfen lassen wollen. Da ist offensichtlich eine # Spaltung innerhalb der Konservativen im Gange. Bleibt spannend. # Protest gegen # Trump -#Regierung: Trumps langer Schatten: Buhrufe für # JDVance https://www. msn.com/de-de/nachrichten/othe r/protest-g",
+      "url": "https://mastodon.social/@antonproitzelhaimer/117820317500399080",
+      "platform": "mastodon",
+      "author": "antonproitzelhaimer",
+      "published": "2026-12-20T19:36:12.017Z",
+      "date": "2026-12-20",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-db0ae2b81d6f",
+      "text": "Day 204 of anti-corruption protest in Tirana, Albania The protestors have been good all along with changing the route to take the protest in front of whichever police station is likely holding arrested (also often beaten & tortured) protestors. Protestuesit mblidhen te Blloku i Sigurisë, thirrje për lirimin e dy të arrestuarve Machine translated: Protesters gather at the Security Block, calling fo",
+      "url": "https://beige.party/@ml/117820302433388690",
+      "platform": "mastodon",
+      "author": "ml@beige.party",
+      "published": "2026-12-20T19:32:22.000Z",
+      "date": "2026-12-20",
+      "geocode": {
+        "lat": 41.142,
+        "lon": 20.05,
+        "place": "Албанія",
+        "country": "AL",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-0f387d48083c",
+      "text": "Weimar (ots) - Am Freitagnachmittag kam es auf der B7 bei Norah zu einem schwerwiegenden Verkehrsunfall. Der Unfallverursacher wollte aus der Abzweigung zum Napoleonstein auf die B 7 einbiegen. Hierbei schätzte dieser den Abstand zum ... https://www. presseportal.de/blaulicht/pm/1 26722/6413888 # B7 # Bahn # Bahnunglück # Explosion # Fahrzeug # Fahrzeugführer # Invalidität # Klinikum # Personenkra",
+      "url": "https://freie-re.de/@blaulicht/117820281363870029",
+      "platform": "mastodon",
+      "author": "blaulicht@freie-re.de",
+      "published": "2026-12-20T19:27:00.000Z",
+      "date": "2026-12-20",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
       "id": "s-6c72b8aa42b9",
       "text": "Arrested after the November 28 protest, Appeal releases Andrea Qorraj \"The Court of Appeal of General Jurisdiction has released 18-year-old Andrea Qorraj, arrested after the November 28 protest in Tirana. The appeal court imposed the \"house arrest\" measure today. Andrea Qorraj was remanded in custody by the Tirana Court on December 1, after being arrested on suspicion of throwing a Molotov cocktai",
       "url": "https://beige.party/@ml/117820264868528444",
@@ -248,20 +563,14 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-b46285bdf7f0",
-      "text": "У Польщі поліція розшукує нападника, який стріляв у 51-річного чоловіка Польські правоохоронці розшукують винуватця стрілянини у місті Свіноуйсьце, який завдав вогнепального поранення чоловіку. eurointegration.com.ua/news/2026/12/20/7252548/ #Ukraine #Україна #News #Політика",
-      "url": "https://www.eurointegration.com.ua/news/2026/12/20/7252548/",
+      "id": "s-a3e0b66a34c7",
+      "text": "Hintergründe der massiven Explosion in Serbien: Hinweise auf russischen Militärgeheimdienst # schnellinformiert # Serbien # Explosion # Russland Hintergründe der massiven Explosion in Serbien: Hinweise auf russischen Militärgeheimdienst",
+      "url": "https://friendicadev.sekretaerbaer.de/display/faccf368-eb116602-01fae369aad4c877",
       "platform": "mastodon",
-      "author": "ukrpravda@rss.anyfeed.cc",
-      "published": "2026-12-20T19:14:00.000Z",
+      "author": "tageschau@friendicadev.sekretaerbaer.de",
+      "published": "2026-12-20T19:11:49.000Z",
       "date": "2026-12-20",
-      "geocode": {
-        "lat": 49.16,
-        "lon": 31.253,
-        "place": "Україна",
-        "country": "UA",
-        "precision": "країна"
-      },
+      "geocode": null,
       "confidence": "неперевірений сигнал"
     },
     {
@@ -276,108 +585,12 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-6c17fac26ed5",
-      "text": "Is Europe in a de facto war? Russian unconventional attacks suggest yes. New York Times also has this, and has this as U.S. intelligence agencies saying it was Russia’s doing. www.nytimes.com/video/world/... @caolanrob.bsky.social@bsky.brid.gy #russia #Europe #EU #NATO #war #Ukraine",
-      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:jpvse5d5p5hdcu3rouohlbpx/post/3n54pb4jha22r",
-      "platform": "mastodon",
-      "author": "davidaugust.bsky.social@bsky.brid.gy",
-      "published": "2026-12-20T18:56:56.949Z",
-      "date": "2026-12-20",
-      "geocode": {
-        "lat": 40.7128,
-        "lon": -74.006,
-        "place": "Нью-Йорк",
-        "country": "US",
-        "precision": "місто"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
       "id": "s-98ccfa87ed89",
       "text": "Weimar (ots) - Am Freitagnachmittag kam es auf der B7 bei Norah zu einem schwerwiegenden Verkehrsunfall. Der Unfallverursacher wollte aus der Abzweigung zum Napoleonstein auf die B 7 einbiegen. Hierbei schätzte dieser den Abstand zum ... https://www. presseportal.de/blaulicht/pm/1 26722/6413888 # B7 # Bahn # Bahnunglück # Explosion # Fahrzeug # Fahrzeugführer # Invalidität # Klinikum # Personenkra",
       "url": "https://freie-re.de/@blaulicht/117820155765100270",
       "platform": "mastodon",
       "author": "blaulicht@freie-re.de",
       "published": "2026-12-20T18:55:04.000Z",
-      "date": "2026-12-20",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-c2351924e1f4",
-      "text": "Is Europe in a de facto war? Russian unconventional attacks suggest yes. New York Times also has this, and has this as U.S. intelligence agencies saying it was Russia’s doing. https://www. nytimes.com/video/world/europe /100000011356393/serbian-factory-explosion-russian-spies.html # russia # Europe # EU # NATO # war # Ukraine",
-      "url": "https://mastodon.online/@davidaugust/117820154189979929",
-      "platform": "mastodon",
-      "author": "davidaugust@mastodon.online",
-      "published": "2026-12-20T18:54:40.000Z",
-      "date": "2026-12-20",
-      "geocode": {
-        "lat": 40.7128,
-        "lon": -74.006,
-        "place": "Нью-Йорк",
-        "country": "US",
-        "precision": "місто"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-ea4244bdd214",
-      "text": "📰 Satellite images show damage to Crimean Bridge after new attack, likely by Flamingo missile 🔗 https://www. pravda.com.ua/eng/news/2026/12 /20/8068601/ # News # RussianInvasion # RussianWar # Ukraine",
-      "url": "https://masto.ai/@ukraine/117820151577610623",
-      "platform": "mastodon",
-      "author": "ukraine@masto.ai",
-      "published": "2026-12-20T18:54:00.000Z",
-      "date": "2026-12-20",
-      "geocode": {
-        "lat": 49.16,
-        "lon": 31.253,
-        "place": "Україна",
-        "country": "UA",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-a2c38dafcd82",
-      "text": "📰 Russian attack on Zaporizhzhia injures two, damages homes 🔗 https://www. ukrinform.net/rubric-ato/41972 31-20yearold-man-injured-in-fresh-russian-attack-on-zaporizhzhia.html # News # RussianInvasion # RussianWar # Ukraine",
-      "url": "https://masto.ai/@ukraine/117820132875897246",
-      "platform": "mastodon",
-      "author": "ukraine@masto.ai",
-      "published": "2026-12-20T18:49:14.000Z",
-      "date": "2026-12-20",
-      "geocode": {
-        "lat": 49.16,
-        "lon": 31.253,
-        "place": "Україна",
-        "country": "UA",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-a129ed3edc64",
-      "text": "After the attack on the Kerch Bridge, Russia is immediately building a bypass road! #Ukraine After the attack on the Kerch ...",
-      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:yx2nfpytmmze4fau2qxw2c5a/post/77rxzgsi6gpfj",
-      "platform": "mastodon",
-      "author": "amplifyukraine.eu@bsky.brid.gy",
-      "published": "2026-12-20T18:48:54.640Z",
-      "date": "2026-12-20",
-      "geocode": {
-        "lat": 49.16,
-        "lon": 31.253,
-        "place": "Україна",
-        "country": "UA",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-36434e411915",
-      "text": "\"Mais d’où viennent ces armes qui servent à faire la guerre, et dans quels rapports sociaux s’inscrit leur production ? Elles sortent bien d’usines, lesquelles témoignent d’un certain état des forces productives et des rapports de production. Toute la difficulté, tout l’enjeu, est de remonter cette chaîne plutôt que de s’arrêter à son dernier maillon – les explosions, le sang, les pleurs – en prét",
-      "url": "https://eldritch.cafe/@breton/117820121867795453",
-      "platform": "mastodon",
-      "author": "breton@eldritch.cafe",
-      "published": "2026-12-20T18:46:26.000Z",
       "date": "2026-12-20",
       "geocode": null,
       "confidence": "неперевірений сигнал"
@@ -422,23 +635,6 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-4d57f0db9a3f",
-      "text": "Russia hits Zaporizhzhia yet again: five killed and 12 injured since morning – photo Five people have been killed and 12 injured, including a child, as a result of Russian strikes on Zaporizhzhia on 20 December. Sources: Mykhailo Semikin , acting Head of Zaporizhzhia Oblast Military Administration; Rehina Kharchenko , Secretary of Zaporizhzhia City Council Quote from Kharchenko: \"Five people have ",
-      "url": "https://www.pravda.com.ua/eng/news/2026/12/20/8068637/",
-      "platform": "mastodon",
-      "author": "pravda_english@rss.anyfeed.cc",
-      "published": "2026-12-20T17:50:00.000Z",
-      "date": "2026-12-20",
-      "geocode": {
-        "lat": 61.699,
-        "lon": 99.728,
-        "place": "Росія",
-        "country": "RU",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
       "id": "s-23ef84b39eaa",
       "text": "Sinsheim/Rhein-Neckar-Kreis (ots) - Wie bereits berichtet https://www. presseportal.de/blaulicht/pm/1 4915/6413852 ereignete sich in den heutigen Mittagsstunden auf der L550, zwischen Sinsheim und Weiler, ein größeres Verkehrsunfallgeschehen. Gegen ... https://www. presseportal.de/blaulicht/pm/1 4915/6413883 # Bahn # Bahnunglück # Explosion # Hyundai # Invalidität # L550 # Transport # Verkehrsberi",
       "url": "https://freie-re.de/@blaulicht/117819893336972769",
@@ -467,23 +663,6 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-b2b4f1e1ca40",
-      "text": "Russia says Crimean Bridge will remain closed to rail traffic until inspection is complete Following the latest attack on the Crimean Bridge, Russia's Ministry of Transport has said that the bridge will remain closed to rail traffic until experts have completed a structural inspection. Source: Russia's Ministry of Transport on Telegram Quote: \"Experts are continuing to inspect and repair the railw",
-      "url": "https://www.pravda.com.ua/eng/news/2026/12/20/8068635/",
-      "platform": "mastodon",
-      "author": "pravda_english@rss.anyfeed.cc",
-      "published": "2026-12-20T17:29:00.000Z",
-      "date": "2026-12-20",
-      "geocode": {
-        "lat": 61.699,
-        "lon": 99.728,
-        "place": "Росія",
-        "country": "RU",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
       "id": "s-7ea3bed6d1d5",
       "text": "В&nbsp;Бейруте проходят акции протеста сторонников «Хезболлы» Воскресная демонстрация стала одной из&nbsp;крупнейших акций, организованных группировкой за&nbsp;последнее время. Собравшиеся у&nbsp;здания правительства скандировали лозунги, размахивали желтыми флагами «Хезболлы», а&nbsp;также держали в&nbsp;руках портреты ее&nbsp;покойного лидера Хасана Насраллы и&nbsp;боевиков, погибших в&nbsp;войн",
       "url": "https://t.me/bbcrussian/102659",
@@ -492,23 +671,6 @@
       "published": "2026-12-20T16:57:08.000Z",
       "date": "2026-12-20",
       "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-5c11aa2df5c8",
-      "text": "США предложили Сербии помощь в расследовании взрыва в Бариче , пишет CNN. Ранее стало известно, что европейские эксперты приедут в Белград уже 21 декабря. Бывший вице-премьер Сербии Вулин уже выразил сомнения в беспристрастности этих экспертов. 🔹 Подписаться / Мы в \"Максе\"",
-      "url": "https://t.me/rian_ru/351993",
-      "platform": "telegram",
-      "author": "РИА Новости",
-      "published": "2026-12-20T16:39:02.000Z",
-      "date": "2026-12-20",
-      "geocode": {
-        "lat": 39.526,
-        "lon": -99.143,
-        "place": "США",
-        "country": "US",
-        "precision": "країна"
-      },
       "confidence": "неперевірений сигнал"
     },
     {
@@ -630,41 +792,13 @@
     },
     {
       "id": "s-5db88fafe48c",
-      "text": "Wie blöd können die Silowiki eigentlich sein? Gerade wurde ihr Freund, der serbische (Minister-)Präsident durch kämpferische Studenten von der Mach vertrieben, und jetzt greifen sie Serbien hybrid an. Glauben sie dadurch wird eine Massenbewegung, die sich jahrelang und erfolgreich gegen die Staatsgewalt gestellt hat, auf einmal eingeschüchtert und leckt Putins Stiefel? Vielleicht ist es ja ein Hin",
+      "text": "Wie blöd können die Silowiki eigentlich sein? Gerade wurde ihr Freund, der serbische (Minister-)Präsident durch kämpferische Studenten von der Macht vertrieben, und sie greifen Serbien hybrid an. Glauben sie dadurch wird eine Massenbewegung, die sich jahrelang und erfolgreich gegen die Staatsgewalt gestellt hat, auf einmal eingeschüchtert und leckt Putins Stiefel? Vielleicht ist es ja ein Hinweis ",
       "url": "https://berlin.social/@agitatra/117819191323235668",
       "platform": "mastodon",
       "author": "agitatra@berlin.social",
       "published": "2026-12-20T14:49:47.000Z",
       "date": "2026-12-20",
       "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-e8a564a99b36",
-      "text": "Неизвестный открыл огонь по протестующим в Бейруте - один человек погиб, четверо пострадали, передает Al-Markaziya. 🔹 Подписаться / Мы в \"Максе\"",
-      "url": "https://t.me/rian_ru/351987",
-      "platform": "telegram",
-      "author": "РИА Новости",
-      "published": "2026-12-20T14:41:10.000Z",
-      "date": "2026-12-20",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-04d2ca236e1a",
-      "text": "\"Хезболлах\" потребовала выслать посла США из Ливана, обвиняя его во вмешательстве во внутренние дела страны. &nbsp; Сегодня тысячи сторонников \"Хезболлах\" вышли на крупнейшую с начала декабря антиправительственную акцию протеста в центре Бейрута. 🔹 Подписаться / Мы в \"Максе\"",
-      "url": "https://t.me/rian_ru/351984",
-      "platform": "telegram",
-      "author": "РИА Новости",
-      "published": "2026-12-20T14:25:05.000Z",
-      "date": "2026-12-20",
-      "geocode": {
-        "lat": 39.526,
-        "lon": -99.143,
-        "place": "США",
-        "country": "US",
-        "precision": "країна"
-      },
       "confidence": "неперевірений сигнал"
     },
     {
@@ -782,23 +916,6 @@
       "published": "2026-12-20T11:03:03.877Z",
       "date": "2026-12-20",
       "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-668443743ea0",
-      "text": "🇫🇷 У кількох містах Франції вчора відбулися протести проти зростання вартості життя. За даними МВС, у них взяли участь близько 73 тисяч людей, зокрема 5500 — у Парижі. Там демонстранти споруджували барикади, перекидали сміттєві баки та зривали різдвяні прикраси з будівель. У Марселі, Ліоні, Бордо, Ренні та Монпельє поліція застосовувала сльозогінний газ. Загалом затримали 662 людей, повідомляє R",
-      "url": "https://t.me/suspilnenews/81321",
-      "platform": "telegram",
-      "author": "СУСПІЛЬНЕ НОВИНИ",
-      "published": "2026-12-20T11:00:28.000Z",
-      "date": "2026-12-20",
-      "geocode": {
-        "lat": 48.8566,
-        "lon": 2.3522,
-        "place": "Париж",
-        "country": "FR",
-        "precision": "місто"
-      },
       "confidence": "неперевірений сигнал"
     },
     {
@@ -1190,17 +1307,6 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-0a353fea10a9",
-      "text": "Crimean Wind reports that an oil depot near the sea fishing port in Kerch was probably attacked. Russian media say train traffic on the Crimean Bridge was suspended because of the overnight attack.",
-      "url": "https://t.me/wartranslated/21244",
-      "platform": "telegram",
-      "author": "WarTranslated",
-      "published": "2026-12-20T04:26:00.000Z",
-      "date": "2026-12-20",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
       "id": "s-2423557f5ec9",
       "text": "Just got around to this one. Following with ข่าวดี (good News) by คาราบาว. The tone of this track is perfect. Try the verse. Transcription: https:// chordyes.com/chord/good-news # taylorguitars # martinguitars # thai # band # rock # socialcommentary # protest",
       "url": "https://mastodon.social/@chordyes/117816601276656779",
@@ -1397,23 +1503,6 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-816abf24fa36",
-      "text": "# nouveau \"Ne te tais pas Ton tour Viendra! Justice pour tous tour Eiffel 19 12 2026 # Justice # Viendra # NeTeTaisPas # TonTourViendra Lyric & Music by Ali OKUR Medya Konya PR Music # reelsviralvideo ❤️❤️❤️❤️ # reels # protest # protestfrance # france # protestmusic # protestmüzik # kesfet # découvre",
-      "url": "https://mastodon.social/@aliokurmedyakonyaprmusic/117815062251061752",
-      "platform": "mastodon",
-      "author": "aliokurmedyakonyaprmusic",
-      "published": "2026-12-19T21:19:43.336Z",
-      "date": "2026-12-19",
-      "geocode": {
-        "lat": 46.62,
-        "lon": 2.453,
-        "place": "Франція",
-        "country": "FR",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
       "id": "s-c8ec9bb164cf",
       "text": "Американська розвідка вважає ГРУ РФ відповідальним за масштабні вибухи на оборонному підприємстві Prva Iskra у сербському Баричі , які сталися 12 грудня 2026 року. Про це повідомляє The New York Times із посиланням на джерела в американських та союзних розвідувальних структурах. Внаслідок вибухів загинули щонайменше 16 людей, понад 1700 постраждали. Цікаво, що зараз думають про «російсько-сербське",
       "url": "https://t.me/informnapalm/29236",
@@ -1428,123 +1517,6 @@
         "country": "US",
         "precision": "місто"
       },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-046696eb648b",
-      "text": "Just uploaded this. Currently on: เยอะไปมั้ย (is It Too Much?) by Black Head. Add it to your setlist. Find it here: https:// chordyes.com/chord/black-head- is-it-too-much # gretsch # stratocaster # thai # rock # socialcommentary # malevocalist # protest",
-      "url": "https://mastodon.social/@chordyes/117814906310895796",
-      "platform": "mastodon",
-      "author": "chordyes",
-      "published": "2026-12-19T20:40:03.818Z",
-      "date": "2026-12-19",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-93daecb92498",
-      "text": "📰 Protesten in meerdere steden in Frankrijk, politie zet traangas in https:// nieuwsjunkies.nl/artikel/216X 🕤 21:33 | RTL Nieuws 🔸 # Protest # Demonstratie # Traangas # Frankrijk # Politie",
-      "url": "https://mastodon.social/@NieuwsJunkies/117814890293612717",
-      "platform": "mastodon",
-      "author": "NieuwsJunkies",
-      "published": "2026-12-19T20:35:59.412Z",
-      "date": "2026-12-19",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-7f299b26f277",
-      "text": "Die Entwicklungen rund um Regelsatz, Regelsatzermittlungsgesetz, Nullrunden, Streichungen… da kannste dich schon mal aufregen. Auch mehrmals. Auch dauerhaft. https:// youtu.be/NpojWU-coBk?is=TC703a G0bDfpWYI0 # armut # regelsatz # protest # köln",
-      "url": "https://social.cologne/@why_not/117814829171507073",
-      "platform": "mastodon",
-      "author": "why_not@social.cologne",
-      "published": "2026-12-19T20:20:26.000Z",
-      "date": "2026-12-19",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-9d5b03b24d51",
-      "text": "Police and courts crack down on France’s pre-Christmas protests https://www. theguardian.com/world/2026/dec /19/police-courts-crack-down-on-france-pre-christmas-protests # news # uk # theguardian # France # Europe # Protest",
-      "url": "https://twitoot.com/@theguardian/117814670962439144",
-      "platform": "mastodon",
-      "author": "theguardian@twitoot.com",
-      "published": "2026-12-19T19:40:12.000Z",
-      "date": "2026-12-19",
-      "geocode": {
-        "lat": 46.62,
-        "lon": 2.453,
-        "place": "Франція",
-        "country": "FR",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-45df209aa012",
-      "text": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions The mysterious disaster at one of Europe’s largest TNT producers killed at least 14 people and injured more than 1,700. The United States intelligence community has assessed that Russia’s military spy service, known as the G.R.U., was responsible for immense blasts at a Serbian explosives factory, according to American offic",
-      "url": "https://piefed.social/c/europe@feddit.org/p/2749026/u-s-is-said-to-blame-russian-spies-for-deadly-serbian-factory-explosions",
-      "platform": "mastodon",
-      "author": "green@piefed.social",
-      "published": "2026-12-19T19:38:09.183Z",
-      "date": "2026-12-19",
-      "geocode": {
-        "lat": 39.526,
-        "lon": -99.143,
-        "place": "США",
-        "country": "US",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-5fa527d6309f",
-      "text": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions https:// piefed.social/c/serbia@piefed. social/p/2749023/u-s-is-said-to-blame-russian-spies-for-deadly-serbian-factory-explosions",
-      "url": "https://piefed.social/c/serbia@piefed.social/p/2749023/u-s-is-said-to-blame-russian-spies-for-deadly-serbian-factory-explosions",
-      "platform": "mastodon",
-      "author": "green@piefed.social",
-      "published": "2026-12-19T19:36:43.201Z",
-      "date": "2026-12-19",
-      "geocode": {
-        "lat": 44.222,
-        "lon": 20.789,
-        "place": "Сербія",
-        "country": "RS",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-b249a02303bc",
-      "text": "Nach Einschätzung von US-Geheimdiensten ist der russische Militärgeheimdienst GRU für die verheerenden Explosionen in der serbischen Sprengstofffabrik Prva Iskra vom 12. Dezember verantwortlich. #Serbien #Explosion Explosion in serbischer Muniti...",
-      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:g2dig5wdn2icfqy6qx3l6dmc/post/3n52aza7dgc2x",
-      "platform": "mastodon",
-      "author": "p491x.bsky.social@bsky.brid.gy",
-      "published": "2026-12-19T19:36:40.517Z",
-      "date": "2026-12-19",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-0eb6b5f1d55c",
-      "text": "📰 Veel politie op de been in Franse steden bij nieuwe protesten https:// nieuwsjunkies.nl/artikel/216G 🕣 20:28 | NOS Video 🔸 # Bezuinigingen # Protest # Demonstratie # Frankrijk # Politie",
-      "url": "https://mastodon.social/@NieuwsJunkies/117814636483127954",
-      "platform": "mastodon",
-      "author": "NieuwsJunkies",
-      "published": "2026-12-19T19:31:26.578Z",
-      "date": "2026-12-19",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-60311373efe7",
-      "text": "Lorsch (ots) - Am Freitag (18.12.), wurden gegen 16:50 Uhr im Kreuzungsbereich Bahnhofstraße/Bensheimer Straße mehrere Poller auf dem rechten Gehweg beschädigt. Ein Zeuge beobachtete, dass ein Lkw mit Anhänger beim Abbiegen von der ... https://www. presseportal.de/blaulicht/pm/4 969/6413585 # Explosion # Führerhaus # Gehweg # Invalidität # Lastkraftwagen # Transport # Verkehrsunfallflucht # Verkeh",
-      "url": "https://freie-re.de/@blaulicht/117814534524784343",
-      "platform": "mastodon",
-      "author": "blaulicht@freie-re.de",
-      "published": "2026-12-19T19:05:30.000Z",
-      "date": "2026-12-19",
-      "geocode": null,
       "confidence": "неперевірений сигнал"
     },
     {
@@ -1565,56 +1537,6 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-2c0b98aa1bcb",
-      "text": "Lorsch (ots) - Am Freitag (18.12.), wurden gegen 16:50 Uhr im Kreuzungsbereich Bahnhofstraße/Bensheimer Straße mehrere Poller auf dem rechten Gehweg beschädigt. Ein Zeuge beobachtete, dass ein Lkw mit Anhänger beim Abbiegen von der ... https://www. presseportal.de/blaulicht/pm/4 969/6413585 # Explosion # Führerhaus # Gehweg # Invalidität # Lastkraftwagen # Transport # Verkehrsunfallflucht # Verkeh",
-      "url": "https://freie-re.de/@blaulicht/117814422618111347",
-      "platform": "mastodon",
-      "author": "blaulicht@freie-re.de",
-      "published": "2026-12-19T18:37:03.000Z",
-      "date": "2026-12-19",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-3d9cae4e3b91",
-      "text": "The number of people killed in an # explosion at an underground coal mine in # India has risen to 42 as hopes fade of finding survivors. Dozens of workers were trapped in Sunday's blast at the Chinakuri No.3 mine in West Bengal state. Rescuers have been battling deadly gases, as well as the risk of more explosions, as they try to get access. https:// news.sky.com/story/india-mine- explosion-deaths",
-      "url": "https://mastodon.world/@oldrawgabbit/117814311550565716",
-      "platform": "mastodon",
-      "author": "oldrawgabbit@mastodon.world",
-      "published": "2026-12-19T18:08:48.000Z",
-      "date": "2026-12-19",
-      "geocode": {
-        "lat": 22.909,
-        "lon": 79.585,
-        "place": "Індія",
-        "country": "IN",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-bf114858b440",
-      "text": "Daun (ots) - Am 19.12.2026 kam es in der Bahnhofstraße in Daun zu einer Verkehrsunfallflucht. Ein unbekannter Fahrzeugführer kam nach rechts von der Fahrbahn ab und kollidierte mit einem Baum. Der Baum wurde stark beschädigt. Im Anschluss ... https://www. presseportal.de/blaulicht/pm/1 17697/6413546 # Baum # Explosion # Fahrzeugführer # Flucht # Invalidität # Transport # Verkehrsbericht # Verkehrs",
-      "url": "https://freie-re.de/@blaulicht/117813290394417191",
-      "platform": "mastodon",
-      "author": "blaulicht@freie-re.de",
-      "published": "2026-12-19T13:49:06.000Z",
-      "date": "2026-12-19",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-c5794db75158",
-      "text": "Daun (ots) - Am 19.12.2026 kam es in der Bahnhofstraße in Daun zu einer Verkehrsunfallflucht. Ein unbekannter Fahrzeugführer kam nach rechts von der Fahrbahn ab und kollidierte mit einem Baum. Der Baum wurde stark beschädigt. Im Anschluss ... https://www. presseportal.de/blaulicht/pm/1 17697/6413546 # Baum # Explosion # Fahrzeugführer # Flucht # Invalidität # Transport # Verkehrsbericht # Verkehrs",
-      "url": "https://freie-re.de/@blaulicht/117813154690755962",
-      "platform": "mastodon",
-      "author": "blaulicht@freie-re.de",
-      "published": "2026-12-19T13:14:36.000Z",
-      "date": "2026-12-19",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
       "id": "s-5747c0e7c559",
       "text": "🔥 Сили оборони уразили «Ільський», один із найбільших НПЗ на півдні рф Увечері 18 грудня та в ніч на 19 грудня в Сєверському районі Краснодарського краю пролунали численні вибухи й спалахнули пожежі. Завод, що щороку переробляє близько 6,6 млн тонн нафти, забезпечує паливом російську армію. 💥 «Ільський» випускає бензин, дизель та інші нафтопродукти, які рф використовує у війні проти України. Ура",
       "url": "https://t.me/GeneralStaffZSU/43234",
@@ -1629,39 +1551,6 @@
         "country": "UA",
         "precision": "країна"
       },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-4d4076ae2c38",
-      "text": "Aalen (ots) - Westhausen: Verkehrsunfall mit verletzter Person Am Freitag gegen 16:10 Uhr kam es auf der B29, Abzweigung Reichenbach, zu einem Verkehrsunfall. Ein 52-jähriger VW-Fahrer übersah beim Einfahren in die B29 einen 19-jährigen ... https://www. presseportal.de/blaulicht/pm/1 10969/6413524 # B29 # Explosion # Fahrer # Invalidität # Person # Transport # VW # Verkehrsbericht # Verkehrsunfall",
-      "url": "https://freie-re.de/@blaulicht/117812658288958173",
-      "platform": "mastodon",
-      "author": "blaulicht@freie-re.de",
-      "published": "2026-12-19T11:08:21.000Z",
-      "date": "2026-12-19",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-74270a29b9d0",
-      "text": "Aalen (ots) - Westhausen: Verkehrsunfall mit verletzter Person Am Freitag gegen 16:10 Uhr kam es auf der B29, Abzweigung Reichenbach, zu einem Verkehrsunfall. Ein 52-jähriger VW-Fahrer übersah beim Einfahren in die B29 einen 19-jährigen ... https://www. presseportal.de/blaulicht/pm/1 10969/6413524 # B29 # Explosion # Fahrer # Invalidität # Person # Transport # VW # Verkehrsbericht # Verkehrsunfall",
-      "url": "https://freie-re.de/@blaulicht/117812613986782250",
-      "platform": "mastodon",
-      "author": "blaulicht@freie-re.de",
-      "published": "2026-12-19T10:57:05.000Z",
-      "date": "2026-12-19",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-537c5e18f5db",
-      "text": "Gelsenkirchen (ots) - Eine 44-jährige Gelsenkirchenerin befuhr mit ihrem PKW die Ringstraße. Im Kreuzungsbereich Ringstraße /Wildenbruchstraße kollidierte sie mit dem von rechts kommenden Taxi eines 62jährigen Gelsenkircheners. Bei der ... https://www. presseportal.de/blaulicht/pm/5 1056/6413510 # Explosion # Fahrer # Invalidität # Krankenhaus # Taxi # Transport # Unfall # Verkehrsunglück",
-      "url": "https://freie-re.de/@blaulicht/117812485928840900",
-      "platform": "mastodon",
-      "author": "blaulicht@freie-re.de",
-      "published": "2026-12-19T10:24:31.000Z",
-      "date": "2026-12-19",
-      "geocode": null,
       "confidence": "неперевірений сигнал"
     }
   ]

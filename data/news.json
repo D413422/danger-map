@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T19:23:37.731Z",
+  "generatedAt": "2026-12-21T00:29:04.186Z",
   "windowDays": 30,
   "note": "Кожен запис скопійовано з публічного RSS Google News або GDELT DOC. Скрипт нічого не дописує від себе. Усі записи мають мітку «одне джерело». Геоточка, якщо є, приблизна: її взято зі згадки міста чи країни в заголовку, а не з місця події.",
   "sources": [
@@ -7,109 +7,109 @@
       "name": "Google News: теракт",
       "ok": false,
       "received": 0,
-      "error": "HTTP 429"
+      "error": "HTTP 503"
     },
     {
       "name": "Google News: вибух",
-      "ok": true,
-      "received": 101,
-      "error": null
+      "ok": false,
+      "received": 0,
+      "error": "HTTP 503"
     },
     {
       "name": "Google News: стрілянина",
-      "ok": true,
-      "received": 100,
-      "error": null
+      "ok": false,
+      "received": 0,
+      "error": "HTTP 503"
     },
     {
       "name": "Google News: протест",
       "ok": false,
       "received": 0,
-      "error": "HTTP 429"
+      "error": "HTTP 503"
     },
     {
       "name": "Google News: кібератака банк",
-      "ok": true,
-      "received": 86,
-      "error": null
+      "ok": false,
+      "received": 0,
+      "error": "HTTP 503"
     },
     {
       "name": "Google News: Краків",
-      "ok": true,
-      "received": 100,
-      "error": null
+      "ok": false,
+      "received": 0,
+      "error": "HTTP 503"
     },
     {
       "name": "Google News: Варшава",
-      "ok": true,
-      "received": 100,
-      "error": null
+      "ok": false,
+      "received": 0,
+      "error": "HTTP 503"
     },
     {
       "name": "Google News: atak terrorystyczny",
-      "ok": true,
-      "received": 100,
-      "error": null
+      "ok": false,
+      "received": 0,
+      "error": "HTTP 503"
     },
     {
       "name": "Google News: wybuch",
-      "ok": true,
-      "received": 100,
-      "error": null
+      "ok": false,
+      "received": 0,
+      "error": "HTTP 503"
     },
     {
       "name": "Google News: strzelanina",
-      "ok": true,
-      "received": 100,
-      "error": null
+      "ok": false,
+      "received": 0,
+      "error": "HTTP 503"
     },
     {
       "name": "Google News: protest Kraków OR Warszawa",
-      "ok": true,
-      "received": 100,
-      "error": null
+      "ok": false,
+      "received": 0,
+      "error": "HTTP 503"
     },
     {
       "name": "Google News: cyberatak bank",
-      "ok": true,
-      "received": 100,
-      "error": null
+      "ok": false,
+      "received": 0,
+      "error": "HTTP 503"
     },
     {
       "name": "Google News: terror attack",
-      "ok": true,
-      "received": 100,
-      "error": null
+      "ok": false,
+      "received": 0,
+      "error": "HTTP 503"
     },
     {
       "name": "Google News: explosion attack",
-      "ok": true,
-      "received": 100,
-      "error": null
+      "ok": false,
+      "received": 0,
+      "error": "HTTP 503"
     },
     {
       "name": "Google News: shooting attack",
-      "ok": true,
-      "received": 100,
-      "error": null
+      "ok": false,
+      "received": 0,
+      "error": "HTTP 503"
     },
     {
       "name": "Google News: protest Poland",
-      "ok": true,
-      "received": 100,
-      "error": null
+      "ok": false,
+      "received": 0,
+      "error": "HTTP 503"
     },
     {
       "name": "Google News: cyberattack bank",
-      "ok": true,
-      "received": 100,
-      "error": null
+      "ok": false,
+      "received": 0,
+      "error": "HTTP 503"
     },
     {
       "name": "Google News: Krakow OR Kraków OR Warsaw",
-      "ok": true,
-      "received": 100,
-      "error": null
+      "ok": false,
+      "received": 0,
+      "error": "HTTP 503"
     },
     {
       "name": "GDELT: Krakow OR Kraków OR Warsaw OR Warszawa",
@@ -125,15 +125,15 @@
     },
     {
       "name": "GDELT: cyberattack (bank OR banking)",
-      "ok": false,
-      "received": 0,
-      "error": "fetch failed"
+      "ok": true,
+      "received": 20,
+      "error": null
     },
     {
       "name": "GDELT: protest (Warsaw OR Krakow OR Poland)",
-      "ok": true,
-      "received": 4,
-      "error": null
+      "ok": false,
+      "received": 0,
+      "error": "HTTP 429"
     }
   ],
   "items": [
