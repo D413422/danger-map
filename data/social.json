@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T02:44:01.591Z",
+  "generatedAt": "2026-12-22T10:20:03.560Z",
   "windowDays": 7,
   "note": "Неофіційні сигнали з публічних сторінок. Кожен запис має мітку «неперевірений сигнал». Текст — уривок джерела, не переказ.",
   "sources": [
@@ -7,7 +7,7 @@
       "name": "Telegram @suspilnenews",
       "platform": "telegram",
       "ok": true,
-      "received": 2,
+      "received": 1,
       "error": null
     },
     {
@@ -56,7 +56,7 @@
       "name": "Telegram @generalstaffzsu",
       "platform": "telegram",
       "ok": true,
-      "received": 1,
+      "received": 0,
       "error": null
     },
     {
@@ -105,7 +105,7 @@
       "name": "Telegram @bbcrussian",
       "platform": "telegram",
       "ok": true,
-      "received": 4,
+      "received": 2,
       "error": null
     },
     {
@@ -126,21 +126,21 @@
       "name": "Telegram @radiosvoboda",
       "platform": "telegram",
       "ok": true,
-      "received": 2,
+      "received": 0,
       "error": null
     },
     {
       "name": "Telegram @wartranslated",
       "platform": "telegram",
       "ok": true,
-      "received": 2,
+      "received": 0,
       "error": null
     },
     {
       "name": "Telegram @rian_ru",
       "platform": "telegram",
       "ok": true,
-      "received": 0,
+      "received": 2,
       "error": null
     },
     {
@@ -182,7 +182,7 @@
       "name": "Mastodon #explosion",
       "platform": "mastodon",
       "ok": true,
-      "received": 36,
+      "received": 38,
       "error": null
     },
     {
@@ -196,7 +196,7 @@
       "name": "Mastodon #ukraine",
       "platform": "mastodon",
       "ok": true,
-      "received": 2,
+      "received": 1,
       "error": null
     },
     {
@@ -237,12 +237,12 @@
   ],
   "items": [
     {
-      "id": "s-22e301b0413d",
-      "text": "📰 SES aviation completes first flight following resumption of aeromedical evacuation, transporting two patients to Poland – Interior Ministry 🔗 https:// censor.net/en/news/4039863/ses -aviation-completes-first-flight-following-resumption-of-aeromedical-evacuation-transporting-two # News # RussianInvasion # RussianWar # Ukraine",
-      "url": "https://masto.ai/@ukraine/117827603810703282",
+      "id": "s-8f1c45a9eff3",
+      "text": "Malaya Tokmachka, repeatedly declared “liberated” by Gerasimov, turned out to be not “liberated” enough. The Russian military continues to storm it and die en masse in disastrous attacks @kazansky2017 #Ukraine #UkraineWar #Ukraine",
+      "url": "https://en.tg.anyfeed.cc/post/ButusovPlus-35715",
       "platform": "mastodon",
-      "author": "ukraine@masto.ai",
-      "published": "2026-12-22T02:29:12.000Z",
+      "author": "ButusovPlus@en.tg.anyfeed.cc",
+      "published": "2026-12-22T10:08:01.000Z",
       "date": "2026-12-22",
       "geocode": {
         "lat": 49.16,
@@ -251,6 +251,105 @@
         "country": "UA",
         "precision": "країна"
       },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-ebe19ec41b4c",
+      "text": "Festnahme nach Handgranatenexplosion in Augsburg https://www. diebayern.de/justiz/festnahme- nach-handgranatenexplosion-in-augsburg-3214835?utm_source=Mastodon&utm_medium=dpa&utm_content=textlink # Kriminalität # Bayern # Explosion # Deutschland # Nordrhein -Westfalen # Augsburg",
+      "url": "https://muenchen.social/@diebayern/117829325137435116",
+      "platform": "mastodon",
+      "author": "diebayern@muenchen.social",
+      "published": "2026-12-22T09:46:57.000Z",
+      "date": "2026-12-22",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-e719049b92a0",
+      "text": "Россия не меняет свою позицию по перемирию на Украине на фоне ударов ВСУ по Крымскому мосту, прекращение огня подтверждено, сообщил Песков. Другие тезисы: 🔹 Россия, как и сама Сербия, решительно отвергает любые обвинения в адрес Москвы о причастности ко взрыву на сербском оборонном заводе. 🔹 Никаких инициатив со стороны Германии о диалоге по поводу политической и военной поддержке Киева не посту",
+      "url": "https://t.me/rian_ru/352084",
+      "platform": "telegram",
+      "author": "РИА Новости",
+      "published": "2026-12-22T09:25:44.000Z",
+      "date": "2026-12-22",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-82ccfa20c5aa",
+      "text": "Saale-Holzland (ots) - Montagmorgen befuhr eine 42-jährige Fahrzeugführerin die K115 in Richtung Rausdorf. Folglich wechselte ein Reh die Fahrbahn und ein Zusammenstoß konnte nicht mehr verhindert werden. Durch die Kollision verendete das Ree and ... https://www. presseportal.de/blaulicht/pm/1 26722/6414862 # Explosion # Reh # Transport # Verkehrsunglück # Zusammenstoß",
+      "url": "https://freie-re.de/@blaulicht/117828949605570002",
+      "platform": "mastodon",
+      "author": "blaulicht@freie-re.de",
+      "published": "2026-12-22T08:11:27.000Z",
+      "date": "2026-12-22",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-08b0cb8b7ace",
+      "text": "Karlsruhe (ots) - Schwere Verbrennungen, Verätzungen, der Verlust von Gliedmaßen oder des Augenlichts, was als ausgelassene Silvesterfeier beginnt kann bei der Verwendung nicht zugelassener Feuerwerkskörper schwerwiegende Folgen haben. ... https://www. presseportal.de/blaulicht/pm/1 21249/6414833 # Ausland # BAM # Behörde # CEKennzeichnung # Deutschland # Explosion # Feuerwerk # Feuerwerkskörper #",
+      "url": "https://freie-re.de/@blaulicht/117828822904897943",
+      "platform": "mastodon",
+      "author": "blaulicht@freie-re.de",
+      "published": "2026-12-22T07:39:14.000Z",
+      "date": "2026-12-22",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-a61780b4a342",
+      "text": "There are 686 days until the next theoretical Presidential Election and 760 days until the next optional Inauguration Day. Presidency/Regime progress: █████▒▒▒▒▒ 50% Until Next Inauguration : ████▒▒▒▒▒▒ 48% #protest Trump Action Tracker | Keeping...",
+      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:r73kjlwfdyge5x2laitip3pc/post/3n5aicfuze72v",
+      "platform": "mastodon",
+      "author": "uspol.skyfleet.blue@bsky.brid.gy",
+      "published": "2026-12-22T07:03:03.026Z",
+      "date": "2026-12-22",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-3cd3a4fc9845",
+      "text": "❗️ Теракт в Подмосковье предотвратили силовики – мужчина по указке Киева хотел взорвать бомбу на одной из железнодорожных станций. Главное: 🔹 Взрывчатку массой в 1,5 килограмма, по данным ФСБ, он планировал установить на стреловом железнодорожном кране. 🔹 Его задержали, бомбу своевременно обезвредили, ущерба нет. 🔹 Мужчина стал жертвой мошеннической схемы. Ему позвонили якобы сотрудники ФСБ и з",
+      "url": "https://t.me/rian_ru/352077",
+      "platform": "telegram",
+      "author": "РИА Новости",
+      "published": "2026-12-22T06:45:19.000Z",
+      "date": "2026-12-22",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-40c6f44d10b1",
+      "text": "Altenburg (ots) - Altenburg. Unbekannte Täter beschädigten am Montagabend (21.12.2025) eine Briefkastenanlage in der Hempelstraße in Altenburg. Gegen 18:35 Uhr brachten die Unbekannten an der Briefkastenanlage eines Mehrfamilienhauses ein bislang ... https://www. presseportal.de/blaulicht/pm/1 26720/6414812 # Explosion # Invalidität # LPIG",
+      "url": "https://freie-re.de/@blaulicht/117828578528105123",
+      "platform": "mastodon",
+      "author": "blaulicht@freie-re.de",
+      "published": "2026-12-22T06:37:05.000Z",
+      "date": "2026-12-22",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-250eae281af5",
+      "text": "CW: Occasional Foul Language. Always Political. If there’s two things we learned over the past weekend, it’s that: a) The GOP’s billionaire astroturfing campaign can’t compete with the people-powered energy of No Kings, and b) Nobody likes JD Vance Link: https:// bsky.app/profile/50501movement .bsky.social/post/3n5a3z374f22z ---------------------------- Reposted from 50501: The People's Movement J",
+      "url": "https://hear-me.social/@alt50501/117827820557646425",
+      "platform": "mastodon",
+      "author": "alt50501@hear-me.social",
+      "published": "2026-12-22T03:24:19.000Z",
+      "date": "2026-12-22",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-28eed4e8f8e2",
+      "text": "There are 686 days until the next theoretical Presidential Election and 760 days until the next optional Inauguration Day. Presidency/Regime progress: █████▒▒▒▒▒ 50% Until Next Inauguration : ████▒▒▒▒▒▒ 48% #protest Trump Action Tracker | Keeping...",
+      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:r73kjlwfdyge5x2laitip3pc/post/3n5a2vatqnj2w",
+      "platform": "mastodon",
+      "author": "uspol.skyfleet.blue@bsky.brid.gy",
+      "published": "2026-12-22T03:03:02.893Z",
+      "date": "2026-12-22",
+      "geocode": null,
       "confidence": "неперевірений сигнал"
     },
     {
@@ -273,23 +372,6 @@
       "published": "2026-12-22T00:52:08.000Z",
       "date": "2026-12-22",
       "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-6d56d609c4ee",
-      "text": "У Сумах чути вибухи, повідомили кореспонденти Суспільного. #Ukraine #Україна #News #Новини",
-      "url": "https://tg.anyfeed.cc/post/suspilnenews-81392",
-      "platform": "mastodon",
-      "author": "suspilnenews@tg.anyfeed.cc",
-      "published": "2026-12-22T00:52:08.000Z",
-      "date": "2026-12-22",
-      "geocode": {
-        "lat": 49.16,
-        "lon": 31.253,
-        "place": "Україна",
-        "country": "UA",
-        "precision": "країна"
-      },
       "confidence": "неперевірений сигнал"
     },
     {
@@ -429,23 +511,6 @@
       "published": "2026-12-21T19:20:16.000Z",
       "date": "2026-12-21",
       "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-665e25bcfaa7",
-      "text": "В Україні відновили аеромедичну евакуацію пацієнтів за кордон. Першим рейсом літак ДСНС сьогодні доправив до Польщі двох людей, які потребували невідкладної медичної допомоги. Про це повідомили в МОЗ. З польського хабу програми MEDEVAC пацієнтів направили на лікування до однієї з європейських країн. Надалі авіацію ДСНС також залучатимуть для термінового транспортування важкохворих між лікарнями та",
-      "url": "https://t.me/suspilnenews/81384",
-      "platform": "telegram",
-      "author": "СУСПІЛЬНЕ НОВИНИ",
-      "published": "2026-12-21T19:05:44.000Z",
-      "date": "2026-12-21",
-      "geocode": {
-        "lat": 49.16,
-        "lon": 31.253,
-        "place": "Україна",
-        "country": "UA",
-        "precision": "країна"
-      },
       "confidence": "неперевірений сигнал"
     },
     {
@@ -595,23 +660,6 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-7ef148e3102e",
-      "text": "ЕС примет участие в расследовании взрыва на оборонном заводе в Сербии из-за подозрений в причастности ГРУ. Число погибших выросло до 17 человек Группа европейских следователей и прокуроров прибывают в Сербию, чтобы помочь установить причину взрыва на военном заводе Prva Iskra в поселке Барич под Белградом. Об этом сообщает The Guardian со ссылкой на сербскую прокуратуру. Великобритания и США также",
-      "url": "https://t.me/radiosvoboda/108556",
-      "platform": "telegram",
-      "author": "Radio Svoboda",
-      "published": "2026-12-21T16:30:47.000Z",
-      "date": "2026-12-21",
-      "geocode": {
-        "lat": 39.526,
-        "lon": -99.143,
-        "place": "США",
-        "country": "US",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
       "id": "s-7d28fa3c1797",
       "text": "Saarbrücken (ots) - Am heutigen Montag, 21. Dezember 2026, kam es um kurz vor 10:00 Uhr am Ortseingang von Eschringen zu einem Verkehrsunfall, bei dem eine 53-jährige Pkw-Führerin schwer verletzt wurde. Nach derzeitigem Ermittlungsstand befuhr ... https://www. presseportal.de/blaulicht/pm/1 38303/6414733 # Explosion # Invalidität # Personenkraftwagen # Transport # Unfall # Verkehrsbericht # Verkeh",
       "url": "https://freie-re.de/@blaulicht/117825232751128631",
@@ -640,17 +688,6 @@
       "platform": "mastodon",
       "author": "blaulicht@freie-re.de",
       "published": "2026-12-21T16:05:49.000Z",
-      "date": "2026-12-21",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-23736d8b6656",
-      "text": "🔴 В Запорожье в результате российских ударов пострадали 12 человек Днем 21 декабря Запорожье подверглось серии атак, в результате которых ранения получили не менее 12 человек. Об этом сообщил глава областной военной администрации Михаил Семикин. По данным областной военной администрации, удары пришлись по нескольким районам города. В Вознесенском районе ранен 66-летний мужчина. Взрывной волной и ",
-      "url": "https://t.me/radiosvoboda/108553",
-      "platform": "telegram",
-      "author": "Radio Svoboda",
-      "published": "2026-12-21T15:39:58.000Z",
       "date": "2026-12-21",
       "geocode": null,
       "confidence": "неперевірений сигнал"
@@ -1001,17 +1038,6 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-fa30233806a0",
-      "text": "📹 В Ливане прошли крупные протесты сторонников «Хезболы». 🔗 Сайт без VPN | YouTube | Рассылка | Что делать, если не работает сайт",
-      "url": "https://t.me/bbcrussian/102673",
-      "platform": "telegram",
-      "author": "BBC News Russian",
-      "published": "2026-12-21T12:16:01.000Z",
-      "date": "2026-12-21",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
       "id": "s-4570cfc6f53e",
       "text": "The moon, the sun and a Santa fun run: photos of the day – Monday https://www. theguardian.com/news/gallery/2 026/dec/21/the-moon-the-sun-and-a-santa-fun-run-photos-of-the-day-monday # news # uk # theguardian # Protest # Photography # Santa",
       "url": "https://twitoot.com/@theguardian/117824233883294688",
@@ -1084,17 +1110,6 @@
       "platform": "mastodon",
       "author": "blaulicht@freie-re.de",
       "published": "2026-12-21T09:55:09.000Z",
-      "date": "2026-12-21",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-d4ba6e050fc2",
-      "text": "Европейские следователи прибывают в Сербию, чтобы помочь установить причину взрыва на военном заводе в Бариче В Сербии с понедельника будет находиться группа европейских следователей и прокуроров, они должны помочь установить причины взрыва на заводе по производству взрывчатки в городе Бариче под Белградом, в результате которого погибли 16 человек и более 1700 были ранены. В последние дни нескольк",
-      "url": "https://t.me/bbcrussian/102669",
-      "platform": "telegram",
-      "author": "BBC News Russian",
-      "published": "2026-12-21T09:54:51.000Z",
       "date": "2026-12-21",
       "geocode": null,
       "confidence": "неперевірений сигнал"
@@ -1202,40 +1217,6 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-ffa54fe7435d",
-      "text": "Aus dem Liveticker: [22:42] Uns hat gerade erreicht, dass am Dorfplatz für die nächsten sieben Tage eine Mahnwache angemeldet wurde. Geht gerne hin und unterstützt die Leute. Es braucht vor allem Support, um die Mahnwache über Nacht mit der Anmeldung aufrecht zu erhalten. Liveticker: https:// rigaer94.aktionsticker.org/ # R94 # Rigaer94 # Berlin # Protest # Mahnwache # MaWaR94 # MaWaRigaer94",
-      "url": "https://muenchen.social/@drueckeberger/117823249066940829",
-      "platform": "mastodon",
-      "author": "drueckeberger@muenchen.social",
-      "published": "2026-12-21T08:01:44.000Z",
-      "date": "2026-12-21",
-      "geocode": {
-        "lat": 52.52,
-        "lon": 13.405,
-        "place": "Берлін",
-        "country": "DE",
-        "precision": "місто"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-060630c3b3c3",
-      "text": "Aus dem Liveticker: [19:06] Kommt zur offenen Nachbar*innenschafts-Versammlung am 22.12. um 19 Uhr in der Voigtstraße 36. Verbreitet die Einladung gerne weiter. Gemeinsam organisiert kämpfen! Liveticker: https:// rigaer94.aktionsticker.org/ # R94 # Rigaer94 # Berlin # Nachbarschaft # Protest",
-      "url": "https://muenchen.social/@drueckeberger/117823242618058910",
-      "platform": "mastodon",
-      "author": "drueckeberger@muenchen.social",
-      "published": "2026-12-21T08:00:05.000Z",
-      "date": "2026-12-21",
-      "geocode": {
-        "lat": 52.52,
-        "lon": 13.405,
-        "place": "Берлін",
-        "country": "DE",
-        "precision": "місто"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
       "id": "s-f9bfc6556654",
       "text": "https://www. t-online.de/nachrichten/deutsc hland/innenpolitik/id_100457190/cdu-chef-friedrich-merz-will-cannabis-bei-regierungsuebernahme-verbieten.html \" 💣 # Explosion von 💥 # Kriminalität \" # FriedrichMerz will 🌱 # Cannabis wieder ⛔ # verbieten # followthemoney # FinCENFiles # warondrugs # Cannabis # Narrativ # SystemProhibition # Hanf # bigpicture # Drogenpolitik # Anslinger # Nixon # Geldw",
       "url": "https://mastodon.social/@Karl_Theodor/117823145688008261",
@@ -1253,17 +1234,6 @@
       "platform": "mastodon",
       "author": "blaulicht@freie-re.de",
       "published": "2026-12-21T07:15:35.000Z",
-      "date": "2026-12-21",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-637f02455fad",
-      "text": "There are 687 days until the next theoretical Presidential Election and 761 days until the next optional Inauguration Day. Presidency/Regime progress: █████▒▒▒▒▒ 50% Until Next Inauguration : ████▒▒▒▒▒▒ 47% #protest Trump Action Tracker | Keeping...",
-      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:r73kjlwfdyge5x2laitip3pc/post/3n55xtiocnp2k",
-      "platform": "mastodon",
-      "author": "uspol.skyfleet.blue@bsky.brid.gy",
-      "published": "2026-12-21T07:03:03.292Z",
       "date": "2026-12-21",
       "geocode": null,
       "confidence": "неперевірений сигнал"
@@ -1353,62 +1323,6 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-b4873f1d2f1f",
-      "text": "Destroyed Serbian TNT Maker Was Among Russia’s Potential Targets An explosives factory in Serbia, where 16 people died and more than 1,700 were injured following a series of blasts last weekend, was on a Russian intelligence list of potential targets, according to people briefed on the matter. The people, who spoke on condition of anonymity discussing private matters, cautioned that being on the l",
-      "url": "https://piefed.social/c/world@lemmy.world/p/2752576/destroyed-serbian-tnt-maker-was-among-russias-potential-targets",
-      "platform": "mastodon",
-      "author": "green@piefed.social",
-      "published": "2026-12-20T20:57:58.503Z",
-      "date": "2026-12-20",
-      "geocode": {
-        "lat": 44.222,
-        "lon": 20.789,
-        "place": "Сербія",
-        "country": "RS",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-e10cac47e66c",
-      "text": "Destroyed Serbian TNT Maker Was Among Russia’s Potential Targets An explosives factory in Serbia, where 16 people died and more than 1,700 were injured following a series of blasts last weekend, was on a Russian intelligence list of potential targets, according to people briefed on the matter. The people, who spoke on condition of anonymity discussing private matters, cautioned that being on the l",
-      "url": "https://piefed.social/c/europe@feddit.org/p/2752559/destroyed-serbian-tnt-maker-was-among-russias-potential-targets",
-      "platform": "mastodon",
-      "author": "green@piefed.social",
-      "published": "2026-12-20T20:53:18.369Z",
-      "date": "2026-12-20",
-      "geocode": {
-        "lat": 44.222,
-        "lon": 20.789,
-        "place": "Сербія",
-        "country": "RS",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-369579bb3fee",
-      "text": "Cyber Boroshno analysts have visualized how the overnight attack on the Kerch Bridge on December 20 was built. The logic was simple, break the air defense first and only then hit the bridge. Decoys made crews fire at false targets, drones clogged guidance channels and strike drones hit the systems themselves, all at once. The General Staff says Pantsir and S-400 systems were hit. Once the defense ",
-      "url": "https://t.me/wartranslated/21260",
-      "platform": "telegram",
-      "author": "WarTranslated",
-      "published": "2026-12-20T16:21:42.000Z",
-      "date": "2026-12-20",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-576f22b66d19",
-      "text": "Video of the launch of FP-5 Flamingo missiles that took part in the overnight attack on the Kerch Bridge.",
-      "url": "https://t.me/wartranslated/21258",
-      "platform": "telegram",
-      "author": "WarTranslated",
-      "published": "2026-12-20T14:51:22.000Z",
-      "date": "2026-12-20",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
       "id": "s-c8ec9bb164cf",
       "text": "Американська розвідка вважає ГРУ РФ відповідальним за масштабні вибухи на оборонному підприємстві Prva Iskra у сербському Баричі , які сталися 12 грудня 2026 року. Про це повідомляє The New York Times із посиланням на джерела в американських та союзних розвідувальних структурах. Внаслідок вибухів загинули щонайменше 16 людей, понад 1700 постраждали. Цікаво, що зараз думають про «російсько-сербське",
       "url": "https://t.me/informnapalm/29236",
@@ -1422,23 +1336,6 @@
         "place": "Нью-Йорк",
         "country": "US",
         "precision": "місто"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-5747c0e7c559",
-      "text": "🔥 Сили оборони уразили «Ільський», один із найбільших НПЗ на півдні рф Увечері 18 грудня та в ніч на 19 грудня в Сєверському районі Краснодарського краю пролунали численні вибухи й спалахнули пожежі. Завод, що щороку переробляє близько 6,6 млн тонн нафти, забезпечує паливом російську армію. 💥 «Ільський» випускає бензин, дизель та інші нафтопродукти, які рф використовує у війні проти України. Ура",
-      "url": "https://t.me/GeneralStaffZSU/43234",
-      "platform": "telegram",
-      "author": "Генеральний штаб ЗСУ",
-      "published": "2026-12-19T13:06:21.000Z",
-      "date": "2026-12-19",
-      "geocode": {
-        "lat": 49.16,
-        "lon": 31.253,
-        "place": "Україна",
-        "country": "UA",
-        "precision": "країна"
       },
       "confidence": "неперевірений сигнал"
     }
