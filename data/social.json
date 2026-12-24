@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T01:32:23.933Z",
+  "generatedAt": "2026-12-24T10:29:06.026Z",
   "windowDays": 7,
   "note": "Неофіційні сигнали з публічних сторінок. Кожен запис має мітку «неперевірений сигнал». Текст — уривок джерела, не переказ.",
   "sources": [
@@ -7,7 +7,7 @@
       "name": "Telegram @suspilnenews",
       "platform": "telegram",
       "ok": true,
-      "received": 1,
+      "received": 2,
       "error": null
     },
     {
@@ -105,7 +105,7 @@
       "name": "Telegram @bbcrussian",
       "platform": "telegram",
       "ok": true,
-      "received": 4,
+      "received": 3,
       "error": null
     },
     {
@@ -140,7 +140,7 @@
       "name": "Telegram @rian_ru",
       "platform": "telegram",
       "ok": true,
-      "received": 1,
+      "received": 2,
       "error": null
     },
     {
@@ -176,13 +176,13 @@
       "platform": "reddit",
       "ok": false,
       "received": 0,
-      "error": "HTTP 429"
+      "error": "HTTP 404"
     },
     {
       "name": "Mastodon #explosion",
       "platform": "mastodon",
       "ok": true,
-      "received": 39,
+      "received": 40,
       "error": null
     },
     {
@@ -196,7 +196,7 @@
       "name": "Mastodon #ukraine",
       "platform": "mastodon",
       "ok": true,
-      "received": 10,
+      "received": 9,
       "error": null
     },
     {
@@ -237,63 +237,12 @@
   ],
   "items": [
     {
-      "id": "s-1892da04015d",
-      "text": "📰 Leningrad Region has come under missile attack for first time since start of Russia’s war against Ukraine 🔗 https:// censor.net/en/news/4040247/len ingrad-region-has-come-under-missile-attack-for-first-time-since-start-of-russia-s-war-against # News # RussianInvasion # RussianWar # Ukraine",
-      "url": "https://masto.ai/@ukraine/117838646907124562",
+      "id": "s-ed7eb9a9ae51",
+      "text": "KYIV POST: Russia Sends 52 Drones at Ukraine Before Christmas Ceasefire Takes Hold https://www. kyivpost.com/post/93832 Russia attacked Ukraine with 52 drones on Wednesday evening, shortly before a 48-hour Christmas ceasefire took effect. No new launches had been reported as of Thursday morning, while Kyiv says it is ready to extend the truce beyond the holiday period. # Ukraine",
+      "url": "https://mstdn.social/@ukrdef/117840812337463509",
       "platform": "mastodon",
-      "author": "ukraine@masto.ai",
-      "published": "2026-12-24T01:17:36.000Z",
-      "date": "2026-12-24",
-      "geocode": {
-        "lat": 49.16,
-        "lon": 31.253,
-        "place": "Україна",
-        "country": "UA",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-784dc2d19106",
-      "text": "Uh, why? Exclusive: Zelensky says he warned Putin's friend Trump hours before massive Russian attack https://www. axios.com/2026/12/23/zelensky- warned-trump-russian-attack-ceasefire # Trussia # Trump # Russia # Ukraine # Christmas # attack",
-      "url": "https://mastodon.social/@SteveThompson/117838579404316041",
-      "platform": "mastodon",
-      "author": "SteveThompson",
-      "published": "2026-12-24T01:00:26.601Z",
-      "date": "2026-12-24",
-      "geocode": {
-        "lat": 49.16,
-        "lon": 31.253,
-        "place": "Україна",
-        "country": "UA",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-dcdb5917c4f9",
-      "text": "il manifesto: Raid alla vigilia della tregua di Natale: uccisi 16 ucraini Mancavano poche ore alla prima delle mini-tregue natalizie tra Russia e Ucraina, ma i raid russi non sono stati per questo meno violenti. Al contrario: fonti ucraine parlano di sei […] The post Raid alla vigilia della tregua di Natale: uccisi 16 ucraini first appeared on il manifesto. Attack ahead of the Christmas truce: 16 ",
-      "url": "https://mastodon.ozioso.online/@ItalianNews/117838578264274759",
-      "platform": "mastodon",
-      "author": "ItalianNews@mastodon.ozioso.online",
-      "published": "2026-12-24T01:00:09.000Z",
-      "date": "2026-12-24",
-      "geocode": {
-        "lat": 61.699,
-        "lon": 99.728,
-        "place": "Росія",
-        "country": "RU",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-df62883f27a2",
-      "text": "A 48-hour Christmas ceasefire was due to start in Ukraine on Wednesday night, after a day of deadly Russian strikes. Ukrainian officials say at least 17 people were killed across the country. President Zelenskyy says Russia fired 76 missiles and more than 240 attack drones, starting late Tuesday. Russia's Defence Ministry says the ceasefire is in effect. When this story was written, Kyiv had not c",
-      "url": "https://social.i47i.cc/@i47i/statuses/01MAJRBM30TZVMZ2NS3GJ3X033",
-      "platform": "mastodon",
-      "author": "i47i@social.i47i.cc",
-      "published": "2026-12-24T00:49:00.000Z",
+      "author": "ukrdef@mstdn.social",
+      "published": "2026-12-24T10:28:18.000Z",
       "date": "2026-12-24",
       "geocode": {
         "lat": 50.4501,
@@ -305,40 +254,108 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-ec5262091d84",
-      "text": "🔴 Air Alert / Missile Attack | 9/10 🇺🇦 Air Alert Across Ukraine Before Holidays - Ukrainian Drones Strike Rostov (RF) Minutes before the holiday ceasefire began, Ukraine launched several drones at Rostov-on-Don (RF), causing a massive fire. Simultaneously, residents of Dnipro celebrated the start of the ceasefire with fireworks. # OSINT # NewsGroup # Ukraine # Ceasefire # DroneStrike # Rostov",
-      "url": "https://social.vir.group/@analytics/117838530086742748",
+      "id": "s-c8125616cf74",
+      "text": "From https:// t.me/noelreportsofficial # Russian losses per 24/12/26 reported by the # Ukrainian_General_Staff +1448 men +33 tanks (!! - mech assault near # Mala_Tokmachka ) +52 # ACVs (!! ^) +17 artillery +990 # UAVs +3 # GRCs +37 cruise missiles # Ukraine 's air force said it shot down 40 enemy drones between 18:00 and 23:00 on 23 December. The attack included 52 # Shahed drones, # Gerbera drone",
+      "url": "https://mastodon.online/@kardinal691/117840800893440110",
       "platform": "mastodon",
-      "author": "analytics@social.vir.group",
-      "published": "2026-12-24T00:47:54.000Z",
+      "author": "kardinal691@mastodon.online",
+      "published": "2026-12-24T10:25:23.000Z",
       "date": "2026-12-24",
       "geocode": {
-        "lat": 48.4647,
-        "lon": 35.0462,
-        "place": "Дніпро",
+        "lat": 49.16,
+        "lon": 31.253,
+        "place": "Україна",
+        "country": "UA",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-e4fd83444764",
+      "text": "У Запоріжжі лунає повітряна тривога та палає автівка після звуку вибуху. #Ukraine #UkraineWar #Україна",
+      "url": "https://tg.anyfeed.cc/post/ukrbavovna-32250",
+      "platform": "mastodon",
+      "author": "ukrbavovna@tg.anyfeed.cc",
+      "published": "2026-12-24T10:15:26.000Z",
+      "date": "2026-12-24",
+      "geocode": {
+        "lat": 49.16,
+        "lon": 31.253,
+        "place": "Україна",
+        "country": "UA",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-b05e501c1e87",
+      "text": "# russia 's crude # oil # output has dropped to the lowest in almost a quarter century due to # Ukraine 's # attacks on its # refineries . https://www. bloomberg.com/news/articles/20 26-12-21/refinery-attacks-force-russia-to-cut-oil-output-to-23-year-low",
+      "url": "https://mastodon.social/@uatribune/117840754809378232",
+      "platform": "mastodon",
+      "author": "uatribune",
+      "published": "2026-12-24T10:13:40.619Z",
+      "date": "2026-12-24",
+      "geocode": {
+        "lat": 49.16,
+        "lon": 31.253,
+        "place": "Україна",
+        "country": "UA",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-cdd848f616c2",
+      "text": "російські виродки очікувано порушують «перемирʼя» — у Запоріжжі триває повітряна тривога. Перед цим Повітряні сили попереджали про рух дрона у напрямку міста. Згодом пролунав вибух. Місцеві телеграм-канали пишуть, що після удару FPV-дрона палає автівка. #Ukraine #Україна #UkraineWar",
+      "url": "https://tg.anyfeed.cc/post/ssternenko-67655",
+      "platform": "mastodon",
+      "author": "ssternenko@tg.anyfeed.cc",
+      "published": "2026-12-24T10:13:08.000Z",
+      "date": "2026-12-24",
+      "geocode": {
+        "lat": 49.16,
+        "lon": 31.253,
+        "place": "Україна",
+        "country": "UA",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-7e8280047a31",
+      "text": "🔴 Energy Infrastructure Attack | 9/10 🇺🇦 Power situation deteriorates on left bank of Kyiv after shelling Power situation on left bank of Kyiv has worsened after shelling. Emergency outages introduced in Dnipropetrovsk and Kharkiv Oblasts. Disruptions reported for consumers in Donetsk, Zaporizhzhia, and Poltava Oblasts. # OSINT # NewsGroup # Ukraine # EnergyAttack # CriticalInfrastructure # Kyi",
+      "url": "https://social.vir.group/@analytics/117840749785323946",
+      "platform": "mastodon",
+      "author": "analytics@social.vir.group",
+      "published": "2026-12-24T10:12:23.000Z",
+      "date": "2026-12-24",
+      "geocode": {
+        "lat": 49.9935,
+        "lon": 36.2304,
+        "place": "Харків",
         "country": "UA",
         "precision": "місто"
       },
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-0358eca053c6",
-      "text": "“Don’t assume the skies are unguarded”: Air Force officer says air defenses are working in Zaporizhzhia Russian forces have deployed more than 800 aerial attack assets against Zaporizhzhia over the past two weeks, but the city’s airspace remains protected, with Ukrainian air defenses achieving notable results. ukrinform.net/rubric-ato/4198367-dont-assume-the-skies-are-unguarded-air-force-officer-s",
-      "url": "https://www.ukrinform.net/rubric-ato/4198367-dont-assume-the-skies-are-unguarded-air-force-officer-says-air-defenses-are-working-in-zaporizhzhia.html",
-      "platform": "mastodon",
-      "author": "Ukrinform@rss.anyfeed.cc",
-      "published": "2026-12-24T00:37:00.000Z",
+      "id": "s-047283c0c3d3",
+      "text": "У Запоріжжі сьогодні було чутно вибухи попри режим припинення вогню, який триває з 23:00 23 грудня. Про це повідомили кореспонденти Суспільного. У місті триває повітряна тривога. Раніше Повітряні сили попередили про рух безпілотника в напрямку Запоріжжя зі сходу.",
+      "url": "https://t.me/suspilnenews/81536",
+      "platform": "telegram",
+      "author": "СУСПІЛЬНЕ НОВИНИ",
+      "published": "2026-12-24T10:07:30.000Z",
       "date": "2026-12-24",
       "geocode": null,
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-fe66c22c3383",
-      "text": "Студентський рух Сербії визначився з кандидатурою нового прем'єр-міністра: що він говорив про Україну Майже через два місяці після своєї історичної перемоги на виборах сербський студентський рух висунув кандидатуру колишнього голови центрального банку країни Деяна Шошкича на посаду прем'єр-міністра, повідомляє The Guardian. Голосування, яке відбулося в середу, стало черговим етапом масштабних полі",
-      "url": "https://zn.ua/ukr/europe/studentskij-rukh-serbiji-viznachivsja-z-kandidaturoju-novoho-premjer-ministra-shcho-vin-hovoriv-pro-ukrajinu.html",
+      "id": "s-09893d0220cf",
+      "text": "У Запоріжжі сьогодні було чутно вибухи попри режим припинення вогню, який триває з 23:00 23 грудня. Про це повідомили кореспонденти Суспільного. У місті триває повітряна тривога. Раніше Повітряні сили попередили про рух безпілотника в напрямку Запоріжжя зі сходу. #Ukraine #Україна #News #Новини",
+      "url": "https://tg.anyfeed.cc/post/suspilnenews-81536",
       "platform": "mastodon",
-      "author": "zn_ua@rss.anyfeed.cc",
-      "published": "2026-12-24T00:35:31.000Z",
+      "author": "suspilnenews@tg.anyfeed.cc",
+      "published": "2026-12-24T10:07:30.000Z",
       "date": "2026-12-24",
       "geocode": {
         "lat": 49.16,
@@ -350,12 +367,12 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-5011893212eb",
-      "text": "📰 Russian attack damages power line in Myrhorod: power outages reported 🔗 https:// censor.net/en/news/4040269/rus sian-attack-damages-power-line-in-myrhorod-power-outages-reported # News # RussianInvasion # RussianWar # Ukraine",
-      "url": "https://masto.ai/@ukraine/117838476587972218",
+      "id": "s-ceccc8e85211",
+      "text": "У Запоріжжі триває повітряна тривога. Перед цим у місті пролунав вибух. Палає автівка. #Ukraine #Україна #Новини",
+      "url": "https://tg.anyfeed.cc/post/lachentyt-71272",
       "platform": "mastodon",
-      "author": "ukraine@masto.ai",
-      "published": "2026-12-24T00:34:17.000Z",
+      "author": "lachentyt@tg.anyfeed.cc",
+      "published": "2026-12-24T10:05:34.000Z",
       "date": "2026-12-24",
       "geocode": {
         "lat": 49.16,
@@ -367,46 +384,23 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-38e015cbd3f1",
-      "text": "\"Donald Trump revealed Wednesday that he had unsuccessfully tried to persuade Russia not to launch an attack on # Ukraine after Ukrainian President Volodymyr # Zelensky alerted him to the possibility of a major Russian offensive ahead of # Christmas .\" # Ukrainewar # USpol # NoKings https://www. yahoo.com/news/politics/articl es/trump-says-putin-ignored-plea-203416735.html",
-      "url": "https://universeodon.com/@JaZone/117838466276226782",
+      "id": "s-f15a417cfeff",
+      "text": "Idar-Oberstein (ots) - Am Mittwoch, den 23.12.2026, ereignete sich gegen 11:35 Uhr auf dem Parkplatz des Globus-Getränkecenters ein Verkehrsunfall, bei dem ein 78-jähriger Fußgänger von einem Fahrzeug angefahren wurde. Zur weiteren Abklärung ... https://www. presseportal.de/blaulicht/pm/1 17698/6416073 # Blutalkoholkonzentration # Ermittlungsverfahren # Explosion # Fahrzeug # Fahrzeugführer # Fußg",
+      "url": "https://freie-re.de/@blaulicht/117840610812842008",
       "platform": "mastodon",
-      "author": "JaZone@universeodon.com",
-      "published": "2026-12-24T00:31:40.000Z",
+      "author": "blaulicht@freie-re.de",
+      "published": "2026-12-24T09:37:03.000Z",
       "date": "2026-12-24",
-      "geocode": {
-        "lat": 49.16,
-        "lon": 31.253,
-        "place": "Україна",
-        "country": "UA",
-        "precision": "країна"
-      },
+      "geocode": null,
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-a6e36f73dca3",
-      "text": "🥸 Paarungsdefizit ? 🦸‍♂️ Nop ! 🤏 Greta & Die einzige Person der ick vertraue ( TUI IT Referent, Berlin ) hat mich aus Selbstschutz, vor langer Zeit, aus dem Nest befördert. 🥸 Autistic Variation ? 🦸‍♂️ Maybe - die PIA redet nicht so gerne über mein Portefeuille - Jedenfalls hab ick die Kindergarten-Sozialisation übersprungen. # berlin # jerusalem # game # fedivers # 3sat # antifa # gesellschaf",
-      "url": "https://wehavecookies.social/@dyskalkulie/117838452779402606",
+      "id": "s-34e540d68b79",
+      "text": "Kyiv suffers from power outages on Christmas Eve following massive Russian attack Hourly power-cut schedules covering up to four queues Ukrenergo defines a \"queue\" as a group of consumers and businesses using a specific amount of megawatts. The Dispatch Centre sets the number of queues needed across oblasts to address energy deficits. Critical infrastructure and eligible industrial companies that ",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/24/8069247/",
       "platform": "mastodon",
-      "author": "dyskalkulie@wehavecookies.social",
-      "published": "2026-12-24T00:28:14.000Z",
-      "date": "2026-12-24",
-      "geocode": {
-        "lat": 31.7683,
-        "lon": 35.2137,
-        "place": "Єрусалим",
-        "country": "IL",
-        "precision": "місто"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-2242b02f740c",
-      "text": "📰 Christmas ceasefire to begin at 11:01 p.m. Kyiv time as Russia's mass attack continues 🔗 https:// kyivindependent.com/christmas- ceasefire-to-begin-at-11-01-p-m-kyiv-time-as-russias-mass-attack-continues/ # News # RussianInvasion # RussianWar # Ukraine",
-      "url": "https://masto.ai/@ukraine/117838409211714899",
-      "platform": "mastodon",
-      "author": "ukraine@masto.ai",
-      "published": "2026-12-24T00:17:09.000Z",
+      "author": "pravda_english@rss.anyfeed.cc",
+      "published": "2026-12-24T09:18:00.000Z",
       "date": "2026-12-24",
       "geocode": {
         "lat": 50.4501,
@@ -415,6 +409,133 @@
         "country": "UA",
         "precision": "місто"
       },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-d6d821511f1d",
+      "text": "# Sprengstofffabrik in # Serbien : # Drohnen aus # Moskau verursachten offenbar # Explosion https:// taz.de/Sprengstofffabrik-in-Se rbien/!6240867",
+      "url": "https://mastodon.social/@wernerkeil/117840533340672682",
+      "platform": "mastodon",
+      "author": "wernerkeil",
+      "published": "2026-12-24T09:17:21.257Z",
+      "date": "2026-12-24",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-139052747bb7",
+      "text": "Новогоднюю игрушку, которая тушит елку, если та загорится, изобрели во Франции. Внутри шарика находится петарда – она взрывается, после чего шар работает как огнетушитель. 🔹 Подписаться / Мы в \"Максе\"",
+      "url": "https://t.me/rian_ru/352213",
+      "platform": "telegram",
+      "author": "РИА Новости",
+      "published": "2026-12-24T08:30:09.000Z",
+      "date": "2026-12-24",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-faaf7c6ed1c0",
+      "text": "Kaiserslautern/ Mainz/ Kandel (ots) - Die Bundespolizei warnt vor den Gefahren unsachgemäßer und insbesondere illegaler Pyrotechnik an Silvester. Jedes Jahr führt unvorsichtiger Umgang zu schweren Verletzungen wie Verbrennungen, Knochenbrüchen, ... https://www. presseportal.de/blaulicht/pm/7 0139/6416055 # Bundespolizei # BundespolizeiRheinland -Pfalz # Deutschland # Explosion # Feuerwerk # Feuerw",
+      "url": "https://freie-re.de/@blaulicht/117840234947672346",
+      "platform": "mastodon",
+      "author": "blaulicht@freie-re.de",
+      "published": "2026-12-24T08:01:28.000Z",
+      "date": "2026-12-24",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-3b82b6505543",
+      "text": "Kaiserslautern/ Mainz/ Kandel (ots) - Die Bundespolizei warnt vor den Gefahren unsachgemäßer und insbesondere illegaler Pyrotechnik an Silvester. Jedes Jahr führt unvorsichtiger Umgang zu schweren Verletzungen wie Verbrennungen, Knochenbrüchen, ... https://www. presseportal.de/blaulicht/pm/7 0139/6416055 # Bundespolizei # BundespolizeiRheinlandPfalz # Deutschland # Explosion # Feuerwerk # Feuerwer",
+      "url": "https://freie-re.de/@blaulicht/117840168460745922",
+      "platform": "mastodon",
+      "author": "blaulicht@freie-re.de",
+      "published": "2026-12-24T07:44:33.000Z",
+      "date": "2026-12-24",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-6417ee6ea397",
+      "text": "Lippe (ots) - Ein schwerer Verkehrsunfall ereignete sich am Mittwochabend in Kalletal zwischen Hohenhausen und Herbrechtsdorf. Ein zufällig vorbeifahrender Verkehrsteilnehmer entdeckte ein auf dem Dach liegenden Pkw der auf der Selser Straße von ... https://www. presseportal.de/blaulicht/pm/1 2727/6416048 # Explosion # Gesetz # Invalidität # Klinikum # Personenkraftwagen # Personenschaden # Transp",
+      "url": "https://freie-re.de/@blaulicht/117840036267742290",
+      "platform": "mastodon",
+      "author": "blaulicht@freie-re.de",
+      "published": "2026-12-24T07:10:56.000Z",
+      "date": "2026-12-24",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-4f07267b2a3e",
+      "text": "💥 Explosion in Chemiewerk in China Bei einer Explosion in einem Chemiewerk im Norden Chinas sind mindestens zwei Menschen ums Leben gekommen. Der Vorfall ereignete sich am Mittwochabend in der Stadt Yuncheng in der Provinz Shanxi und löste einen Großbrand aus. In mehreren umliegenden Gebäuden zersprangen die Fensterscheiben, Einsatzkräfte aus benachbarten Orten wurden entsandt. # Explosion # Chin",
+      "url": "https://mastodon.social/@notexx/117840018791252236",
+      "platform": "mastodon",
+      "author": "notexx",
+      "published": "2026-12-24T07:06:29.921Z",
+      "date": "2026-12-24",
+      "geocode": {
+        "lat": 36.617,
+        "lon": 103.797,
+        "place": "Китай",
+        "country": "CN",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-1497be15d02f",
+      "text": "There are 684 days until the next theoretical Presidential Election and 758 days until the next optional Inauguration Day. Presidency/Regime progress: █████▒▒▒▒▒ 50% Until Next Inauguration : ████▒▒▒▒▒▒ 48% #protest Trump Action Tracker | Keeping...",
+      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:r73kjlwfdyge5x2laitip3pc/post/3n5fja6ladf23",
+      "platform": "mastodon",
+      "author": "uspol.skyfleet.blue@bsky.brid.gy",
+      "published": "2026-12-24T07:03:00.697Z",
+      "date": "2026-12-24",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-68d5caeddbb6",
+      "text": "Lippe (ots) - Ein schwerer Verkehrsunfall ereignete sich am Mittwochabend in Kalletal zwischen Hohenhausen und Herbrechtsdorf. Ein zufällig vorbeifahrender Verkehrsteilnehmer entdeckte ein auf dem Dach liegenden Pkw der auf der Selser Straße von ... https://www. presseportal.de/blaulicht/pm/1 2727/6416048 # Explosion # Gesetz # Invalidität # Klinikum # Personenkraftwagen # Personenschaden # Transp",
+      "url": "https://freie-re.de/@blaulicht/117839976834775756",
+      "platform": "mastodon",
+      "author": "blaulicht@freie-re.de",
+      "published": "2026-12-24T06:55:49.000Z",
+      "date": "2026-12-24",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-79e88d48898a",
+      "text": "Военные медики работают вблизи линии соприкосновения, рискуя жизнью. Полевой медицинский госпиталь пятой отдельной гвардейской мотострелковой бригады имени А.В. Захарченко оказывает квалифицированную врачебную помощь на первом этапе медицинской эвакуации, сообщает Минобороны. Основные задачи подразделения - стабилизация состояния пациентов, купирование жизнеугрожающих состояний. 🔹 Подписаться / М",
+      "url": "https://t.me/rian_ru/352202",
+      "platform": "telegram",
+      "author": "РИА Новости",
+      "published": "2026-12-24T04:49:53.000Z",
+      "date": "2026-12-24",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-98ec52a2c9b9",
+      "text": "Added this demo. Playing along to Canción Que Te Escribí Durmiendo by El Gavira. Harmonize along here. Music: https:// chordyes.com/chord/el-gavira-c ancion-que-te-escribi-durmiendo # guitargeek # guitardork # spanish # acoustic # malevocalist # protest # political",
+      "url": "https://mastodon.social/@chordyes/117839416129659200",
+      "platform": "mastodon",
+      "author": "chordyes",
+      "published": "2026-12-24T04:33:13.979Z",
+      "date": "2026-12-24",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-c57b444cca22",
+      "text": "There are 684 days until the next theoretical Presidential Election and 758 days until the next optional Inauguration Day. Presidency/Regime progress: █████▒▒▒▒▒ 50% Until Next Inauguration : ████▒▒▒▒▒▒ 48% #protest Trump Action Tracker | Keeping...",
+      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:r73kjlwfdyge5x2laitip3pc/post/3n5f3szqdm22q",
+      "platform": "mastodon",
+      "author": "uspol.skyfleet.blue@bsky.brid.gy",
+      "published": "2026-12-24T03:03:00.769Z",
+      "date": "2026-12-24",
+      "geocode": null,
       "confidence": "неперевірений сигнал"
     },
     {
@@ -804,17 +925,6 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-1a22219dbc80",
-      "text": "Спецоперация. Обстановка и главные события на 23 декабря: ▪️ Рождественское перемирие состоится, если Украина будет придерживаться условий, заявил Песков. ▪️ Российские войска будут незамедлительно и масштабно реагировать на любые попытки Киева нарушить перемирие, добавил он. ▪️ Командир ГУР Украины, завербованный британскими спецслужбами, убивал демонстрантов для эскалации протестов в Египте, рас",
-      "url": "https://t.me/rian_ru/352182",
-      "platform": "telegram",
-      "author": "РИА Новости",
-      "published": "2026-12-23T18:01:23.000Z",
-      "date": "2026-12-23",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
       "id": "s-26a58247c0f4",
       "text": "❗️ Главное к вечеру среды 👉 Россия усилила удары по Украине в преддверии двухдневного рождественского перемирия, которое должно начаться в полночь 24 декабря. Среди целей российских военных были мосты через Днепр и Киевская ГЭС. В Киеве погибли по меньшей мере шесть человек. 👉 В Ливане продолжаются протесты сторонников «Хезболлы», которую хочет разоружить правительство, поддерживаемое США. В сре",
       "url": "https://t.me/bbcrussian/102749",
@@ -1083,17 +1193,6 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-4188a767c9c4",
-      "text": "Кличко сообщил о новой баллистической атаке на Киев 💬 Взрывы в городе. Киев под атакой баллистики. Находитесь в укрытиях! 💬 — заявил мэр столицы Украины Виталий Кличко в телеграме. Ракетные атаки на Киев продолжаются волнами с позднего вечера вторника. Накануне вечером и утром в среду Кличко сообщал о запуске баллистических ракет. 💬 14 пострадавших в столице с начала суток 23 декабря. Семерых р",
-      "url": "https://t.me/bbcrussian/102735",
-      "platform": "telegram",
-      "author": "BBC News Russian",
-      "published": "2026-12-23T11:59:01.000Z",
-      "date": "2026-12-23",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
       "id": "s-9bb85262ef19",
       "text": "Ulm (ots) - Kurz nach 14.30 Uhr war ein 66-Jähriger mit seinem Fiat Ducato auf der A8 in Richtung Stuttgart unterwegs, so die Polizei. Bei km 170, auf Höhe einer Brücke, wechselte der Fahrer des Klein-Lkw vom rechten Fahrstreifen über die ... https://www. presseportal.de/blaulicht/pm/1 10979/6415771 # Automobil # Bahn # Bahnunglück # Bilanz # Explosion # Fahrzeug # Fiat # FiatDucato # Invalidität ",
       "url": "https://freie-re.de/@blaulicht/117835404021730766",
@@ -1310,17 +1409,6 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-81e6341b4138",
-      "text": "Als soldaat tegen kernwapens Kennismaken met de makers: rond de kerstdagen spreken we met alle programmamakers van Recht voor Allen. Wie zijn ze, wat drijft ze en wat willen ze de komende tijd doen bij dit kanaal? Als eerste: Guido van Leemput, onderzoeker, vredesactivist en presentator van Oorlogskoorts, in gesprek met Chris de Ploeg. Bekijk de hele uitzending van Recht voor Allen op YouTube of o",
-      "url": "https://mastodon.online/@marcovanduijn/117834574792477098",
-      "platform": "mastodon",
-      "author": "marcovanduijn@mastodon.online",
-      "published": "2026-12-23T08:02:01.000Z",
-      "date": "2026-12-23",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
       "id": "s-ccebdc01ee7e",
       "text": "Polizeiinspektion Leer/Emden (ots) - ++ Verkehrsunfall auf A31 ++ Brände in Emden und Neukamperfehn ++ + Bunde - Verkehrsunfall auf der A31 mit einer leicht verletzten Person + Am Dienstag, den 22.12.2026, kam es gegen 15:00 Uhr zu einem ... https://www. presseportal.de/blaulicht/pm/1 04235/6415483 # Autobahn # Bahn # Bahnunglück # Brand # Explosion # Feuer # Feuerwehr # Invalidität # Opel # Trans",
       "url": "https://freie-re.de/@blaulicht/117834416616096229",
@@ -1332,34 +1420,12 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-3ca2ede813ec",
-      "text": "There are 685 days until the next theoretical Presidential Election and 759 days until the next optional Inauguration Day. Presidency/Regime progress: █████▒▒▒▒▒ 50% Until Next Inauguration : ████▒▒▒▒▒▒ 48% #protest Trump Action Tracker | Keeping...",
-      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:r73kjlwfdyge5x2laitip3pc/post/3n5cyrbhobu2v",
-      "platform": "mastodon",
-      "author": "uspol.skyfleet.blue@bsky.brid.gy",
-      "published": "2026-12-23T07:03:01.063Z",
-      "date": "2026-12-23",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
       "id": "s-33dc006f299b",
       "text": "Polizeiinspektion Leer/Emden (ots) - ++ Verkehrsunfall auf A31 ++ Brände in Emden und Neukamperfehn ++ + Bunde - Verkehrsunfall auf der A31 mit einer leicht verletzten Person + Am Dienstag, den 22.12.2026, kam es gegen 15:00 Uhr zu einem ... https://www. presseportal.de/blaulicht/pm/1 04235/6415483 # Autobahn # Bahn # Bahnunglück # Brand # Explosion # Feuer # Feuerwehr # Invalidität # Opel # Trans",
       "url": "https://freie-re.de/@blaulicht/117834299638946271",
       "platform": "mastodon",
       "author": "blaulicht@freie-re.de",
       "published": "2026-12-23T06:52:02.000Z",
-      "date": "2026-12-23",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-9c9bf7026823",
-      "text": "Governments love to criminalize the act of protesting. A common tactic is to declare peaceful protesters criminally responsible for the actions of more violent protesters in the crowd. But now, in what will become a template for repressive regimes around the world, the Indian government has banned whole classes of people from protesting, starting with overseas citizens and foreign nationals https:",
-      "url": "https://mastodon.social/@adamsaidsomething/117834281454218142",
-      "platform": "mastodon",
-      "author": "adamsaidsomething",
-      "published": "2026-12-23T06:47:25.075Z",
       "date": "2026-12-23",
       "geocode": null,
       "confidence": "неперевірений сигнал"
@@ -1434,84 +1500,6 @@
         "place": "Москва",
         "country": "RU",
         "precision": "місто"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-0fef90da699a",
-      "text": "Bingen (ots) - Am Dienstag, den 22.12.2026, kam es gegen 12:15 Uhr auf dem Parkplatz des Globus Getränkemarktes zu einem Verkehrsunfall zwischen zwei Fahrzeugen. Der männliche Unfallverursacher fuhr rückwärts aus einer Parklücke heraus, ohne ... https://www. presseportal.de/blaulicht/pm/1 31675/6415436 # Anhängerkupplung # Explosion # Parkplatz # Verkehrsunfall # Verkehrsunfallflucht # Verkehrsung",
-      "url": "https://freie-re.de/@blaulicht/117831368252114666",
-      "platform": "mastodon",
-      "author": "blaulicht@freie-re.de",
-      "published": "2026-12-22T18:26:33.000Z",
-      "date": "2026-12-22",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-1e3abf66816e",
-      "text": "Bingen (ots) - Am Dienstag, den 22.12.2026, kam es gegen 12:15 Uhr auf dem Parkplatz des Globus Getränkemarktes zu einem Verkehrsunfall zwischen zwei Fahrzeugen. Der männliche Unfallverursacher fuhr rückwärts aus einer Parklücke heraus, ohne ... https://www. presseportal.de/blaulicht/pm/1 31675/6415436 # Anhängerkupplung # Explosion # Parkplatz # Verkehrsunfall # Verkehrsunfallflucht # Verkehrsung",
-      "url": "https://freie-re.de/@blaulicht/117831232690208325",
-      "platform": "mastodon",
-      "author": "blaulicht@freie-re.de",
-      "published": "2026-12-22T17:52:04.000Z",
-      "date": "2026-12-22",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-1fd2cb85f0a4",
-      "text": "Fürth (ots) - Am Dienstag, den 22.12.2026, ereignete sich im Zeitraum von 19:00 Uhr des Vorabends (21.12.2026) und 09:45 Uhr in der Kriemhildenstraße 54 in 64658 Fürth eine Verkehrsunfallflucht. Ein bislang unbekanntes Fahrzeug beschädigte einen ... https://www. presseportal.de/blaulicht/pm/4 969/6415430 # Explosion # Verkehrsunfallflucht # Zeugen",
-      "url": "https://freie-re.de/@blaulicht/117831190691122938",
-      "platform": "mastodon",
-      "author": "blaulicht@freie-re.de",
-      "published": "2026-12-22T17:41:23.000Z",
-      "date": "2026-12-22",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-54b1ed07a2be",
-      "text": "🟡 Unconfirmed Explosion | 6/10 🇮🇷 Sound of explosion in Jask, Iran - unconfirmed Unconfirmed reports of explosion sound in Jask, Iran. Cause and scale unknown. Jask is located on the Gulf of Oman coast, strategic location. # OSINT # NewsGroup # Iran # Jask # Explosion # Unconfirmed",
-      "url": "https://social.vir.group/@analytics/117831072891839331",
-      "platform": "mastodon",
-      "author": "analytics@social.vir.group",
-      "published": "2026-12-22T17:11:26.000Z",
-      "date": "2026-12-22",
-      "geocode": {
-        "lat": 32.58,
-        "lon": 54.273,
-        "place": "Іран",
-        "country": "IR",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-66f07b56e4b6",
-      "text": "Fürth (ots) - Am Dienstag, den 22.12.2026, ereignete sich im Zeitraum von 19:00 Uhr des Vorabends (21.12.2026) und 09:45 Uhr in der Kriemhildenstraße 54 in 64658 Fürth eine Verkehrsunfallflucht. Ein bislang unbekanntes Fahrzeug beschädigte einen ... https://www. presseportal.de/blaulicht/pm/4 969/6415430 # Explosion # Verkehrsunfallflucht # Zeugen",
-      "url": "https://freie-re.de/@blaulicht/117831055610080518",
-      "platform": "mastodon",
-      "author": "blaulicht@freie-re.de",
-      "published": "2026-12-22T17:07:02.000Z",
-      "date": "2026-12-22",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-b7ed83c33e51",
-      "text": "[ 🇷🇸 SERBIE | 🇷🇺 RUSSIE | 🇫🇷 FRANCE ] 🔸 « Ça sert évidemment les Russes », estime le général Vincent Desportes, ancien directeur de l'École de guerre, au sujet de l'explosion en Serbie. # Serbia # Russia # France # Explosion",
-      "url": "https://mastodon.social/@LThinkTank/117830637569758587",
-      "platform": "mastodon",
-      "author": "LThinkTank",
-      "published": "2026-12-22T15:20:43.788Z",
-      "date": "2026-12-22",
-      "geocode": {
-        "lat": 44.222,
-        "lon": 20.789,
-        "place": "Сербія",
-        "country": "RS",
-        "precision": "країна"
       },
       "confidence": "неперевірений сигнал"
     },
