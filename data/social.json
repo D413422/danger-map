@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T18:49:07.113Z",
+  "generatedAt": "2026-12-25T01:24:14.887Z",
   "windowDays": 7,
   "note": "Неофіційні сигнали з публічних сторінок. Кожен запис має мітку «неперевірений сигнал». Текст — уривок джерела, не переказ.",
   "sources": [
@@ -7,7 +7,7 @@
       "name": "Telegram @suspilnenews",
       "platform": "telegram",
       "ok": true,
-      "received": 1,
+      "received": 0,
       "error": null
     },
     {
@@ -176,7 +176,7 @@
       "platform": "reddit",
       "ok": false,
       "received": 0,
-      "error": "HTTP 404"
+      "error": "HTTP 429"
     },
     {
       "name": "Mastodon #explosion",
@@ -196,7 +196,7 @@
       "name": "Mastodon #ukraine",
       "platform": "mastodon",
       "ok": true,
-      "received": 5,
+      "received": 4,
       "error": null
     },
     {
@@ -237,30 +237,80 @@
   ],
   "items": [
     {
-      "id": "s-8cfe4a03c915",
-      "text": "https:// youtu.be/IZyrTU0TuQY ⚡️🇵🇱Crimea: A historical overview and conversation about a temporarily occupied peninsula | Eastern Express (TVP - Polish Media VIDEO) # Ukraine # Press # Kyiv # Odesa # Lviv # Kharkiv # Poland # Crimea # Warsaw # Vote2028 # Democrats # Kherson # Berlin # Brussels # USA # America # France # Germany # UK # US # PACE # CoE # Paris # London # Media # News # Headlines #",
-      "url": "https://mastodon.online/@SocraticEthics/117842780238579662",
+      "id": "s-2494e97d5475",
+      "text": "Koblenz (ots) - Am Donnerstag, den 24.12.2026 kommt es gegen 23:30 Uhr in Koblenz auf der Fahrbahn vom Wöllershof kommend in Fahrtrichtung Saarplatzkreisel zu einem Verkehrsunfall, bei welchem ein Verkehrszeichen beschädigt wurde. Der ... https://www. presseportal.de/blaulicht/pm/1 17712/6416179 # Explosion # Innenstadt # Sport # Suzuki # Transport # Verkehrsbericht # Verkehrsunfallflucht # Verkeh",
+      "url": "https://freie-re.de/@blaulicht/117844288992604667",
       "platform": "mastodon",
-      "author": "SocraticEthics@mastodon.online",
-      "published": "2026-12-24T18:48:46.000Z",
-      "date": "2026-12-24",
+      "author": "blaulicht@freie-re.de",
+      "published": "2026-12-25T01:12:27.000Z",
+      "date": "2026-12-25",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-d1566c75901c",
+      "text": "Запоріжжя обстрілюють кожні дві хвилини: п'ять тисяч ударів за тиждень У Запорізькій області лише з 15 по 22 грудня зафіксували понад 5 тисяч ударів. У середньому це означає, що російські засоби ураження атакували область кожні дві хвилини. Про це виконувач обов’язків начальника Запорізької обласної військової адміністрації Іван Семікін розповів в інтерв’ю DW. За його словами, безпечних районів у ",
+      "url": "https://zn.ua/ukr/UKRAINE/zaporizhzhja-obstriljujut-kozhni-dvi-khvilini-pjat-tisjach-udariv-za-tizhden.html",
+      "platform": "mastodon",
+      "author": "zn_ua@rss.anyfeed.cc",
+      "published": "2026-12-25T01:05:00.000Z",
+      "date": "2026-12-25",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-c94f2836a4f5",
+      "text": "ЗМІ: Єврейська громада Запоріжжя готується до екстреної евакуації Єврейська громада Запоріжжя оголосила надзвичайний стан через посилення російських атак на місто та готується до термінової евакуації до Дніпра. Джерело: The Jerusalem Post Деталі: За інформацією видання, через загострення ситуації кількість звернень від членів громади різко зросла. Нині вона налічує близько 1 000 осіб, адже чимало ",
+      "url": "https://www.pravda.com.ua/news/2026/12/25/8069366/",
+      "platform": "mastodon",
+      "author": "ukrpravda@rss.anyfeed.cc",
+      "published": "2026-12-25T00:55:00.000Z",
+      "date": "2026-12-25",
       "geocode": {
-        "lat": 50.8503,
-        "lon": 4.3517,
-        "place": "Брюссель",
-        "country": "BE",
+        "lat": 31.7683,
+        "lon": 35.2137,
+        "place": "Єрусалим",
+        "country": "IL",
         "precision": "місто"
       },
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-d86345942ac9",
-      "text": "# Trump 's Christmas ceasefire faces 1st-day violations as # Ukraine reports # Russian attacks https:// kyivindependent.com/trumps-chr istmas-ceasefire-faces-1st-day-violations-as-ukraine-reports-russian-attacks/ # TrumpFails",
-      "url": "https://mstdn.party/@ArthurZork/117842748693084179",
+      "id": "s-0e2458b40622",
+      "text": "Koblenz (ots) - Am Donnerstag, den 24.12.2026 kommt es gegen 23:30 Uhr in Koblenz auf der Fahrbahn vom Wöllershof kommend in Fahrtrichtung Saarplatzkreisel zu einem Verkehrsunfall, bei welchem ein Verkehrszeichen beschädigt wurde. Der ... https://www. presseportal.de/blaulicht/pm/1 17712/6416179 # Explosion # Innenstadt # Sport # Suzuki # Transport # Verkehrsbericht # Verkehrsunfallflucht # Verkeh",
+      "url": "https://freie-re.de/@blaulicht/117844208691810707",
       "platform": "mastodon",
-      "author": "ArthurZork@mstdn.party",
-      "published": "2026-12-24T18:40:44.000Z",
-      "date": "2026-12-24",
+      "author": "blaulicht@freie-re.de",
+      "published": "2026-12-25T00:52:02.000Z",
+      "date": "2026-12-25",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-a02486829aac",
+      "text": "[ 🇺🇸 ÉTATS-UNIS | 🇷🇸 SERBIE | 🇷🇺 RUSSIE ] 💬 JOURNALISTE : « Savez-vous si la Russie était derrière l’explosion en Serbie ? » 💬 TRUMP : « Pourquoi ce serait la Russie ? » # USA # Serbie # Russia # Trump # Explosion",
+      "url": "https://mastodon.social/@LThinkTank/117844091343060795",
+      "platform": "mastodon",
+      "author": "LThinkTank",
+      "published": "2026-12-25T00:22:12.106Z",
+      "date": "2026-12-25",
+      "geocode": {
+        "lat": 61.699,
+        "lon": 99.728,
+        "place": "Росія",
+        "country": "RU",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-17d584ff3fb0",
+      "text": "Musks SpaceX: Ukraine Starlink use Restricted over attack drones against Russia cnn.com · 18 points · 1 comments · HN thread TL;DR SpaceX has acknowledged that it cut off Ukraine's drone access to Starlink in October, saying the drone use fell outside its contract terms and that it had detected drone-based use on unregistered terminals. The US Air Force has questioned whether its commercial Starli",
+      "url": "https://welley.social/g/hndigest/@best/posts/pt_01man94tffechtzza52jvbkt1v",
+      "platform": "mastodon",
+      "author": "hndigest_best@welley.social",
+      "published": "2026-12-25T00:20:51.823Z",
+      "date": "2026-12-25",
       "geocode": {
         "lat": 49.16,
         "lon": 31.253,
@@ -271,37 +321,98 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-bfa3d88ca9fb",
-      "text": "https:// youtu.be/VHoPBpxxwik ⚡️🇬🇧Kremlin war criminal’s kangaroo court targets Former DM Sir Ben Wallace attempting to legitimize’ Russian global terrorism and assassinations (Sky News VIDEO) # Ukraine # Press # Kyiv # Odesa # Lviv # Kharkiv # Vote2028 # Democrats # Kherson # Berlin # Brussels # USA # America # France # Germany # UK # US # PACE # CoE # Paris # London # Media # News # Headlines ",
-      "url": "https://mastodon.online/@SocraticEthics/117842734984597467",
+      "id": "s-fdb4dc83371c",
+      "text": "Єврейська громада Запоріжжя оголосила надзвичайний стан і готує евакуацію до Дніпра Єврейська громада Запоріжжя оголосила надзвичайний стан і готується до екстреної евакуації до Дніпра через посилення російських атак на прифронтове місто. Про це повідомляє видання «The Jerusalem Post». Загострення безпекової ситуації спричинило незвичну хвилю звернень від членів громади, яка нині налічує близько 1",
+      "url": "https://zn.ua/ukr/war/jevrejska-hromada-zaporizhzhja-oholosila-nadzvichajnij-stan-i-hotuje-evakuatsiju-do-dnipra.html",
       "platform": "mastodon",
-      "author": "SocraticEthics@mastodon.online",
-      "published": "2026-12-24T18:37:15.000Z",
-      "date": "2026-12-24",
+      "author": "zn_ua@rss.anyfeed.cc",
+      "published": "2026-12-24T23:58:07.000Z",
+      "date": "2026-12-25",
       "geocode": {
-        "lat": 50.8503,
-        "lon": 4.3517,
-        "place": "Брюссель",
-        "country": "BE",
+        "lat": 31.7683,
+        "lon": 35.2137,
+        "place": "Єрусалим",
+        "country": "IL",
         "precision": "місто"
       },
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-6a98ea756ef1",
-      "text": "https:// youtu.be/AtUywT03wzo ⚡️🇬🇧Putin Hits Ukraine ‘As Hard As Possible’ As Holiday Ceasefire ‘Hardly Consolation’ (Times Radio VIDEO) # Ukraine # Press # Kyiv # Odesa # Lviv # Kharkiv # Vote2028 # Democrats # Kherson # Berlin # Brussels # USA # America # France # Germany # UK # US # PACE # CoE # Paris # London # Media # News # Headlines # NATO # MAGASupportsRussianTerror # 12yrInvasionOfUkrai",
-      "url": "https://mastodon.online/@SocraticEthics/117842717068833765",
+      "id": "s-3de2cc09b635",
+      "text": "Gießen (ots) - Bad Nauheim: Zu einem folgenschweren Verkehrsunfall kam es am Donnerstag, 24.12.2026, gegen 20:45 Uhr. Nach bisherigem Ermittlungsstand und Angaben der Zeugen und Beteiligten befuhr ein 21-Jähriger aus Bad Nauheim mit seinem Pkw die ... https://www. presseportal.de/blaulicht/pm/1 7277/6416177 # BMW # Explosion # Invalidität # Personen # Personenkraftwagen # Sicherheitskräfte # Staat",
+      "url": "https://freie-re.de/@blaulicht/117843913818491112",
       "platform": "mastodon",
-      "author": "SocraticEthics@mastodon.online",
-      "published": "2026-12-24T18:32:42.000Z",
+      "author": "blaulicht@freie-re.de",
+      "published": "2026-12-24T23:37:03.000Z",
+      "date": "2026-12-25",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-5ee25d0550ac",
+      "text": "There are 684 days until the next theoretical Presidential Election and 758 days until the next optional Inauguration Day. Presidency/Regime progress: █████▒▒▒▒▒ 50% Until Next Inauguration : ████▒▒▒▒▒▒ 48% #protest Trump Action Tracker | Keeping...",
+      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:r73kjlwfdyge5x2laitip3pc/post/3n5h6us6rfj2x",
+      "platform": "mastodon",
+      "author": "uspol.skyfleet.blue@bsky.brid.gy",
+      "published": "2026-12-24T23:03:00.661Z",
+      "date": "2026-12-25",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-afa7e40a8a79",
+      "text": "🟡 Military_Incident | 7/10 🇮🇶 🇮🇷 Explosion in Babil (Iraq) - two PMF vehicles struck Iraq's Security Media Cell confirmed an explosion struck two PMF pickup vehicles in Babil's Jurf al-Sakhar subdistrict. The cause remains unknown. Casualties and damage details not specified. # OSINT # NewsGroup # Iraq # PMF # Explosion # MiddleEast",
+      "url": "https://social.vir.group/@analytics/117843756391258842",
+      "platform": "mastodon",
+      "author": "analytics@social.vir.group",
+      "published": "2026-12-24T22:57:01.000Z",
       "date": "2026-12-24",
       "geocode": {
-        "lat": 50.8503,
-        "lon": 4.3517,
-        "place": "Брюссель",
-        "country": "BE",
+        "lat": 33.04,
+        "lon": 43.744,
+        "place": "Ірак",
+        "country": "IQ",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-b4fa3feb05a5",
+      "text": "# Anyma grajacy w Brazylii remiks # KalwiRemi # Explosion 😂 Tego w moim muzyczno-festiwalowym bingo na koncowke 2026 nie bylo, symulacja sie psuje 😂 https://www. instagram.com/share/FZ1nfH2XI",
+      "url": "https://101010.pl/@emill1984/117843686968007911",
+      "platform": "mastodon",
+      "author": "emill1984@101010.pl",
+      "published": "2026-12-24T22:39:21.000Z",
+      "date": "2026-12-24",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-1e8e4c4a5d59",
+      "text": "Car bomb in Damascus kills three, wounds seven near security checkpoint A car bomb in Damascus kills three people and injures seven others near a security checkpoint in the Mezzeh district on Thursday. https:// homebasetvgh.com/news/qh78mnm1 9cj1qh16wq8g67q7m18mqpdm # Syria # Damascus # Explosion # HomebaseTV # GhanaNews",
+      "url": "https://mastodon.social/@homebasetvgh/117843675070998745",
+      "platform": "mastodon",
+      "author": "homebasetvgh",
+      "published": "2026-12-24T22:36:20.260Z",
+      "date": "2026-12-24",
+      "geocode": {
+        "lat": 33.5138,
+        "lon": 36.2765,
+        "place": "Дамаск",
+        "country": "SY",
         "precision": "місто"
       },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-f6372ff883f8",
+      "text": "There are 684 days until the next theoretical Presidential Election and 758 days until the next optional Inauguration Day. Presidency/Regime progress: █████▒▒▒▒▒ 50% Until Next Inauguration : ████▒▒▒▒▒▒ 48% #protest Trump Action Tracker | Keeping...",
+      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:r73kjlwfdyge5x2laitip3pc/post/3n5grhndp5q23",
+      "platform": "mastodon",
+      "author": "uspol.skyfleet.blue@bsky.brid.gy",
+      "published": "2026-12-24T19:03:00.729Z",
+      "date": "2026-12-24",
+      "geocode": null,
       "confidence": "неперевірений сигнал"
     },
     {
@@ -318,23 +429,6 @@
         "place": "Албанія",
         "country": "AL",
         "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-cedde8ba3719",
-      "text": "https:// youtu.be/KLzew9-h8AU ⚡️🇬🇧How did Viktor Yanukovych and his Thugs Plunder Ukraine? Mezhyhirya is the proof (Silicon Curtain VIDEO) # Ukraine # Press # Kyiv # Odesa # Lviv # Kharkiv # Vote2028 # Democrats # Kherson # Berlin # Brussels # USA # America # France # Germany # UK # US # PACE # CoE # Paris # London # Media # News # Headlines # NATO # MAGASupportsRussianTerror # 12yrInvasionOfUkr",
-      "url": "https://mastodon.online/@SocraticEthics/117842652056670480",
-      "platform": "mastodon",
-      "author": "SocraticEthics@mastodon.online",
-      "published": "2026-12-24T18:16:10.000Z",
-      "date": "2026-12-24",
-      "geocode": {
-        "lat": 50.8503,
-        "lon": 4.3517,
-        "place": "Брюссель",
-        "country": "BE",
-        "precision": "місто"
       },
       "confidence": "неперевірений сигнал"
     },
@@ -580,17 +674,6 @@
       "platform": "telegram",
       "author": "BBC News Russian",
       "published": "2026-12-24T13:21:53.000Z",
-      "date": "2026-12-24",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-9066b54a453a",
-      "text": "У Запоріжжі пролунав вибух, повідомляють кореспонденти Суспільного.",
-      "url": "https://t.me/suspilnenews/81545",
-      "platform": "telegram",
-      "author": "СУСПІЛЬНЕ НОВИНИ",
-      "published": "2026-12-24T12:24:37.000Z",
       "date": "2026-12-24",
       "geocode": null,
       "confidence": "неперевірений сигнал"
@@ -1209,28 +1292,6 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-a1b572d054ec",
-      "text": "Here's a new addition. Studying Azadi by escstunis. Has a very distinct feel to it. Get the chords. Link below: https:// chordyes.com/chord/escstunis-a zadi # playguitar # guitarist # portuguese # femalevocalist # hiphop # protest # freedom",
-      "url": "https://mastodon.social/@chordyes/117836588425268448",
-      "platform": "mastodon",
-      "author": "chordyes",
-      "published": "2026-12-23T16:34:06.633Z",
-      "date": "2026-12-23",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-e37b8b0122ac",
-      "text": "CW: Occasional Foul Language. Always Political. We the People delivered the mandate. Now Congress has to deliver the change! Join 50501 + Backbone Campaign on the National Mall on Sun, Jan 3 at 9am for the Mandate for Change March & Rally. Stay for Mon, Jan 4 lobbying. RSVP: MandateForChange.us # MandateForChange Link: https:// bsky.app/profile/50501movement .bsky.social/post/3n5dwvbi4fc2w -------",
-      "url": "https://hear-me.social/@alt50501/117836464827290360",
-      "platform": "mastodon",
-      "author": "alt50501@hear-me.social",
-      "published": "2026-12-23T16:02:40.000Z",
-      "date": "2026-12-23",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
       "id": "s-a368d180c01d",
       "text": "Bad Marienberg (ots) - Am Dienstag, den 22.12.2026, kam es auf dem Parkplatz der Marie- Curie- Realschule plus in Bad Marienberg zu einem Verkehrsunfall. Der Unfall ereignete sich vermutlich zwischen 08:00 Uhr und 14:30 Uhr zugetragen. Hinweise auf ... https://www. presseportal.de/blaulicht/pm/1 17710/6415954 # Explosion # Parkplatz # Transport # Unfall # Verkehrsbericht # Verkehrsunfallflucht # V",
       "url": "https://freie-re.de/@blaulicht/117836272968388070",
@@ -1297,17 +1358,6 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-9bb85262ef19",
-      "text": "Ulm (ots) - Kurz nach 14.30 Uhr war ein 66-Jähriger mit seinem Fiat Ducato auf der A8 in Richtung Stuttgart unterwegs, so die Polizei. Bei km 170, auf Höhe einer Brücke, wechselte der Fahrer des Klein-Lkw vom rechten Fahrstreifen über die ... https://www. presseportal.de/blaulicht/pm/1 10979/6415771 # Automobil # Bahn # Bahnunglück # Bilanz # Explosion # Fahrzeug # Fiat # FiatDucato # Invalidität ",
-      "url": "https://freie-re.de/@blaulicht/117835404021730766",
-      "platform": "mastodon",
-      "author": "blaulicht@freie-re.de",
-      "published": "2026-12-23T11:32:54.000Z",
-      "date": "2026-12-23",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
       "id": "s-1b46da85f27f",
       "text": "Бустаніть цей твіт, будь ласка, щоб на 102-й військовій базі РФ у Вірменії почались вибухи... 5-х точок 😁 І масштабні перевірки в звʼязку з витоком даних. https://x.com/informnapalm/status/2135618513200988600",
       "url": "https://t.me/informnapalm/29260",
@@ -1322,72 +1372,6 @@
         "country": "AM",
         "precision": "країна"
       },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-ae26af1c3155",
-      "text": "Mannheim (ots) - Am Dienstag kam es gegen 09:40 Uhr Am Oberen Luisenpark in Mannheim zwischen einem Auto und einem Motorrad zu einem Verkehrsunfall, bei dem der Motorradfahrer leicht verletzt wurde. Ein 63-jähriger Motorradfahrer fuhr die Straße ... https://www. presseportal.de/blaulicht/pm/1 4915/6415763 # Automobil # Explosion # Invalidität # LuisenparkMannheim # Motorrad # Motorradfahrer # Tran",
-      "url": "https://freie-re.de/@blaulicht/117835370103390628",
-      "platform": "mastodon",
-      "author": "blaulicht@freie-re.de",
-      "published": "2026-12-23T11:24:16.000Z",
-      "date": "2026-12-23",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-09fcea0ab10a",
-      "text": "Greven (ots) - Bei einem Verkehrsunfall ist am Montag (21.12.) gegen 07.45 Uhr ein 12-jähriger Radfahrer leicht verletzt worden. Der am Unfall beteiligte Autofahrer flüchtete. Der Radfahrer fuhr auf der Nordwalder Straße in Fahrtrichtung ... https://www. presseportal.de/blaulicht/pm/4 3526/6415732 # Autofahrer # Explosion # Personenkraftwagen # Radfahrer # Transport # Verkehrsbericht # Verkehrsunf",
-      "url": "https://freie-re.de/@blaulicht/117835291260030567",
-      "platform": "mastodon",
-      "author": "blaulicht@freie-re.de",
-      "published": "2026-12-23T11:04:13.000Z",
-      "date": "2026-12-23",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-bcc68e10b0fa",
-      "text": "Mudersbach (ots) - Am 22.12.2026 gegen 11:45 Uhr kam es auf der B62, Kölner Straße, zu einem Verkehrsunfall zwischen einem Pkw und einem Fußgänger. Ein 68-jähriger Hyundai-Fahrer befuhr die Kölner Straße, als ein 24-jähriger Fußgänger den ... https://www. presseportal.de/blaulicht/pm/1 17709/6415707 # B62 # Explosion # Fußgänger # Fußgängerüberweg # Invalidität # Personenkraftwagen # Transport # V",
-      "url": "https://freie-re.de/@blaulicht/117835234838697079",
-      "platform": "mastodon",
-      "author": "blaulicht@freie-re.de",
-      "published": "2026-12-23T10:49:52.000Z",
-      "date": "2026-12-23",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-fb5ee631e0e0",
-      "text": "Euskirchen (ots) - Am Dienstag (22. Dezember) kam es um 23.57 Uhr auf der Landstraße 182 bei Euskirchen zu einem Verkehrsunfall mit drei beteiligten Fahrzeugen. Nach bisherigen Erkenntnissen befuhr eine 52-jährige Frau aus Bonn mit ihrem Pkw die ... https://www. presseportal.de/blaulicht/pm/6 5841/6415663 # Alkoholeinfluss # Drogenkriminalität # EU # Explosion # FahrenunterEinflusspsychoaktiverSub",
-      "url": "https://freie-re.de/@blaulicht/117835102395549344",
-      "platform": "mastodon",
-      "author": "blaulicht@freie-re.de",
-      "published": "2026-12-23T10:16:11.000Z",
-      "date": "2026-12-23",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-a9ea15cfea1d",
-      "text": "Ludwigsburg (ots) - Mutmaßlich ereignete sich am Montag (21.12.2026) zwischen 18:00 Uhr und 19:05 Uhr auf der Bundesstraße 464 zwischen Renningen und Sindelfingen ein Verkehrsunfall, zu dem die Polizei noch Zeugen sucht. Ein 62-jähriger ... https://www. presseportal.de/blaulicht/pm/1 10974/6415641 # Explosion # Ford # Transport # Transportnotfall # Verkehrsbericht # Verkehrsnotfall # Verkehrsunfal",
-      "url": "https://freie-re.de/@blaulicht/117835039480966570",
-      "platform": "mastodon",
-      "author": "blaulicht@freie-re.de",
-      "published": "2026-12-23T10:00:11.000Z",
-      "date": "2026-12-23",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-1a931ff93e0f",
-      "text": "Braunschweig (ots) - Braunschweig, Wilhelmstraße/Abelnkarre 22.12.2026, 18.40 Uhr 81-Jährige von Linienbus erfasst Gestern Abend ist es in der Straße Abelnkarre/Wilhelmstraße, in Nähe des dortigen Bushalteplatz vor dem Parkhaus Wilhelmstraße ... https://www. presseportal.de/blaulicht/pm/1 1554/6415602 # Explosion # Linienbus # Omnibus # Seniorin # Transport # Verkehrsbericht # Verkehrsunfall # Ver",
-      "url": "https://freie-re.de/@blaulicht/117834949762004181",
-      "platform": "mastodon",
-      "author": "blaulicht@freie-re.de",
-      "published": "2026-12-23T09:37:22.000Z",
-      "date": "2026-12-23",
-      "geocode": null,
       "confidence": "неперевірений сигнал"
     }
   ]
