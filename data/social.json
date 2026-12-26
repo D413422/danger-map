@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T18:46:56.325Z",
+  "generatedAt": "2026-12-26T01:15:36.714Z",
   "windowDays": 7,
   "note": "Неофіційні сигнали з публічних сторінок. Кожен запис має мітку «неперевірений сигнал». Текст — уривок джерела, не переказ.",
   "sources": [
@@ -7,7 +7,7 @@
       "name": "Telegram @suspilnenews",
       "platform": "telegram",
       "ok": true,
-      "received": 1,
+      "received": 3,
       "error": null
     },
     {
@@ -126,14 +126,14 @@
       "name": "Telegram @radiosvoboda",
       "platform": "telegram",
       "ok": true,
-      "received": 0,
+      "received": 2,
       "error": null
     },
     {
       "name": "Telegram @wartranslated",
       "platform": "telegram",
       "ok": true,
-      "received": 4,
+      "received": 3,
       "error": null
     },
     {
@@ -196,7 +196,7 @@
       "name": "Mastodon #ukraine",
       "platform": "mastodon",
       "ok": true,
-      "received": 5,
+      "received": 14,
       "error": null
     },
     {
@@ -237,13 +237,24 @@
   ],
   "items": [
     {
-      "id": "s-7304e2cee40f",
-      "text": "\"The # russian terrorist state doing what the # russian terrorist state does!\" 🤬🤬🤬 From https:// t.me/Tsaplienko ⚡️ # Russians attacked a car with civilians in # Zaporizhzhia , despite the # Christmas &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ceasefire. People were evacuating from # Preobrazhenka . As a result of the attack, one woman was killed, and two men were injured. # ukraine # put",
-      "url": "https://mastodon.online/@kardinal691/117848403642362402",
+      "id": "s-92f475cfe39b",
+      "text": "Рождественское перемирие завершено, Киев атаковали баллистические ракеты В ночь на субботу Россия возобновила ракетные удары по украинский столице. В Киеве уже второй раз объявлена тревога из-за атаки баллистики. В городе прозвучали несколько взрывов, передает «Суспiльне» со ссылкой на своих корреспондентов. Киев атакуют примерно десять ракет, пишет «РБК-Украина» . По предварительной информации Ки",
+      "url": "https://t.me/bbcrussian/102824",
+      "platform": "telegram",
+      "author": "BBC News Russian",
+      "published": "2026-12-26T00:43:23.000Z",
+      "date": "2026-12-26",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-23f7f00ee04a",
+      "text": "🔴 Air alert / Ballistic threat | 9/10 🇺🇦 Air alert across Ukraine - ballistic threat Active ballistic missile threat. Air alert declared nationwide. Population evacuating to shelters. # OSINT # NewsGroup # Ukraine # AirAlert # BallisticThreat # Evacuation",
+      "url": "https://social.vir.group/@analytics/117849750295461232",
       "platform": "mastodon",
-      "author": "kardinal691@mastodon.online",
-      "published": "2026-12-25T18:38:52.000Z",
-      "date": "2026-12-25",
+      "author": "analytics@social.vir.group",
+      "published": "2026-12-26T00:21:20.000Z",
+      "date": "2026-12-26",
       "geocode": {
         "lat": 49.16,
         "lon": 31.253,
@@ -254,37 +265,363 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-b8be362f2b72",
-      "text": "Росіяни на Різдво атакували авто із цивільними на Запоріжжі, є загибла та поранені Російські загарбники атакували дронами автомобіль із цивільними у Таврійському Запорізькій області. Одна людина загинула, ще двоє постраждали. ukrinform.ua/rubric-regions/4198972-rosiani-na-rizdvo-atakuvali-avto-iz-civilnimi-na-zaporizzi-e-zagibla-ta-poraneni.html #Ukraine #Україна #News #Новини",
-      "url": "https://www.ukrinform.ua/rubric-regions/4198972-rosiani-na-rizdvo-atakuvali-avto-iz-civilnimi-na-zaporizzi-e-zagibla-ta-poraneni.html",
+      "id": "s-d197bce4d974",
+      "text": "🔴 Ballistic missile attack | 10/10 🇺🇦 Massive ballistic missile strike on Kyiv - 8 missiles Eight ballistic missiles detected descending toward Kyiv. Explosions reported in the capital. Ballistic threat remains active. # OSINT # NewsGroup # Ukraine # Kyiv # BallisticMissile # AirAlert",
+      "url": "https://social.vir.group/@analytics/117849750205601966",
       "platform": "mastodon",
-      "author": "ukrinform_ua@rss.anyfeed.cc",
-      "published": "2026-12-25T18:18:00.000Z",
-      "date": "2026-12-25",
+      "author": "analytics@social.vir.group",
+      "published": "2026-12-26T00:21:19.000Z",
+      "date": "2026-12-26",
       "geocode": {
-        "lat": 49.16,
-        "lon": 31.253,
-        "place": "Україна",
+        "lat": 50.4501,
+        "lon": 30.5234,
+        "place": "Київ",
         "country": "UA",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-c65952936cfa",
-      "text": "https:// youtu.be/8yTDV987jCU ⛔️🇺🇸Finnish President is either gaslighting the public or delusional as armed Russian missile targeting Finnish ammunition depot is labeled ‘unintentional’ (Aaron Parnas VIDEO) # Ukraine # Finland # Helsinki # Espoo # Tampere # Vantaa # Oulu # Press # Kyiv # Odesa # Lviv # Kharkiv # Vote2028 # Democrats # Kherson # Berlin # Brussels # USA # America # France # German",
-      "url": "https://mastodon.online/@SocraticEthics/117848301269748667",
-      "platform": "mastodon",
-      "author": "SocraticEthics@mastodon.online",
-      "published": "2026-12-25T18:12:50.000Z",
-      "date": "2026-12-25",
-      "geocode": {
-        "lat": 50.8503,
-        "lon": 4.3517,
-        "place": "Брюссель",
-        "country": "BE",
         "precision": "місто"
       },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-e4c2c885b2f2",
+      "text": "Київ вдруге за ніч під масованою атакою балістики, у столиці пролунала серія вибухів. ukrinform.ua/rubric-regions/4199009-kiiv-vdruge-za-nic-pid-masovanou-atakou-balistiki.html #Ukraine #Україна #News #Новини",
+      "url": "https://www.ukrinform.ua/rubric-regions/4199009-kiiv-vdruge-za-nic-pid-masovanou-atakou-balistiki.html",
+      "platform": "mastodon",
+      "author": "ukrinform_ua@rss.anyfeed.cc",
+      "published": "2026-12-26T00:16:00.000Z",
+      "date": "2026-12-26",
+      "geocode": {
+        "lat": 50.4501,
+        "lon": 30.5234,
+        "place": "Київ",
+        "country": "UA",
+        "precision": "місто"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-fe6c024874c8",
+      "text": "❗️ Уже около 10 ракет подлетели к столице – в городе слышны взрывы Предварительно, целились по ТЭЦ / мостам в разных частях города. Угроза сохраняется. #Ukraine #News #UkraineWar",
+      "url": "https://tg.anyfeed.cc/post/uniannet-210750",
+      "platform": "mastodon",
+      "author": "uniannet@tg.anyfeed.cc",
+      "published": "2026-12-26T00:15:06.000Z",
+      "date": "2026-12-26",
+      "geocode": {
+        "lat": 49.16,
+        "lon": 31.253,
+        "place": "Україна",
+        "country": "UA",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-dad1635fc3ae",
+      "text": "У Києві пролунали нові вибухи, інформують журналісти Суспільного.",
+      "url": "https://t.me/suspilnenews/81613",
+      "platform": "telegram",
+      "author": "СУСПІЛЬНЕ НОВИНИ",
+      "published": "2026-12-26T00:14:39.000Z",
+      "date": "2026-12-26",
+      "geocode": {
+        "lat": 50.4501,
+        "lon": 30.5234,
+        "place": "Київ",
+        "country": "UA",
+        "precision": "місто"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-1f2b8879ea0d",
+      "text": "У Києві пролунали нові вибухи, інформують журналісти Суспільного. #Ukraine #Україна #News #Новини",
+      "url": "https://tg.anyfeed.cc/post/suspilnenews-81613",
+      "platform": "mastodon",
+      "author": "suspilnenews@tg.anyfeed.cc",
+      "published": "2026-12-26T00:14:39.000Z",
+      "date": "2026-12-26",
+      "geocode": {
+        "lat": 50.4501,
+        "lon": 30.5234,
+        "place": "Київ",
+        "country": "UA",
+        "precision": "місто"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-b7df982e6041",
+      "text": "Росія вдруге за ніч атакувала Київ балістикою: пошкоджений житловий будинок Росіяни вдруге за ніч 26 грудня атакували Київ балістикою та пошкодили житловий будинок, також ракетну і дронову загрозу оголосили в багатьох областях України. Джерело: КМВА , Повітряні сили Деталі: О 02:11, трохи більше ніж через годину після відбою першої повітряної тривоги, Повітряні сили знову попередили про балістику ",
+      "url": "https://www.pravda.com.ua/news/2026/12/26/8069471/",
+      "platform": "mastodon",
+      "author": "ukrpravda@rss.anyfeed.cc",
+      "published": "2026-12-26T00:11:00.000Z",
+      "date": "2026-12-26",
+      "geocode": {
+        "lat": 50.4501,
+        "lon": 30.5234,
+        "place": "Київ",
+        "country": "UA",
+        "precision": "місто"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-ec32a2a7561e",
+      "text": "Звинувачувати Росію у диверсії зарано — кандидат у президенти Сербії про вибухи на збройовому заводі Радомир Саїчич, сербський професор хімії, якому прогнозують перемогу на президентських виборах за два дні, заявив у п'ятницю, що причина смертоносного вибуху на заводі з виробництва вибухових речовин досі невідома, а звинувачувати&nbsp;Росію передчасно. У своєму першому публічному коментарі щодо пр",
+      "url": "https://zn.ua/ukr/europe/zvinuvachuvati-rosiju-u-diversiji-zarano-kandidat-u-prezidenti-serbiji-pro-vibukhi-na-zbrojovomu-zavodi.html",
+      "platform": "mastodon",
+      "author": "zn_ua@rss.anyfeed.cc",
+      "published": "2026-12-26T00:08:00.000Z",
+      "date": "2026-12-26",
+      "geocode": {
+        "lat": 44.222,
+        "lon": 20.789,
+        "place": "Сербія",
+        "country": "RS",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-bac6be2e77b2",
+      "text": "🔴 Drone Attack | 9/10 🇺🇦 🇷🇺 Russian loitering munitions attack northern Ukraine regions Multiple Russian loitering munitions attacks confirmed across Chernihiv, Kyiv, Zhytomyr and Cherkasy regions. Drones targeting Horodnia, Slavutych, Honcharivske, Chornobyl and other settlements. # OSINT # NewsGroup # Ukraine # DroneAttack # NorthernFront # Chernihiv",
+      "url": "https://social.vir.group/@analytics/117849663894586093",
+      "platform": "mastodon",
+      "author": "analytics@social.vir.group",
+      "published": "2026-12-25T23:59:22.000Z",
+      "date": "2026-12-26",
+      "geocode": {
+        "lat": 50.4501,
+        "lon": 30.5234,
+        "place": "Київ",
+        "country": "UA",
+        "precision": "місто"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-600c56a781dc",
+      "text": "🔴 Air Strike | 10/10 🇺🇦 🇷🇺 Russian missiles strike Kyiv after Christmas ceasefire expires Following expiration of 48-hour ceasefire on December 25 at 23:59 UTC, Russian missiles struck Kyiv. Preliminary reports indicate CHP-4 combined heat and power plant targeted. Explosions confirmed in city. # OSINT # NewsGroup # Ukraine # AirStrike # Kyiv # RussianMissiles",
+      "url": "https://social.vir.group/@analytics/117849663796841040",
+      "platform": "mastodon",
+      "author": "analytics@social.vir.group",
+      "published": "2026-12-25T23:59:20.000Z",
+      "date": "2026-12-26",
+      "geocode": {
+        "lat": 50.4501,
+        "lon": 30.5234,
+        "place": "Київ",
+        "country": "UA",
+        "precision": "місто"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-f584c6543f9f",
+      "text": "Let there be no doubt who the aggressor is. Putin’s a vile, soulless and very evil man… # UkraineWar # Ukraine # Russia # Putin # Zelensky # Christmas # Ceasefire # War # Truce # Aggressor # Russian Russia launches missile attack on Kyiv after Christmas ceasefire expires https://www. bbc.co.uk/news/articles/cqlyyv v34eydo",
+      "url": "https://mastodon.scot/@AGT/117849643178013358",
+      "platform": "mastodon",
+      "author": "AGT@mastodon.scot",
+      "published": "2026-12-25T23:54:06.000Z",
+      "date": "2026-12-26",
+      "geocode": {
+        "lat": 50.4501,
+        "lon": 30.5234,
+        "place": "Київ",
+        "country": "UA",
+        "precision": "місто"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-be43dc3eafc1",
+      "text": "KYIV INDEPENDENT: Russia launches ballistic missiles at Kyiv shortly after Christmas ceasefire ends https:// kyivindependent.com/russia-lau nches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/ The attacks come just one hour after a Christmas ceasefire negotiated by the U.S. expired at 11:01 p.m. on Dec. 25, 48 hours after it began. # Ukraine",
+      "url": "https://mstdn.social/@ukrdef/117849637420249734",
+      "platform": "mastodon",
+      "author": "ukrdef@mstdn.social",
+      "published": "2026-12-25T23:52:38.000Z",
+      "date": "2026-12-26",
+      "geocode": {
+        "lat": 50.4501,
+        "lon": 30.5234,
+        "place": "Київ",
+        "country": "UA",
+        "precision": "місто"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-c2caa096f40f",
+      "text": "📰 Russia attacks car carrying civilians in Zaporizhzhia region during ceasefire: one woman killed, two wounded – 65th Separate Mechanized Brigade 🔗 https:// censor.net/en/news/4040636/rus sia-attacks-car-carrying-civilians-in-zaporizhzhia-region-during-ceasefire-one-woman-killed-two # News # RussianInvasion # RussianWar # Ukraine",
+      "url": "https://masto.ai/@ukraine/117849615193084885",
+      "platform": "mastodon",
+      "author": "ukraine@masto.ai",
+      "published": "2026-12-25T23:46:59.000Z",
+      "date": "2026-12-26",
+      "geocode": {
+        "lat": 49.16,
+        "lon": 31.253,
+        "place": "Україна",
+        "country": "UA",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-13a3ea49c46d",
+      "text": "Youth and Sports Ministry opens exhibition on sports facilities destroyed by Russian attacks The Ministry of Youth and Sports of Ukraine has opened an exhibition dedicated to the country's sports facilities destroyed by Russian aggression. ukrinform.net/rubric-vidbudova/4198817-youth-and-sports-ministry-opens-exhibition-on-sports-facilities-destroyed-by-russian-attacks.html #Ukraine #News #Ukraine",
+      "url": "https://www.ukrinform.net/rubric-vidbudova/4198817-youth-and-sports-ministry-opens-exhibition-on-sports-facilities-destroyed-by-russian-attacks.html",
+      "platform": "mastodon",
+      "author": "Ukrinform@rss.anyfeed.cc",
+      "published": "2026-12-25T23:30:00.000Z",
+      "date": "2026-12-26",
+      "geocode": {
+        "lat": 49.16,
+        "lon": 31.253,
+        "place": "Україна",
+        "country": "UA",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-4357eb37acd5",
+      "text": "\"Сигнал для всього НАТО\": Міністр оборони Польщі відреагував на російську ракету в Фінляндії Польський міністр оборони Владислав Косіняк-Камиш назвав російську ракету, збиту в повітряному просторі Фінляндії, сигналом для всього НАТО, наголосивши, що спільним обов'язком Альянсу є зміцнення його східного флангу. Джерело: Косіняк-Камиш у соцмережі Х Пряма мова: \"Російська ракета над Фінляндією – це с",
+      "url": "https://www.pravda.com.ua/news/2026/12/26/8069470/",
+      "platform": "mastodon",
+      "author": "ukrpravda@rss.anyfeed.cc",
+      "published": "2026-12-25T23:13:00.000Z",
+      "date": "2026-12-26",
+      "geocode": {
+        "lat": 64.505,
+        "lon": 26.283,
+        "place": "Фінляндія",
+        "country": "FI",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-67cac565e010",
+      "text": "Спустя примерно два часа после завершения перемирия Киев был подвергнут ракетному удару. О взрывах в столице Украины сообщил мэр Виталий Кличко. Он сообщил о попадании в объект инфраструктуры. В телеграм-каналах сообщают о перебоях с электричеством . Запорожье было атаковано управляемыми авиабомбами. 🔗 Сайт без ВПН | YouTube | Х | Instagram | Рассылка",
+      "url": "https://t.me/radiosvoboda/108773",
+      "platform": "telegram",
+      "author": "Radio Svoboda",
+      "published": "2026-12-25T23:06:53.000Z",
+      "date": "2026-12-26",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-e45d60a8c2c6",
+      "text": "There are 683 days until the next theoretical Presidential Election and 757 days until the next optional Inauguration Day. Presidency/Regime progress: █████▒▒▒▒▒ 50% Until Next Inauguration : ████▒▒▒▒▒▒ 48% #protest Trump Action Tracker | Keeping...",
+      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:r73kjlwfdyge5x2laitip3pc/post/3n5jpds5jol2h",
+      "platform": "mastodon",
+      "author": "uspol.skyfleet.blue@bsky.brid.gy",
+      "published": "2026-12-25T23:03:03.267Z",
+      "date": "2026-12-26",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-a967112cb1fb",
+      "text": "New chords up. Appreciating หยุดก่อน (stop First) by คาราวาน. A country staple. The phaser effect is trippy. Start picking. Page: https:// chordyes.com/chord/stop-first # guitarcapo # guitarslide # thai # folk # malevocalist # protest # peace",
+      "url": "https://mastodon.social/@chordyes/117849422751306822",
+      "platform": "mastodon",
+      "author": "chordyes",
+      "published": "2026-12-25T22:58:02.904Z",
+      "date": "2026-12-25",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-28cbcff4acd2",
+      "text": "У Києві пролунали вибухи, повідомили кореспонденти Суспільного. В столиці оголошена повітряна тривога через ракетну небезпеку.",
+      "url": "https://t.me/suspilnenews/81611",
+      "platform": "telegram",
+      "author": "СУСПІЛЬНЕ НОВИНИ",
+      "published": "2026-12-25T22:09:57.000Z",
+      "date": "2026-12-25",
+      "geocode": {
+        "lat": 50.4501,
+        "lon": 30.5234,
+        "place": "Київ",
+        "country": "UA",
+        "precision": "місто"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-3fb23e98d996",
+      "text": "Gadi Eisenkot, Israel's prime minister, announced on December 25 that he wants to restore regular meetings with opposition leader Benjamin Netanyahu. Read on The Fact Wire 👇 https://www. thefactwire.com/article/eisenk ot-wants-to-restore-meetings-with-netanyahu # GadiEisenkot # Israel # BenjaminNetanyahu # Opposition # Protest",
+      "url": "https://mastodon.social/@thefactwire/117849157551990732",
+      "platform": "mastodon",
+      "author": "thefactwire",
+      "published": "2026-12-25T21:50:36.281Z",
+      "date": "2026-12-25",
+      "geocode": {
+        "lat": 31.461,
+        "lon": 35.004,
+        "place": "Ізраїль",
+        "country": "IL",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-534e761c388a",
+      "text": "Кандидат в президенты Сербии от \"Студенческого списка\" Радомир Саичич заявил, что обвинять Россию во взрыве в Бариче преждевременно Кандидат в президенты Сербии от победившего на выборах \"Студенческого списка\" Радомир Саичич заявил, что обвинять Россию во взрыве на заводе боеприпасов под Белградом преждевременно, так как причина взрыва до сих пор не установлена. Об этом он заявил в разговоре с Reu",
+      "url": "https://t.me/radiosvoboda/108769",
+      "platform": "telegram",
+      "author": "Radio Svoboda",
+      "published": "2026-12-25T20:45:03.000Z",
+      "date": "2026-12-25",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-289bb072386e",
+      "text": "Chords for this anthem. Continuing with ปะการัง (coral) by ซูซู. It has a certain aura to it. Give it a try. Notes: https:// chordyes.com/chord/coral # guitarstrap # guitarcase # thai # folk # environmental # protest # malevocalist",
+      "url": "https://mastodon.social/@chordyes/117848809363231909",
+      "platform": "mastodon",
+      "author": "chordyes",
+      "published": "2026-12-25T20:22:03.341Z",
+      "date": "2026-12-25",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-da1c6f9e5017",
+      "text": "https://www. youtube.com/shorts/u-WtL-JV1Q0 # SCOTUS # Racism # VotingRights # Louisiana # Activism # Protest # Congress # HakeemJeffries # ChuckSchumer # TermLimits # January3rd",
+      "url": "https://mastodon.social/@donhawkins/117848714342738449",
+      "platform": "mastodon",
+      "author": "donhawkins",
+      "published": "2026-12-25T19:57:53.449Z",
+      "date": "2026-12-25",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-a2b78b56b365",
+      "text": "Drei Finger einer Hand sind nach Angaben des Rettungsdienstes betroffen. Der 12-Jährige wurde ins Klinikum Bielefeld eingeliefert. # WDR # Böller # Explosion # schwerverletzt # Jugendlicher # BielefeldBrake # KlinikumBielefeld # Hand # Finger # Handchirurgie # NRW Bei der Explosion eines Böllers wurde in Bielefeld-Brake ein 12-jähriger Junge schwer verletzt",
+      "url": "https://squeet.me/display/962c3e10-d4adf60c-e0bfb8af82e3c5bc",
+      "platform": "mastodon",
+      "author": "wdr@squeet.me",
+      "published": "2026-12-25T19:29:58.000Z",
+      "date": "2026-12-25",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-83611c8ae4f2",
+      "text": "There are 683 days until the next theoretical Presidential Election and 757 days until the next optional Inauguration Day. Presidency/Regime progress: █████▒▒▒▒▒ 50% Until Next Inauguration : ████▒▒▒▒▒▒ 48% #protest Trump Action Tracker | Keeping...",
+      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:r73kjlwfdyge5x2laitip3pc/post/3n5jbwldeln23",
+      "platform": "mastodon",
+      "author": "uspol.skyfleet.blue@bsky.brid.gy",
+      "published": "2026-12-25T19:03:01.268Z",
+      "date": "2026-12-25",
+      "geocode": null,
       "confidence": "неперевірений сигнал"
     },
     {
@@ -313,23 +650,6 @@
       "published": "2026-12-25T18:07:02.000Z",
       "date": "2026-12-25",
       "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-3b8a8595ee51",
-      "text": "https:// youtu.be/4ZWrxqRqzsI ⚡️🇬🇧 Are Western sanctions finally crippling Russia’s war machine? (The Sun VIDEO) # Ukraine # Press # Kyiv # Odesa # Lviv # Kharkiv # Vote2028 # Democrats # Kherson # Berlin # Brussels # USA # America # France # Germany # UK # US # PACE # CoE # Paris # London # Media # News # Headlines # NATO # MAGASupportsRussianTerror # 12yrInvasionOfUkraine # HybridAttacksAreTer",
-      "url": "https://mastodon.online/@SocraticEthics/117848275303504409",
-      "platform": "mastodon",
-      "author": "SocraticEthics@mastodon.online",
-      "published": "2026-12-25T18:06:14.000Z",
-      "date": "2026-12-25",
-      "geocode": {
-        "lat": 50.8503,
-        "lon": 4.3517,
-        "place": "Брюссель",
-        "country": "BE",
-        "precision": "місто"
-      },
       "confidence": "неперевірений сигнал"
     },
     {
@@ -367,23 +687,6 @@
         "lon": 20.05,
         "place": "Албанія",
         "country": "AL",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-5c6178ea3876",
-      "text": "US European Command says no major strikes recorded between Russia and Ukraine over past day US European Command has reported that the Christmas ceasefire between Russia and Ukraine has lasted for 24 hours and \"no major long-range strikes\" have been reported by either country. Source: US European Command (EUCOM) on X (Twitter) Quote: \"The Christmas Ceasefire between Russia and Ukraine is holding ov",
-      "url": "https://www.pravda.com.ua/eng/news/2026/12/25/8069456/",
-      "platform": "mastodon",
-      "author": "pravda_english@rss.anyfeed.cc",
-      "published": "2026-12-25T17:23:00.000Z",
-      "date": "2026-12-25",
-      "geocode": {
-        "lat": 49.16,
-        "lon": 31.253,
-        "place": "Україна",
-        "country": "UA",
         "precision": "країна"
       },
       "confidence": "неперевірений сигнал"
@@ -568,17 +871,6 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-b0755ad91b7b",
-      "text": "📸 Христиане по всему миру празднуют Рождество Христово. Фото В пятницу 25 декабря католики, протестанты, большая часть православных и многие другие христианские конфессии мира отмечают Рождество Христово. Накануне, в рождественский сочельник, по всему миру прошли праздничные службы. 🔗 Русская служба Би-би-си собрала кадры рождественских праздников из разных стран. Смотрите их по ссылке 🔗 Сайт б",
-      "url": "https://t.me/bbcrussian/102803",
-      "platform": "telegram",
-      "author": "BBC News Russian",
-      "published": "2026-12-25T12:43:04.000Z",
-      "date": "2026-12-25",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
       "id": "s-98d7c040d0a3",
       "text": "Women's protest outside a church in Poland in defense of the right to choose https:// clip.place/w/tCRzwQvkJk2HLsfCB X69CF",
       "url": "https://clip.place/w/tCRzwQvkJk2HLsfCBX69CF",
@@ -666,23 +958,6 @@
       "published": "2026-12-25T09:49:31.429Z",
       "date": "2026-12-25",
       "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-4d3d31b22224",
-      "text": "Trump says he hopes the ceasefire between Ukraine and Russia holds, but admits it could break down. Asked what would happen if it were violated, he gave no direct answer. Asked about the deadly explosion at Serbia's Prva Iskra defense plant earlier this month, Trump questioned why Russia would be behind it. He floated an accident, said nobody knows if a missile was involved and that more should be",
-      "url": "https://t.me/wartranslated/21338",
-      "platform": "telegram",
-      "author": "WarTranslated",
-      "published": "2026-12-25T08:28:19.000Z",
-      "date": "2026-12-25",
-      "geocode": {
-        "lat": 49.16,
-        "lon": 31.253,
-        "place": "Україна",
-        "country": "UA",
-        "precision": "країна"
-      },
       "confidence": "неперевірений сигнал"
     },
     {
@@ -1309,28 +1584,6 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-efee4402ffaa",
-      "text": "Strahlende Geschenke? Nein Danke! Abeilaktion gegen Castor ich bin endlich dazu gekommen ein paar Bilder der Aktion gegen die Jülich -Ahaus Castortransporte letzte Woche, auf meinem Blog zu veröffentlichen! #antiatom #Atommuell #Westcastor #Atomkraft #Protest #castor #klettern #Kletteraktion blog.eichhoernchen.fr/post/strahlend...",
-      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:6za7rw6hixcopusbqx2fm52p/post/3n5eiorn5is2l",
-      "platform": "mastodon",
-      "author": "hoernchencecile.bsky.social@bsky.brid.gy",
-      "published": "2026-12-23T21:20:37.015Z",
-      "date": "2026-12-23",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-e07271651663",
-      "text": "Strahlende Geschenke? Nein Danke! Abeilaktion gegen Castor ich bin endlich dazu gekommen ein paar Bilder der Aktion gegen die Jülich -Ahaus Castortransporte letzte Woche, auf meinem Blog zu veröffentlichen! https:// blog.eichhoernchen.fr/post/str ahlende-geschenke-nein-danke-abeilaktion-gegen-castor/ # antiatom # Atommuel # Castor # Westcastor # Atomkraft # Protest # Klettern",
-      "url": "https://todon.eu/@HoernchenCecile/117837693487592046",
-      "platform": "mastodon",
-      "author": "HoernchenCecile@todon.eu",
-      "published": "2026-12-23T21:15:08.000Z",
-      "date": "2026-12-23",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
       "id": "s-8aee472c4153",
       "text": "Володимир Зеленський зателефонував Дональду Трампу і сказав, що Росія, швидше за все, вдарить Україною перед різдвяним перемир'ям. Президент України попросив передати Москві повідомлення із закликом до «стриманості». Трамп відповів, що спробує, та підтвердив Axios , що просив Росію цього робити. За кілька годин Росія завдала масованого удару.&nbsp; Трамп у коментарі Axios підтвердив, що Зеленський",
       "url": "https://uk.tg.anyfeed.cc/post/worldprotest-68920",
@@ -1343,56 +1596,6 @@
         "lon": 37.6173,
         "place": "Москва",
         "country": "RU",
-        "precision": "місто"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-5b4c190fd04c",
-      "text": "Владимир Зеленский позвонил Дональду Трампу и сказал, что Россия, скорее всего, ударит по Украине&nbsp; перед рождественским перемирием. Президент Украины попросил передать Москве&nbsp; сообщение с призывом к «сдержанности». Трамп ответил, что попробует, и подтвердил Axios , что просил Россию этого не делать. Через несколько часов Россия нанесла массированный удар.&nbsp; Трамп в комментарии Axios ",
-      "url": "https://tg.anyfeed.cc/post/worldprotest-68920",
-      "platform": "mastodon",
-      "author": "worldprotest@tg.anyfeed.cc",
-      "published": "2026-12-23T20:27:53.000Z",
-      "date": "2026-12-23",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-37efe0bd347b",
-      "text": "\"Seit Tagen reißen die Meldungen aus dem Haus nicht ab, die vermummten Securities im Auftrag der Briefkastenfirma Lafone Investments, welcher die Rigaer Straße 94 gehört, würden die verbleibenden Be­woh­ne­r:in­nen des Hauses terrorisieren. Erst am Montag hätten sie demnach einen Bewohner mit gültigem Mietvertrag vor die Tür gesetzt\" https:// taz.de/Secus-kontrollieren-die -Rigaer-94/!6240549/ # R",
-      "url": "https://muenchen.social/@drueckeberger/117837413293181826",
-      "platform": "mastodon",
-      "author": "drueckeberger@muenchen.social",
-      "published": "2026-12-23T20:03:53.000Z",
-      "date": "2026-12-23",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-b4b93b974496",
-      "text": "'Opeens ben je dan een dissident' Kennismaken met de makers: rond de kerstdagen spreken we met alle programmamakers van Recht voor Allen. Wie zijn ze, wat drijft ze en wat willen ze de komende tijd doen bij dit kanaal? Vandaag: Martijntje Smits, techniekfilosoof, ingenieur en presentator van Propagandapraat, in gesprek met Chris de Ploeg. Bekijk de hele uitzending van Recht voor Allen op YouTube o",
-      "url": "https://mastodon.online/@marcovanduijn/117837407074870910",
-      "platform": "mastodon",
-      "author": "marcovanduijn@mastodon.online",
-      "published": "2026-12-23T20:02:18.000Z",
-      "date": "2026-12-23",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-58085d309981",
-      "text": "Aus dem Liveticker: [16:55] Unsere Nachbar*innen organisieren am 24. und 25. Dezember ganz besondere Feierlichkeiten. Wir sind glücklich zu sehen, dass der solidarische Geist weiterhin hier im Kiez präsent ist und sogar wächst. https:// rigaer94.aktionsticker.org/ # XMas # Christmas # Berlin # R94 # Rigaer94 # Protest",
-      "url": "https://muenchen.social/@drueckeberger/117837241842369030",
-      "platform": "mastodon",
-      "author": "drueckeberger@muenchen.social",
-      "published": "2026-12-23T19:20:16.000Z",
-      "date": "2026-12-23",
-      "geocode": {
-        "lat": 52.52,
-        "lon": 13.405,
-        "place": "Берлін",
-        "country": "DE",
         "precision": "місто"
       },
       "confidence": "неперевірений сигнал"
@@ -1428,23 +1631,6 @@
       "published": "2026-12-23T18:29:34.000Z",
       "date": "2026-12-23",
       "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-21b0f789b6e2",
-      "text": "🟡 Industrial Accident / Potential Sabotage | 7/10 🇨🇳 Explosion at chemical factory in Yuncheng, Shanxi Province, China A large explosion was reported at an industrial facility in Yuncheng, Shanxi Province. Fires and smoke observed from the site. Cause of explosion remains undetermined. # OSINT # NewsGroup # China # IndustrialAccident # Explosion # Shanxi",
-      "url": "https://social.vir.group/@analytics/117836991459590515",
-      "platform": "mastodon",
-      "author": "analytics@social.vir.group",
-      "published": "2026-12-23T18:16:36.000Z",
-      "date": "2026-12-23",
-      "geocode": {
-        "lat": 36.617,
-        "lon": 103.797,
-        "place": "Китай",
-        "country": "CN",
-        "precision": "країна"
-      },
       "confidence": "неперевірений сигнал"
     },
     {
