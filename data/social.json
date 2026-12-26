@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T17:43:47.539Z",
+  "generatedAt": "2026-12-26T21:54:36.159Z",
   "windowDays": 7,
   "note": "Неофіційні сигнали з публічних сторінок. Кожен запис має мітку «неперевірений сигнал». Текст — уривок джерела, не переказ.",
   "sources": [
@@ -7,7 +7,7 @@
       "name": "Telegram @suspilnenews",
       "platform": "telegram",
       "ok": true,
-      "received": 5,
+      "received": 6,
       "error": null
     },
     {
@@ -126,14 +126,14 @@
       "name": "Telegram @radiosvoboda",
       "platform": "telegram",
       "ok": true,
-      "received": 1,
+      "received": 0,
       "error": null
     },
     {
       "name": "Telegram @wartranslated",
       "platform": "telegram",
       "ok": true,
-      "received": 6,
+      "received": 1,
       "error": null
     },
     {
@@ -237,29 +237,63 @@
   ],
   "items": [
     {
-      "id": "s-a9b5c7067ee9",
-      "text": "Zelenskyy cautions Ukraine of imminent Russian missile assault before year-end Ukrainian President Zelenskyy warns of potential large-scale Russian strikes before New Year, as Moscow resumes attacks after Christmas... https:// homebasetvgh.com/news/qh70cm51 rf69zhawpvt3rw0p518mv0hh # Ukraine # Russia # Conflict # HomebaseTV # GhanaNews",
-      "url": "https://mastodon.social/@homebasetvgh/117853816756148181",
+      "id": "s-854ee169f509",
+      "text": "У Сербії збили дрон біля зруйнованого заводу вибухівки Сербські військові у суботу, 26 грудня, збили безпілотник у закритій зоні навколо заводу з виробництва вибухових речовин «Перша іскра» (Prva Iskra – Namenska) у місті Барич неподалік Белграда. Два тижні тому на цьому підприємстві сталася серія руйнівних вибухів, до яких, за попередніми оцінками західних розвідок, може бути причетна Росія . Про",
+      "url": "https://zn.ua/ukr/europe/u-serbiji-zbili-dron-bilja-zrujnovanoho-zavodu-vibukhivki.html",
       "platform": "mastodon",
-      "author": "homebasetvgh",
-      "published": "2026-12-26T17:35:30.099Z",
+      "author": "zn_ua@rss.anyfeed.cc",
+      "published": "2026-12-26T21:34:27.000Z",
       "date": "2026-12-26",
       "geocode": {
-        "lat": 55.7558,
-        "lon": 37.6173,
-        "place": "Москва",
-        "country": "RU",
+        "lat": 44.222,
+        "lon": 20.789,
+        "place": "Сербія",
+        "country": "RS",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-e48aa5ead1fd",
+      "text": "У Львові через вибух гранати в квартирі загинув чоловік, поранено жінку У Львові на вулиці Виговського чоловік, імовірно, підірвав гранату в квартирі багатоповерхівки. Він загинув, жінка дістала поранень. Джерело: поліція Львівської області Деталі: Повідомлення від медиків про вибух у квартирі на п'ятому поверсі багатоповерхівки на вулиці Виговського у Львові надійшло до поліції близько 21:50. Уна",
+      "url": "https://www.pravda.com.ua/news/2026/12/26/8069563/",
+      "platform": "mastodon",
+      "author": "ukrpravda@rss.anyfeed.cc",
+      "published": "2026-12-26T21:33:00.000Z",
+      "date": "2026-12-26",
+      "geocode": {
+        "lat": 49.8397,
+        "lon": 24.0297,
+        "place": "Львів",
+        "country": "UA",
         "precision": "місто"
       },
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-073442bb45cd",
-      "text": "🎞️ ⚡KREMLIN IS UNDER ATTACK! PUTIN RECEIVED A DEATH SENTENCE! EUROPE PREPARING A BLOODY FINALE?! 🔗 https://www. youtube.com/watch?v=0qavRm-tnao # Explainer # News # Report # RussianWar # TV # Ukraine # Video",
-      "url": "https://masto.ai/@ukraine/117853786495116501",
+      "id": "s-cfb13eae979d",
+      "text": "Cuba Libre 6-Link # Rengay by Nara Moore, Paul David Mena @ extraspecialbitter # Poetry # 詩 # NMPoetry # Haiga # 俳画 # Cuba # Protest # Political # USPol # LatinAmerica",
+      "url": "https://indieauthors.social/@NaraMoore_Author_Poet/117854744779143813",
       "platform": "mastodon",
-      "author": "ukraine@masto.ai",
-      "published": "2026-12-26T17:27:48.000Z",
+      "author": "NaraMoore_Author_Poet@indieauthors.social",
+      "published": "2026-12-26T21:31:30.000Z",
+      "date": "2026-12-26",
+      "geocode": {
+        "lat": 21.614,
+        "lon": -78.943,
+        "place": "Куба",
+        "country": "CU",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-d6c67d59b31f",
+      "text": "POST-CHRISTMAS TERROR: Ukraine under attack! Russian missile flew toward depots in FINLAND #Ukraine - YouTube",
+      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:yx2nfpytmmze4fau2qxw2c5a/post/azln6sj7q5hx7",
+      "platform": "mastodon",
+      "author": "amplifyukraine.eu@bsky.brid.gy",
+      "published": "2026-12-26T21:15:00.802Z",
       "date": "2026-12-26",
       "geocode": {
         "lat": 49.16,
@@ -271,12 +305,46 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-3b21f90fbeb6",
-      "text": "🔴 Missile Strike | 10/10 🇺🇦 🇷🇺 Massive Missile Strike on Kyiv Following End of Christmas Ceasefire Russian missiles struck the capital: 4 quasi-ballistic cruise missiles 3M22 Zircon/3M55 Onyx-M launched from Kursk and 8 ballistic missiles 9M723 Iskander-M/RMU-48 from Bryansk. Total: 12 missiles directed at Kyiv. # OSINT # NewsGroup # Ukraine # Kyiv # MissileStrike # RussianAttack",
-      "url": "https://social.vir.group/@analytics/117853784270381265",
+      "id": "s-e7e62b351c4a",
+      "text": "RE: https:// journa.host/@ScottLucas/117851 408764949581 # Poland fighter jets intercept # Russia reconnaissance plane over Baltic Sea, 140 km north of coastal town of Leba Russian drone enter Polish airspace during widespread attack on # Ukraine on Saturday evening, likely as a result of \"electronic warfare measures\" implemented by Ukrainian air defenses",
+      "url": "https://journa.host/@ScottLucas/117854648460649628",
       "platform": "mastodon",
-      "author": "analytics@social.vir.group",
-      "published": "2026-12-26T17:27:14.000Z",
+      "author": "ScottLucas@journa.host",
+      "published": "2026-12-26T21:07:00.000Z",
+      "date": "2026-12-26",
+      "geocode": {
+        "lat": 49.16,
+        "lon": 31.253,
+        "place": "Україна",
+        "country": "UA",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-17ef34992ce6",
+      "text": "У Сербії поблизу оборонного заводу Prva Iskra Namenska військові збили невідомий дрон. За даними Pink.rs , безпілотник виявили в охоронюваній «червоній зоні» біля заводу вибухових речовин. Після вибуху на Prva Iskra 12 грудня американська розвідка дійшла попереднього висновку про причетність російського ГРУ. Тоді загинули 20 людей. #Ukraine #Україна #UkraineWar",
+      "url": "https://tg.anyfeed.cc/post/ssternenko-67733",
+      "platform": "mastodon",
+      "author": "ssternenko@tg.anyfeed.cc",
+      "published": "2026-12-26T20:56:01.000Z",
+      "date": "2026-12-26",
+      "geocode": {
+        "lat": 49.16,
+        "lon": 31.253,
+        "place": "Україна",
+        "country": "UA",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-3cb4daf618fc",
+      "text": "KYIV INDEPENDENT: Russian drone violates Polish airspace before crashing, officials say https:// kyivindependent.com/russian-dr one-violates-polish-airspace-officials-say/ According to Poland's Operational Command, a Russian unmanned aerial vehicle (UAV) entered Polish airspace, likely as a result of \"electronic warfare measures\" implemented by Ukrainian air defenses as Russian drones attacked cit",
+      "url": "https://mstdn.social/@ukrdef/117854600005299285",
+      "platform": "mastodon",
+      "author": "ukrdef@mstdn.social",
+      "published": "2026-12-26T20:54:41.000Z",
       "date": "2026-12-26",
       "geocode": {
         "lat": 50.4501,
@@ -288,12 +356,12 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-7af2b09c4f06",
-      "text": "Air defenses neutralize 146 Russian Shahed drones over Ukraine during the day Air defense forces have neutralized 146 Russian attack drones, including 108 jet-powered Shahed drones, over Ukraine during the day. ukrinform.net/rubric-ato/4199180-air-defenses-neutralize-146-russian-shahed-drones-over-ukraine-during-the-day.html #Ukraine #News #UkraineWar",
-      "url": "https://www.ukrinform.net/rubric-ato/4199180-air-defenses-neutralize-146-russian-shahed-drones-over-ukraine-during-the-day.html",
+      "id": "s-b1797e8f1bdd",
+      "text": "📰 Zelenskyy urges Ukrainians to warn friends and acquaintances that Russia is preparing a new attack 🔗 https://www. pravda.com.ua/eng/news/2026/12 /26/8069531/ # News # RussianInvasion # RussianWar # Ukraine",
+      "url": "https://masto.ai/@ukraine/117854586956389755",
       "platform": "mastodon",
-      "author": "Ukrinform@rss.anyfeed.cc",
-      "published": "2026-12-26T17:23:00.000Z",
+      "author": "ukraine@masto.ai",
+      "published": "2026-12-26T20:51:22.000Z",
       "date": "2026-12-26",
       "geocode": {
         "lat": 49.16,
@@ -301,6 +369,85 @@
         "place": "Україна",
         "country": "UA",
         "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-fa505d0d86ec",
+      "text": "𝗢𝗽𝗻𝗶𝗲𝘂𝘄 𝗺𝗮𝘀𝘀𝗮𝗮𝗹 𝗽𝗿𝗼𝘁𝗲𝘀𝘁 𝘁𝗲𝗴𝗲𝗻 𝗜𝘀𝗿𝗮𝗲̈𝗹𝗶𝘀𝗰𝗵𝗲 𝗿𝗲𝗴𝗲𝗿𝗶𝗻𝗴: 𝗯𝗲𝘁𝗼𝗴𝗲𝗿𝘀 𝗱𝗼𝗼𝗿𝗯𝗿𝗲𝗸𝗲𝗻 𝗱𝗿𝗮𝗻𝗴𝗵𝗲𝗸𝗸𝗲𝗻 𝗲𝗻 𝗯𝗹𝗼𝗸𝗸𝗲𝗿𝗲𝗻 𝘀𝗻𝗲𝗹𝘄𝗲𝗴 In Tel Aviv zijn vanavond opnieuw duizenden mensen op straat gekomen na een oproep van de voormalige Israëlische premier Benjamin Netanyahu om te protesteren tegen de regering van Gadi Eisenkot. Vorige ",
+      "url": "https://mastodon.be/@vrtnws/117854579163850562",
+      "platform": "mastodon",
+      "author": "vrtnws@mastodon.be",
+      "published": "2026-12-26T20:49:23.000Z",
+      "date": "2026-12-26",
+      "geocode": {
+        "lat": 32.0853,
+        "lon": 34.7818,
+        "place": "Тель-Авів",
+        "country": "IL",
+        "precision": "місто"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-0e1f1c97704c",
+      "text": "🛡️ On 26 Dec (07:00–18:30), russia attacked # Ukraine with 187 Shahed-type UAVs (147 jet-powered), plus Gerbera and Parody decoy drones. Air defences downed or neutralised 146 of the drones as of 18:30, per Ukraine's Air Force; up to 20 remain in the air. Strikes hit 22 locations; the attack is ongoing. # Ukraine",
+      "url": "https://mastodon.ie/@EugeneMcParland/117854573185656666",
+      "platform": "mastodon",
+      "author": "EugeneMcParland@mastodon.ie",
+      "published": "2026-12-26T20:47:52.000Z",
+      "date": "2026-12-26",
+      "geocode": {
+        "lat": 49.16,
+        "lon": 31.253,
+        "place": "Україна",
+        "country": "UA",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-36eae0301608",
+      "text": "Чутно вибухи у Львові, повідомляють кореспонденти Суспільного. Реактивні дрони рухалися з Волині на Львівщину, напередодні повідомили у Повітряних силах.",
+      "url": "https://t.me/suspilnenews/81684",
+      "platform": "telegram",
+      "author": "СУСПІЛЬНЕ НОВИНИ",
+      "published": "2026-12-26T20:23:20.000Z",
+      "date": "2026-12-26",
+      "geocode": {
+        "lat": 49.8397,
+        "lon": 24.0297,
+        "place": "Львів",
+        "country": "UA",
+        "precision": "місто"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-5e770591fb9a",
+      "text": "There are 682 days until the next theoretical Presidential Election and 756 days until the next optional Inauguration Day. Presidency/Regime progress: █████▒▒▒▒▒ 50% Until Next Inauguration : ████▒▒▒▒▒▒ 48% #protest Trump Action Tracker | Keeping...",
+      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:r73kjlwfdyge5x2laitip3pc/post/3n5lsfifkli2i",
+      "platform": "mastodon",
+      "author": "uspol.skyfleet.blue@bsky.brid.gy",
+      "published": "2026-12-26T19:03:00.870Z",
+      "date": "2026-12-26",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-b26c9a65803c",
+      "text": "🟡 Civil Unrest / Protest | 6/10 🇮🇱 Anti-government protest in Tel Aviv with heavy police presence An anti-government protest began in Tel Aviv with large police presence deployed at the scene, Israeli broadcaster N12 reported. # OSINT # NewsGroup # Israel # Protest # TelAviv # CivilUnrest",
+      "url": "https://social.vir.group/@analytics/117854042371087628",
+      "platform": "mastodon",
+      "author": "analytics@social.vir.group",
+      "published": "2026-12-26T18:32:52.000Z",
+      "date": "2026-12-26",
+      "geocode": {
+        "lat": 32.0853,
+        "lon": 34.7818,
+        "place": "Тель-Авів",
+        "country": "IL",
+        "precision": "місто"
       },
       "confidence": "неперевірений сигнал"
     },
@@ -316,35 +463,35 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-714755f0a3cd",
-      "text": "На Дніпропетровщині внаслідок російських атак постраждали шестеро людей В Дніпропетровській області унаслідок російських атак 26 грудня постраждали шестеро людей. ukrinform.ua/rubric-regions/4199177-na-dnipropetrovsini-vnaslidok-rosijskih-atak-postrazdali-sestero-ludej.html #Ukraine #Україна #News #Новини",
-      "url": "https://www.ukrinform.ua/rubric-regions/4199177-na-dnipropetrovsini-vnaslidok-rosijskih-atak-postrazdali-sestero-ludej.html",
+      "id": "s-8b73d4bc9990",
+      "text": "Щось буде США змінили маршрути цивільної авіації поряд із Кубою через спеціальну операцію. Міжнародні рейси аеропортів Флориди тепер мають заходити на посадку Атлантичного океану. #Protest #Belarus #News",
+      "url": "https://uk.tg.anyfeed.cc/post/worldprotest-68923",
       "platform": "mastodon",
-      "author": "ukrinform_ua@rss.anyfeed.cc",
-      "published": "2026-12-26T17:10:57.000Z",
+      "author": "worldprotest@uk.tg.anyfeed.cc",
+      "published": "2026-12-26T17:12:50.000Z",
       "date": "2026-12-26",
       "geocode": {
-        "lat": 49.16,
-        "lon": 31.253,
-        "place": "Україна",
-        "country": "UA",
+        "lat": 53.531,
+        "lon": 28.033,
+        "place": "Білорусь",
+        "country": "BY",
         "precision": "країна"
       },
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-39cbf3911a3e",
-      "text": "У Фінляндії допускають, що російська ракета залетіла до них випадково Міністр оборони Фінляндії Антті Хяккянен допускає, що російська крилата ракета опинилася у середу на території Фінляндії випадково, та вимагає пояснень від РФ. Джерело: Yle , повідомляє \" Європейська правда \" Деталі: Хяккянен бачить ознаки того, що потрапляння крилатої ракети на територію Фінляндії могло бути випадковістю з боку",
-      "url": "https://www.pravda.com.ua/news/2026/12/26/8069542/",
+      "id": "s-66e8d5c9b29e",
+      "text": "Что-то будет США изменили маршруты гражданской авиации рядом с Кубой из-за специальной операции. Международные рейсы аэропортов Флориды теперь должны заходить на посадку со стороны Атлантического океана. #Protest #Belarus #News",
+      "url": "https://tg.anyfeed.cc/post/worldprotest-68923",
       "platform": "mastodon",
-      "author": "ukrpravda@rss.anyfeed.cc",
-      "published": "2026-12-26T17:10:00.000Z",
+      "author": "worldprotest@tg.anyfeed.cc",
+      "published": "2026-12-26T17:12:50.000Z",
       "date": "2026-12-26",
       "geocode": {
-        "lat": 64.505,
-        "lon": 26.283,
-        "place": "Фінляндія",
-        "country": "FI",
+        "lat": 53.531,
+        "lon": 28.033,
+        "place": "Білорусь",
+        "country": "BY",
         "precision": "країна"
       },
       "confidence": "неперевірений сигнал"
@@ -358,23 +505,6 @@
       "published": "2026-12-26T16:52:03.567Z",
       "date": "2026-12-26",
       "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-f182385a93bd",
-      "text": "Ukrainian air defence downs or jams almost 150 attack drones during the day, hits recorded at 22 locations During the day on 26 December, Russian forces launched 187 attack drones against Ukraine, and Ukraine's air defence downed or jammed 146 of them. Source: Ukraine's Air Force Quote: \"Between 07:00 and 18:30 on 26 December 2026, Russian forces attacked with 187 attack drones, including Shaheds ",
-      "url": "https://www.pravda.com.ua/eng/news/2026/12/26/8069540/",
-      "platform": "mastodon",
-      "author": "pravda_english@rss.anyfeed.cc",
-      "published": "2026-12-26T16:38:00.000Z",
-      "date": "2026-12-26",
-      "geocode": {
-        "lat": 49.16,
-        "lon": 31.253,
-        "place": "Україна",
-        "country": "UA",
-        "precision": "країна"
-      },
       "confidence": "неперевірений сигнал"
     },
     {
@@ -397,23 +527,6 @@
       "published": "2026-12-26T16:30:48.000Z",
       "date": "2026-12-26",
       "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-e7fea5d134af",
-      "text": "Sybiha urges partners to strengthen support for Ukraine amid renewed Russian attacks Ukrainian Foreign Minister Andrii Sybiha has urged international partners to increase pressure on Russia and strengthen support for Ukraine after Moscow resumed massive strikes following the Christmas ceasefire. Source: European Pravda, citing Sybiha on X (Twitter) Details: The new attacks demonstrate that Kremlin",
-      "url": "https://www.pravda.com.ua/eng/news/2026/12/26/8069539/",
-      "platform": "mastodon",
-      "author": "pravda_english@rss.anyfeed.cc",
-      "published": "2026-12-26T16:26:00.000Z",
-      "date": "2026-12-26",
-      "geocode": {
-        "lat": 55.7558,
-        "lon": 37.6173,
-        "place": "Москва",
-        "country": "RU",
-        "precision": "місто"
-      },
       "confidence": "неперевірений сигнал"
     },
     {
@@ -528,40 +641,12 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-80c18c8bbaca",
-      "text": "Zelensky says Russia is preparing a new massive strike at the end of the year. HUR data shows Russian occupiers are stockpiling missiles for an attack in the last days of December. He adds that Ukraine will inform international partners and counts on a more active US response to prevent escalation.",
-      "url": "https://t.me/wartranslated/21374",
-      "platform": "telegram",
-      "author": "WarTranslated",
-      "published": "2026-12-26T13:16:50.000Z",
-      "date": "2026-12-26",
-      "geocode": {
-        "lat": 49.16,
-        "lon": 31.253,
-        "place": "Україна",
-        "country": "UA",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
       "id": "s-eafcc00134d3",
       "text": "Here's the stripped-down chart. The song is ฮิโรชิมา (hiroshima) by คาราวาน. Good song to learn. It's a country anthem. Try the melody. Full version: https:// chordyes.com/chord/hiroshima # guitarsolo # guitarriff # thai # folk # antiwar # history # protest",
       "url": "https://mastodon.social/@chordyes/117852792901723737",
       "platform": "mastodon",
       "author": "chordyes",
       "published": "2026-12-26T13:15:07.321Z",
-      "date": "2026-12-26",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-e55db5625d24",
-      "text": "Russian drones lay in ambush on the route to a wounded Ukrainian soldier, so the 58th Brigade sent in a ground robot first. Its 12.7 mm machine gun destroyed them, and the evacuation team pulled the soldier out.",
-      "url": "https://t.me/wartranslated/21373",
-      "platform": "telegram",
-      "author": "WarTranslated",
-      "published": "2026-12-26T13:08:43.000Z",
       "date": "2026-12-26",
       "geocode": null,
       "confidence": "неперевірений сигнал"
@@ -617,17 +702,6 @@
       "platform": "mastodon",
       "author": "blaulicht@freie-re.de",
       "published": "2026-12-26T12:20:00.000Z",
-      "date": "2026-12-26",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-7cb71616d15d",
-      "text": "Perm Krai governor claims a massive drone attack was repelled. 50 drones covered 1,500 km. We will learn about the results later.",
-      "url": "https://t.me/wartranslated/21372",
-      "platform": "telegram",
-      "author": "WarTranslated",
-      "published": "2026-12-26T12:14:44.000Z",
       "date": "2026-12-26",
       "geocode": null,
       "confidence": "неперевірений сигнал"
@@ -749,17 +823,6 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-89e293bbfab9",
-      "text": "Drones are attacking Perm right now.",
-      "url": "https://t.me/wartranslated/21367",
-      "platform": "telegram",
-      "author": "WarTranslated",
-      "published": "2026-12-26T09:54:48.000Z",
-      "date": "2026-12-26",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
       "id": "s-bd58ff6648c5",
       "text": "Added this to the site. Testing ถอยกันเป็นแถบ (retreat In Rows) by อำพล ลำพูน. The bass line is groovy. See the chorus guide. Learn it: https:// chordyes.com/chord/retreat-in- rows # guitarstar # guitaridol # thai # malevocalist # rock # satirical # protest",
       "url": "https://mastodon.social/@chordyes/117851994410510535",
@@ -812,23 +875,6 @@
       "published": "2026-12-26T08:33:42.000Z",
       "date": "2026-12-26",
       "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-4132f405d942",
-      "text": "Ukrainian drones attacked Russia overnight, but no strikes on Russia have been recorded so far. Several missiles were also recorded 900 km from the Ukrainian border.",
-      "url": "https://t.me/wartranslated/21364",
-      "platform": "telegram",
-      "author": "WarTranslated",
-      "published": "2026-12-26T08:24:13.000Z",
-      "date": "2026-12-26",
-      "geocode": {
-        "lat": 61.699,
-        "lon": 99.728,
-        "place": "Росія",
-        "country": "RU",
-        "precision": "країна"
-      },
       "confidence": "неперевірений сигнал"
     },
     {
@@ -984,17 +1030,6 @@
         "country": "CU",
         "precision": "країна"
       },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-67cac565e010",
-      "text": "Спустя примерно два часа после завершения перемирия Киев был подвергнут ракетному удару. О взрывах в столице Украины сообщил мэр Виталий Кличко. Он сообщил о попадании в объект инфраструктуры. В телеграм-каналах сообщают о перебоях с электричеством . Запорожье было атаковано управляемыми авиабомбами. 🔗 Сайт без ВПН | YouTube | Х | Instagram | Рассылка",
-      "url": "https://t.me/radiosvoboda/108773",
-      "platform": "telegram",
-      "author": "Radio Svoboda",
-      "published": "2026-12-25T23:06:53.000Z",
-      "date": "2026-12-26",
-      "geocode": null,
       "confidence": "неперевірений сигнал"
     },
     {
@@ -1195,96 +1230,6 @@
       "published": "2026-12-25T15:03:05.726Z",
       "date": "2026-12-25",
       "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-6eeea44db29c",
-      "text": "The American People are so eager for the Congress to take decisive actions, improve things and bring accountability, that people in River Parish Louisiana built a massive replica of the U.S. Capitol just to burn it to the ground. Our patience is wearing thin. https://www. fox8live.com/2026/12/18/river- parish-volunteers-build-massive-bonfire-depicting-us-capitol/ # USpol # protest # AbolishIce",
-      "url": "https://mastodon.online/@davidaugust/117847508440477967",
-      "platform": "mastodon",
-      "author": "davidaugust@mastodon.online",
-      "published": "2026-12-25T14:51:12.000Z",
-      "date": "2026-12-25",
-      "geocode": {
-        "lat": 39.526,
-        "lon": -99.143,
-        "place": "США",
-        "country": "US",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-88d1924742db",
-      "text": "CW: Occasional Foul Language. Always Political. Merry Resistmas from 50501! It’s the holiday season, and though we have much more work to do to defend democracy in the new year, rest and breaks are super important because they help prevent burnout! Link: https:// bsky.app/profile/50501movement .bsky.social/post/3n5ipqywaf22k ---------------------------- Reposted from 50501: The People's Movement J",
-      "url": "https://hear-me.social/@alt50501/117847230165361087",
-      "platform": "mastodon",
-      "author": "alt50501@hear-me.social",
-      "published": "2026-12-25T13:40:26.000Z",
-      "date": "2026-12-25",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-6504b96a905a",
-      "text": "We can be heroes: the inspiring people we met around the world in 2026 By Guardian reporters From an elephant conservationist in Kenya to whistleblowers exposing Sierra Leone’s narco-state, these are some of the people whose dedication and fearlessness stood out https://www. theguardian.com/global-develop ment/2026/dec/25/we-can-be-heroes-inspiring-people-world-2026 # Globaldevelopment # Madagasca",
-      "url": "https://rssfeed.media/@guardianfeeds/117847110870605578",
-      "platform": "mastodon",
-      "author": "guardianfeeds@rssfeed.media",
-      "published": "2026-12-25T13:10:06.000Z",
-      "date": "2026-12-25",
-      "geocode": {
-        "lat": 8.572,
-        "lon": -11.785,
-        "place": "Сьєрра-Леоне",
-        "country": "SL",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-a958f2a6271d",
-      "text": "In deze dagen, wereldomvattend in het teken van vrede, wens ik jullie allemaal veel liefde, goede dagen evt. samen met geliefden Kerst heeft geen betekenis meer voor me, ik zie teveel doorns aan de verhaaltjes die rond gestrooid worden Idem met sprookjes over koningen en adel dat allemaal gewoon mensen zijn zoals jij en ik alleen heeft de plaats van hun wieg hen veel voordelen gegeven Tot nu zag i",
-      "url": "https://mastodon.nl/@Ellis/117847073531701818",
-      "platform": "mastodon",
-      "author": "Ellis@mastodon.nl",
-      "published": "2026-12-25T13:00:36.000Z",
-      "date": "2026-12-25",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-98d7c040d0a3",
-      "text": "Women's protest outside a church in Poland in defense of the right to choose https:// clip.place/w/tCRzwQvkJk2HLsfCB X69CF",
-      "url": "https://clip.place/w/tCRzwQvkJk2HLsfCBX69CF",
-      "platform": "mastodon",
-      "author": "faultythunder33@clip.place",
-      "published": "2026-12-25T12:17:56.944Z",
-      "date": "2026-12-25",
-      "geocode": {
-        "lat": 52.128,
-        "lon": 19.39,
-        "place": "Польща",
-        "country": "PL",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-540a05132088",
-      "text": "strajk kobiet a kościół katolicki 😡 # strajkkobiet # polska # protest # genz # christianity # strike # poland",
-      "url": "https://mastodon.social/@FUNthere/117846889176407494",
-      "platform": "mastodon",
-      "author": "FUNthere",
-      "published": "2026-12-25T12:13:43.630Z",
-      "date": "2026-12-25",
-      "geocode": {
-        "lat": 52.128,
-        "lon": 19.39,
-        "place": "Польща",
-        "country": "PL",
-        "precision": "країна"
-      },
       "confidence": "неперевірений сигнал"
     },
     {
