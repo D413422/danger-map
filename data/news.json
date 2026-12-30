@@ -1,79 +1,79 @@
 {
-  "generatedAt": "2026-12-29T23:43:33.749Z",
+  "generatedAt": "2026-12-30T06:36:10.258Z",
   "windowDays": 30,
   "note": "Кожен запис скопійовано з публічного RSS Google News або GDELT DOC. Скрипт нічого не дописує від себе. Усі записи мають мітку «одне джерело». Геоточка, якщо є, приблизна: її взято зі згадки міста чи країни в заголовку, а не з місця події.",
   "sources": [
     {
       "name": "Google News: теракт",
-      "ok": true,
-      "received": 102,
-      "error": null
+      "ok": false,
+      "received": 0,
+      "error": "HTTP 429"
     },
     {
       "name": "Google News: вибух",
-      "ok": true,
-      "received": 101,
-      "error": null
+      "ok": false,
+      "received": 0,
+      "error": "HTTP 429"
     },
     {
       "name": "Google News: стрілянина",
-      "ok": true,
-      "received": 100,
-      "error": null
+      "ok": false,
+      "received": 0,
+      "error": "HTTP 429"
     },
     {
       "name": "Google News: протест",
-      "ok": true,
-      "received": 100,
-      "error": null
+      "ok": false,
+      "received": 0,
+      "error": "HTTP 429"
     },
     {
       "name": "Google News: кібератака банк",
-      "ok": true,
-      "received": 92,
-      "error": null
+      "ok": false,
+      "received": 0,
+      "error": "HTTP 429"
     },
     {
       "name": "Google News: Краків",
-      "ok": true,
-      "received": 100,
-      "error": null
+      "ok": false,
+      "received": 0,
+      "error": "HTTP 429"
     },
     {
       "name": "Google News: Варшава",
-      "ok": true,
-      "received": 100,
-      "error": null
+      "ok": false,
+      "received": 0,
+      "error": "HTTP 429"
     },
     {
       "name": "Google News: atak terrorystyczny",
-      "ok": true,
-      "received": 100,
-      "error": null
+      "ok": false,
+      "received": 0,
+      "error": "HTTP 429"
     },
     {
       "name": "Google News: wybuch",
-      "ok": true,
-      "received": 100,
-      "error": null
+      "ok": false,
+      "received": 0,
+      "error": "HTTP 429"
     },
     {
       "name": "Google News: strzelanina",
-      "ok": true,
-      "received": 101,
-      "error": null
+      "ok": false,
+      "received": 0,
+      "error": "HTTP 429"
     },
     {
       "name": "Google News: protest Kraków OR Warszawa",
-      "ok": true,
-      "received": 100,
-      "error": null
+      "ok": false,
+      "received": 0,
+      "error": "HTTP 429"
     },
     {
       "name": "Google News: cyberatak bank",
-      "ok": true,
-      "received": 100,
-      "error": null
+      "ok": false,
+      "received": 0,
+      "error": "HTTP 429"
     },
     {
       "name": "Google News: terror attack",
@@ -89,21 +89,21 @@
     },
     {
       "name": "Google News: shooting attack",
-      "ok": true,
-      "received": 100,
-      "error": null
+      "ok": false,
+      "received": 0,
+      "error": "HTTP 429"
     },
     {
       "name": "Google News: protest Poland",
-      "ok": true,
-      "received": 100,
-      "error": null
+      "ok": false,
+      "received": 0,
+      "error": "HTTP 429"
     },
     {
       "name": "Google News: cyberattack bank",
-      "ok": true,
-      "received": 100,
-      "error": null
+      "ok": false,
+      "received": 0,
+      "error": "HTTP 429"
     },
     {
       "name": "Google News: Krakow OR Kraków OR Warsaw",
@@ -115,19 +115,19 @@
       "name": "GDELT: Krakow OR Kraków OR Warsaw OR Warszawa",
       "ok": false,
       "received": 0,
-      "error": "HTTP 429"
+      "error": "fetch failed"
     },
     {
       "name": "GDELT: (attack OR explosion OR shooting) (Poland OR Ukraine)",
-      "ok": true,
-      "received": 25,
-      "error": null
+      "ok": false,
+      "received": 0,
+      "error": "fetch failed"
     },
     {
       "name": "GDELT: cyberattack (bank OR banking)",
-      "ok": true,
-      "received": 25,
-      "error": null
+      "ok": false,
+      "received": 0,
+      "error": "fetch failed"
     },
     {
       "name": "GDELT: protest (Warsaw OR Krakow OR Poland)",
@@ -137,6 +137,22 @@
     }
   ],
   "items": [
+    {
+      "id": "n-0faafda3aa64",
+      "title": "Поляки провели акцию протеста против военных действий США на Кубе _ Russian . news . cn",
+      "link": "http://russian.news.cn/20261230/4cc98161d5294a1eb018c77246ab7002/c.html",
+      "source": "russian.news.cn",
+      "published": "2026-12-30T05:45:00.000Z",
+      "date": "2026-12-30",
+      "lat": 39.526,
+      "lon": -99.143,
+      "place": "США",
+      "country": "US",
+      "geocodePrecision": "країна",
+      "confidence": "одне джерело",
+      "origin": "gdelt",
+      "query": "protest (Warsaw OR Krakow OR Poland)"
+    },
     {
       "id": "n-4397fe5dcd67",
       "title": "У Києві пролунали потужні вибухи: армія РФ вдарила балістикою",
@@ -3320,22 +3336,6 @@
       "confidence": "одне джерело",
       "origin": "google-news",
       "query": "Krakow OR Kraków OR Warsaw"
-    },
-    {
-      "id": "n-65dfa260bd46",
-      "title": "Obietnica tuneli nie pomogła. Będzie protest na zakopiance przeciw koncepcji S7 Kraków - Myślenice",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMENWNFM4U0NOYkstdWloNGdTd1llZWM4UlVHTkk1ek9rcktlOGZ1cXBrdWh5ZU5XX1U0bFo4cG9UR2lHeHB1M2c5eENiSW9KU3N0V1VmM1VPRC1TQjJyc2VFV2l5c254cmRnakdFZlBjUndCV1dSdkJDZlJrX2VSbEYxSWpMNUtYSDE3amtBTDRWU05zMVRQN3hLU2hhRkFqcXlKdFBfeUVPclp1anYtOXdXV2k?oc=5",
-      "source": "krakow.wyborcza.pl",
-      "published": "2026-12-29T05:00:00.000Z",
-      "date": "2026-12-29",
-      "lat": 50.0617,
-      "lon": 19.9373,
-      "place": "Краків",
-      "country": "PL",
-      "geocodePrecision": "місто",
-      "confidence": "одне джерело",
-      "origin": "google-news",
-      "query": "protest Kraków OR Warszawa"
     }
   ]
 }

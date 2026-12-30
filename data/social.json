@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T23:43:51.162Z",
+  "generatedAt": "2026-12-30T06:36:29.477Z",
   "windowDays": 7,
   "note": "Неофіційні сигнали з публічних сторінок. Кожен запис має мітку «неперевірений сигнал». Текст — уривок джерела, не переказ.",
   "sources": [
@@ -7,7 +7,7 @@
       "name": "Telegram @suspilnenews",
       "platform": "telegram",
       "ok": true,
-      "received": 4,
+      "received": 7,
       "error": null
     },
     {
@@ -126,7 +126,7 @@
       "name": "Telegram @radiosvoboda",
       "platform": "telegram",
       "ok": true,
-      "received": 2,
+      "received": 3,
       "error": null
     },
     {
@@ -140,7 +140,7 @@
       "name": "Telegram @rian_ru",
       "platform": "telegram",
       "ok": true,
-      "received": 1,
+      "received": 0,
       "error": null
     },
     {
@@ -196,7 +196,7 @@
       "name": "Mastodon #ukraine",
       "platform": "mastodon",
       "ok": true,
-      "received": 6,
+      "received": 9,
       "error": null
     },
     {
@@ -237,40 +237,57 @@
   ],
   "items": [
     {
-      "id": "s-0a355105348b",
-      "text": "Üxheim-Niederehe (ots) - Am Montag, den 28.12.2026 gegen 16:30 Uhr ereignete sich auf der K59 zwischen Kerpen und Niederehe ein Verkehrsunfall mit unerlaubten Entfernen von der Unfallstelle. Ein bislang unbekannter Fahrzeugführer befuhr die K59 in ... https://www. presseportal.de/blaulicht/pm/1 17697/6418045 # Bahn # Bahnunglück # Explosion # Invalidität # Transport # Unfallflucht # Unfallstelle #",
-      "url": "https://freie-re.de/@blaulicht/117872237557170402",
-      "platform": "mastodon",
-      "author": "blaulicht@freie-re.de",
-      "published": "2026-12-29T23:40:09.000Z",
+      "id": "s-d3b397e2cb63",
+      "text": "В Киеве из-за российских ударов пострадали четыре человека. Кривой Рог, Харьков и часть Одессы обесточены В Борисполе погиб один человек, еще один пострадал, сообщил глава Киевской областной военной администрации Тимур Ткаченко. По его словам, в Борисполе горели склады, взрывной волной повреждены три дома. В Броварском районе повреждено остекление окон административного здания предприятия и два ав",
+      "url": "https://t.me/radiosvoboda/108927",
+      "platform": "telegram",
+      "author": "Radio Svoboda",
+      "published": "2026-12-30T06:28:16.000Z",
       "date": "2026-12-30",
       "geocode": null,
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-1637665d5cb8",
-      "text": "Найкращий захист від хакерів: п’ять банків Європи вимикають онлайн-сервіси Жителі низки нідерландських міст у вівторок не отримали вчасно соціальної допомоги: банк BNG, через який платять муніципалітети, зупинив онлайн-платежі після кіберінциденту. Перед святами через загрозу хакерських атак уже обмежували онлайн-сервіси в Австралії, Швейцарії та Японії. Тепер частину послуг закрили одразу п’ять б",
-      "url": "https://zn.ua/ukr/europe/najkrashchij-zakhist-vid-khakeriv-pjat-bankiv-jevropi-vimikajut-onlajn-servisi.html",
+      "id": "s-6e7ea0def35e",
+      "text": "🔴 DroneAttack | 9/10 🇺🇦 Massive Russian drone strikes across Chernihiv, Rivne, Poltava, and Dnipropetrovsk regions Russian drone attacks confirmed on Horodnia (Chernihiv region), Ripky (Chernihiv region), Mizoch (Rivne region), Hlobyne (Poltava region), and Dniprovske (Dnipropetrovsk region). Air alert active across affected areas. # OSINT # NewsGroup # Ukraine # AirAlert # DroneAttack # Russia",
+      "url": "https://social.vir.group/@analytics/117873819660401839",
       "platform": "mastodon",
-      "author": "zn_ua@rss.anyfeed.cc",
-      "published": "2026-12-29T23:35:06.000Z",
+      "author": "analytics@social.vir.group",
+      "published": "2026-12-30T06:22:30.000Z",
       "date": "2026-12-30",
       "geocode": {
-        "lat": 46.798,
-        "lon": 8.208,
-        "place": "Швейцарія",
-        "country": "CH",
+        "lat": 49.16,
+        "lon": 31.253,
+        "place": "Україна",
+        "country": "UA",
         "precision": "країна"
       },
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-7c79790190d6",
-      "text": "Russia attacks Kyiv with ballistic missiles, strikes building #Ukraine Russia attacks Kyiv with balli...",
-      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:yx2nfpytmmze4fau2qxw2c5a/post/fyk5xicvvytah",
+      "id": "s-d6727e9dae41",
+      "text": "30 Dec 2026 - Day 1,771 of the full scale invasion of # Ukraine has begun 🛡️ 124 combat clashes over the past day. Main russian assault areas: Kostiantynivka (18 attacks, Novoselivka, Kucherove Yar, Hruzke), Sloviansk (12 attacks, Ozerny, Yampil, Piskunivka), Lyman (10 attacks, Zarichne, Lyman). Also Huliaipole (10), Pokrovsk (9), Southern Slobozhanshchyna (4), Northern Slobozhanshchyna (2) 🔷 Ye",
+      "url": "https://mastodon.ie/@EugeneMcParland/117873779707322279",
       "platform": "mastodon",
-      "author": "amplifyukraine.eu@bsky.brid.gy",
-      "published": "2026-12-29T23:35:05.033Z",
+      "author": "EugeneMcParland@mastodon.ie",
+      "published": "2026-12-30T06:12:20.000Z",
+      "date": "2026-12-30",
+      "geocode": {
+        "lat": 49.16,
+        "lon": 31.253,
+        "place": "Україна",
+        "country": "UA",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-96f08276ba6a",
+      "text": "Російська атака забрала життя людини на Київщині, а в Кривому Розі через знеструмлення під землею опинилися шахтарі — розповідаємо про найголовніше, що ви могли пропустити: 🔺У Борисполі на Київщині внаслідок російської атаки загинула людина, ще одна дістала поранення. 🔺У Кривому Розі через знеструмлення опинилися під землею 223 шахтарі. 🔺У Києві внаслідок нічної атаки РФ постраждали четверо люд",
+      "url": "https://tg.anyfeed.cc/post/liganet-54223",
+      "platform": "mastodon",
+      "author": "liganet@tg.anyfeed.cc",
+      "published": "2026-12-30T06:11:01.000Z",
       "date": "2026-12-30",
       "geocode": {
         "lat": 50.4501,
@@ -279,6 +296,229 @@
         "country": "UA",
         "precision": "місто"
       },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-3584f20b028e",
+      "text": "Наразі йде робота, щоб провести ще одну гуманітарну місію за прикладом евакуації з Олешків у жовтні, заявив керівник ОП Буданов. «На Кінбурнській косі лишилися залишки кількох селищ. Там поряд Гола Пристань, де теж величезна проблема. Менша, ніж в Олешках, але величезна. Та й в Олешках лишилися ще люди. Якраз з цією ділянкою працюємо над тим, щоб вивести людей», — пояснив Буданов.",
+      "url": "https://t.me/suspilnenews/81871",
+      "platform": "telegram",
+      "author": "СУСПІЛЬНЕ НОВИНИ",
+      "published": "2026-12-30T06:02:42.000Z",
+      "date": "2026-12-30",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-3f64ac54289f",
+      "text": "Наразі йде робота, щоб провести ще одну гуманітарну місію за прикладом евакуації з Олешків у жовтні, заявив керівник ОП Буданов. «На Кінбурнській косі лишилися залишки кількох селищ. Там поряд Гола Пристань, де теж величезна проблема. Менша, ніж в Олешках, але величезна. Та й в Олешках лишилися ще люди. Якраз з цією ділянкою працюємо над тим, щоб вивести людей», — пояснив Буданов. #Ukraine #Україн",
+      "url": "https://tg.anyfeed.cc/post/suspilnenews-81871",
+      "platform": "mastodon",
+      "author": "suspilnenews@tg.anyfeed.cc",
+      "published": "2026-12-30T06:02:42.000Z",
+      "date": "2026-12-30",
+      "geocode": {
+        "lat": 49.16,
+        "lon": 31.253,
+        "place": "Україна",
+        "country": "UA",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-a97b254a05e4",
+      "text": "Agenzia Nova: Ucraina: autorita' Kiev, attacco russo su citta' e regione causa un morto e 5 feriti 30 dic 06:53 - (Agenzia Nova) - Una persona e' morta e un'altra e' rimasta ferita a Boryspil, nella regione di Kiev, mentre altre quattro hanno... (Kiu) Ukraine: Kyiv authorities, Russian attack on cities and region causes one death and 5 injured. Dec 30 06:53 - (Agenzia Nova) - One person died and a",
+      "url": "https://mastodon.ozioso.online/@ItalianNews/117873731888671371",
+      "platform": "mastodon",
+      "author": "ItalianNews@mastodon.ozioso.online",
+      "published": "2026-12-30T06:00:10.000Z",
+      "date": "2026-12-30",
+      "geocode": {
+        "lat": 50.4501,
+        "lon": 30.5234,
+        "place": "Київ",
+        "country": "UA",
+        "precision": "місто"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-fac0d75a430e",
+      "text": "KYIV INDEPENDENT: Russia injures 3 in ballistic missile attack on Kyiv hours before New Year's ceasefire begins https:// kyivindependent.com/russia-att acks-kyiv-with-ballistic-missiles-strikes-building/ Russia targeted Kyiv in a ballistic missile attack, striking a social services building overnight on Dec. 30, authorities reported. # Ukraine",
+      "url": "https://mstdn.social/@ukrdef/117873677160423164",
+      "platform": "mastodon",
+      "author": "ukrdef@mstdn.social",
+      "published": "2026-12-30T05:46:15.000Z",
+      "date": "2026-12-30",
+      "geocode": {
+        "lat": 50.4501,
+        "lon": 30.5234,
+        "place": "Київ",
+        "country": "UA",
+        "precision": "місто"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-5ad72792d4db",
+      "text": "Russian missile attack on Kyiv injures three people At least three people have been injured as a result of a missile attack on Kyiv. ukrinform.net/rubric-ato/4200147-russian-missile-attack-on-kyiv-injures-three-people.html #Ukraine #News #UkraineWar",
+      "url": "https://www.ukrinform.net/rubric-ato/4200147-russian-missile-attack-on-kyiv-injures-three-people.html",
+      "platform": "mastodon",
+      "author": "Ukrinform@rss.anyfeed.cc",
+      "published": "2026-12-30T05:33:00.000Z",
+      "date": "2026-12-30",
+      "geocode": {
+        "lat": 50.4501,
+        "lon": 30.5234,
+        "place": "Київ",
+        "country": "UA",
+        "precision": "місто"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-c2706f1b00cb",
+      "text": "Кількість постраждалих унаслідок ракетної атаки на Київ зросла до чотирьох У Києві кількість постраждалих унаслідок нічної ракетної атаки зросла до чотирьох, серед них 14-річна дівчинка. ukrinform.ua/rubric-regions/4200162-kilkist-postrazdalih-unaslidok-raketnoi-ataki-na-kiiv-zrosla-do-cotiroh.html #Ukraine #Україна #News #Новини",
+      "url": "https://www.ukrinform.ua/rubric-regions/4200162-kilkist-postrazdalih-unaslidok-raketnoi-ataki-na-kiiv-zrosla-do-cotiroh.html",
+      "platform": "mastodon",
+      "author": "ukrinform_ua@rss.anyfeed.cc",
+      "published": "2026-12-30T05:33:00.000Z",
+      "date": "2026-12-30",
+      "geocode": {
+        "lat": 50.4501,
+        "lon": 30.5234,
+        "place": "Київ",
+        "country": "UA",
+        "precision": "місто"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-7cd295cd0313",
+      "text": "Chords for this cut. Starting with หมายเหตุจากหมู่บ้าน (notes From The Village) by คาราวาน. It has a certain aura to it. Start playing. Post: https:// chordyes.com/chord/notes-from- the-village # guitarporn # guitarsdaily # thai # folk # malevocalist # villagelife # protest",
+      "url": "https://mastodon.social/@chordyes/117873613411623477",
+      "platform": "mastodon",
+      "author": "chordyes",
+      "published": "2026-12-30T05:30:03.084Z",
+      "date": "2026-12-30",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-0d45c379eb9e",
+      "text": "Noch ein Vermisster nach Hauseinsturz in Leverkusen • Schlangen vor Tankstellen zum Jahresende? • Wo Niederländer Böller kaufen # WDR # GutenMorgen # GuMo # NRW # 30122026 # Leverkusen # Explosion # Silvesterböller # Niederlande # Schlangen # Tankstellen # Dinosaurier # Bundesregierung Nachrichtenüberblick: Hauseinsturz in Leverkusen - Siebte Leiche geborgen, eine Person vermisst",
+      "url": "https://squeet.me/display/962c3e10-6d17b375-1b1fdf9478462233",
+      "platform": "mastodon",
+      "author": "wdr@squeet.me",
+      "published": "2026-12-30T05:13:29.000Z",
+      "date": "2026-12-30",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-3257ac9658f2",
+      "text": "Parchim (ots) - Am 29.12. kam es gegen 19:20 Uhr auf der A24 Anschlussstelle Suckow, in Fahrtrichtung Hamburg, zu einem Verkehrsunfall mit mehreren beteiligten PKW. Aus bisher ungeklärter Ursache fuhr ein 25-jähriger Verkehrsteilnehmer mit seinem ... https://www. presseportal.de/blaulicht/pm/1 08746/6418054 # Explosion # Fahrtrichtung # Invalidität # Kriminalpolizei # PKW # Transport # Transportno",
+      "url": "https://freie-re.de/@blaulicht/117873364621052610",
+      "platform": "mastodon",
+      "author": "blaulicht@freie-re.de",
+      "published": "2026-12-30T04:26:46.000Z",
+      "date": "2026-12-30",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-3710ab6563e4",
+      "text": "Parchim (ots) - Am 29.12. kam es gegen 19:20 Uhr auf der A24 Anschlussstelle Suckow, in Fahrtrichtung Hamburg, zu einem Verkehrsunfall mit mehreren beteiligten PKW. Aus bisher ungeklärter Ursache fuhr ein 25-jähriger Verkehrsteilnehmer mit seinem ... https://www. presseportal.de/blaulicht/pm/1 08746/6418054 # Explosion # Fahrtrichtung # Invalidität # Kriminalpolizei # PKW # Transport # Transportno",
+      "url": "https://freie-re.de/@blaulicht/117873346024781317",
+      "platform": "mastodon",
+      "author": "blaulicht@freie-re.de",
+      "published": "2026-12-30T04:22:03.000Z",
+      "date": "2026-12-30",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-0a64d7f3522c",
+      "text": "So steht Leverkusen nach der Explosion im Schock zusammen Mehrere Menschen sind tot – ein 56-Jähriger soll absichtlich eine Explosion ausgelöst haben. Doch in Leverkusen reagieren viele mit Großzügigkeit und Zusammenhalt. https://www. swr3.de/aktuell/nachrichten/le verkusen-explosion-schock-hilfe-100.html?at_medium=social&at_campaign=%40swr3%40ard.social # Leverkusen # Explosion # Hauseinsturz",
+      "url": "https://ard.social/@swr3/117873200839733887",
+      "platform": "mastodon",
+      "author": "swr3@ard.social",
+      "published": "2026-12-30T03:45:07.000Z",
+      "date": "2026-12-30",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-33742bee9084",
+      "text": "There are 678 days until the next theoretical Presidential Election and 752 days until the next optional Inauguration Day. Presidency/Regime progress: █████▒▒▒▒▒ 51% Until Next Inauguration : ████▒▒▒▒▒▒ 48% #protest Trump Action Tracker | Keeping...",
+      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:r73kjlwfdyge5x2laitip3pc/post/3n5u6mknj3l2h",
+      "platform": "mastodon",
+      "author": "uspol.skyfleet.blue@bsky.brid.gy",
+      "published": "2026-12-30T03:03:00.912Z",
+      "date": "2026-12-30",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-fae3ad5e9876",
+      "text": "A successful tool is one that was used to do something undreamt of by its author. -- Stephen C. Johnson ⬆ # Wisdom # Quotes # StephenCJohnson # Tools ⬇ # Photography # Panorama # Panopainting # Protest # MarchForOurLives # Florida",
+      "url": "https://c.im/@wisdom/117873024415308561",
+      "platform": "mastodon",
+      "author": "wisdom@c.im",
+      "published": "2026-12-30T03:00:15.000Z",
+      "date": "2026-12-30",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-7a0b8e80f0e8",
+      "text": "Added some new chords. Reviewing เมืองกาญจน์ (kanchanaburi) by เสก Loso. Really cool chord choices. Try the verse. See it here: https:// chordyes.com/chord/loso-kancha naburi # acousticguitar # learnmusic # thai # malevocalist # political # satire # protest",
+      "url": "https://mastodon.social/@chordyes/117872760366570146",
+      "platform": "mastodon",
+      "author": "chordyes",
+      "published": "2026-12-30T01:53:06.689Z",
+      "date": "2026-12-30",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-97a0c6672943",
+      "text": "Внаслідок російської атаки у Борисполі загинула людина, ще одна зазнала поранень, повідомив голова КОВА Ткаченко. На місці атаки виникла пожежа на території складських приміщень, вибуховою хвилею пошкоджено три житлові будинки. У Броварському районі пошкоджено вікна адміністративної будівлі підприємства та два автомобілі.",
+      "url": "https://t.me/suspilnenews/81865",
+      "platform": "telegram",
+      "author": "СУСПІЛЬНЕ НОВИНИ",
+      "published": "2026-12-30T01:36:20.000Z",
+      "date": "2026-12-30",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-63109564e867",
+      "text": "Ще один вибух пролунав у Києві, повідомили кореспонденти Суспільного.",
+      "url": "https://t.me/suspilnenews/81864",
+      "platform": "telegram",
+      "author": "СУСПІЛЬНЕ НОВИНИ",
+      "published": "2026-12-30T00:31:43.000Z",
+      "date": "2026-12-30",
+      "geocode": {
+        "lat": 50.4501,
+        "lon": 30.5234,
+        "place": "Київ",
+        "country": "UA",
+        "precision": "місто"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-0a355105348b",
+      "text": "Üxheim-Niederehe (ots) - Am Montag, den 28.12.2026 gegen 16:30 Uhr ereignete sich auf der K59 zwischen Kerpen und Niederehe ein Verkehrsunfall mit unerlaubten Entfernen von der Unfallstelle. Ein bislang unbekannter Fahrzeugführer befuhr die K59 in ... https://www. presseportal.de/blaulicht/pm/1 17697/6418045 # Bahn # Bahnunglück # Explosion # Invalidität # Transport # Unfallflucht # Unfallstelle #",
+      "url": "https://freie-re.de/@blaulicht/117872237557170402",
+      "platform": "mastodon",
+      "author": "blaulicht@freie-re.de",
+      "published": "2026-12-29T23:40:09.000Z",
+      "date": "2026-12-30",
+      "geocode": null,
       "confidence": "неперевірений сигнал"
     },
     {
@@ -293,11 +533,11 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-2bef3be32f20",
-      "text": "Буданов заявив про підготовку евакуації людей ще з однієї ділянки окупованої території Очільник Офісу президента України Кирило Буданов заявив, що Україна та Росія обговорювали в Абу-Дабі нові гуманітарні коридило для людей з окупованих території. Джерело: інтерв'ю Буданова Раміні Есхакзай Деталі: Буданов, зокрема, заявив, що Україна та Росія обговорювали досвід Олешок під час переговорів в Абу-Да",
-      "url": "https://www.pravda.com.ua/news/2026/12/30/8070001/",
+      "id": "s-57537f911adb",
+      "text": "Head of Zelenskyy's office says preparations are underway to evacuate people from another area occupied by Russia Kyrylo Budanov, Head of the Office of the President of Ukraine, has said that Ukraine and Russia discussed new humanitarian corridors for people living in Russian-occupied territories during talks in Abu Dhabi. Source: Budanov in an interview with Ramina Eskhakzai Details: Budanov said",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/30/8070001/",
       "platform": "mastodon",
-      "author": "ukrpravda@rss.anyfeed.cc",
+      "author": "pravda_english@rss.anyfeed.cc",
       "published": "2026-12-29T23:12:00.000Z",
       "date": "2026-12-30",
       "geocode": {
@@ -338,40 +578,6 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-6bf1eff1461e",
-      "text": "У Києві пролунали вибухи, повідомили кореспонденти Суспільного. #Ukraine #Україна #News #Новини",
-      "url": "https://tg.anyfeed.cc/post/suspilnenews-81861",
-      "platform": "mastodon",
-      "author": "suspilnenews@tg.anyfeed.cc",
-      "published": "2026-12-29T22:14:08.000Z",
-      "date": "2026-12-29",
-      "geocode": {
-        "lat": 50.4501,
-        "lon": 30.5234,
-        "place": "Київ",
-        "country": "UA",
-        "precision": "місто"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-caeb340b299b",
-      "text": "Нацполіція повідомила про вибухи у дворі багатоповерхівки в центрі Дніпра. &nbsp; За попередньою інформацією, загинув чоловік, ще п’ятеро людей отримали травми. &nbsp;&nbsp; На місці події працюють усі профільні служби, зокрема спецпризначенці КОРД, працівники СБУ, слідчо-оперативна група, працівники карного розшуку та вибухотехніки. &nbsp; #Ukraine #Україна #News #Новини",
-      "url": "https://tg.anyfeed.cc/post/torontotv-53905",
-      "platform": "mastodon",
-      "author": "torontotv@tg.anyfeed.cc",
-      "published": "2026-12-29T21:39:48.000Z",
-      "date": "2026-12-29",
-      "geocode": {
-        "lat": 49.16,
-        "lon": 31.253,
-        "place": "Україна",
-        "country": "UA",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
       "id": "s-ec34bcb315c6",
       "text": "CW: Occasional Foul Language. Always Political. Trump ordered illegal airstrikes on Cuba without asking Congress. The new Congress will be sworn in on January 3. We the People have three demands, and they can’t wait. Tell your members of Congress: 1. Public Hearings Now 2. Pass New War Powers Resolution 3. Cut Off Funding for Trump’s Wars Link: https:// bsky.app/profile/50501movement .bsky.social/",
       "url": "https://hear-me.social/@alt50501/117871752841454492",
@@ -397,23 +603,6 @@
       "published": "2026-12-29T21:32:43.000Z",
       "date": "2026-12-29",
       "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-7fccd7ec217d",
-      "text": "Російський дрон атакував 50-річного чоловіка у Приозерному на Херсонщині. У нього вибухова травма та уламкові поранення, повідомили в ОВА. #Ukraine #Україна #News #Новини",
-      "url": "https://tg.anyfeed.cc/post/suspilnenews-81859",
-      "platform": "mastodon",
-      "author": "suspilnenews@tg.anyfeed.cc",
-      "published": "2026-12-29T21:32:43.000Z",
-      "date": "2026-12-29",
-      "geocode": {
-        "lat": 49.16,
-        "lon": 31.253,
-        "place": "Україна",
-        "country": "UA",
-        "precision": "країна"
-      },
       "confidence": "неперевірений сигнал"
     },
     {
@@ -674,17 +863,6 @@
       "platform": "mastodon",
       "author": "dyskalkulie@wehavecookies.social",
       "published": "2026-12-29T15:24:39.000Z",
-      "date": "2026-12-29",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-21b81bd6de28",
-      "text": "У Google украли две ИИ-модели в результате кибератаки. Компания сообщила , что злоумышленник выгрузил копии Gemini 4 Hydrogen и Gemini 4 Carbon из тестовой среды, воспользовавшись уязвимостью, связанной с учетными данными сотрудника. 🔹 Подписаться / Мы в \"Максе\"",
-      "url": "https://t.me/rian_ru/352567",
-      "platform": "telegram",
-      "author": "РИА Новости",
-      "published": "2026-12-29T15:16:38.000Z",
       "date": "2026-12-29",
       "geocode": null,
       "confidence": "неперевірений сигнал"
@@ -1166,39 +1344,6 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-350452c333de",
-      "text": "Hauseinsturz in Leverkusen: Suche nach sechs Vermissten • Ab heute Silvesterböller-Verkauf • Trump rechtfertigt Angriff auf Kuba. # WDR # GutenMorgen # GuMo # NRW # 29122026 # Leverkusen # Explosion # Silvesterböller # Verkauf # Trump # Kuba # Angriff Nachrichtenüberblick: Hauseinsturz in Leverkusen - Helfer suchen noch nach sechs Vermissten",
-      "url": "https://squeet.me/display/962c3e10-cf9c5a71-934eb73a37a54bc7",
-      "platform": "mastodon",
-      "author": "wdr@squeet.me",
-      "published": "2026-12-29T05:40:12.000Z",
-      "date": "2026-12-29",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-8f3f864b27ac",
-      "text": "Groß-Gerau (ots) - Sechs Verletzte und ein Sachschaden von rund 20.000 Euro sind die Bilanz eines Verkehrsunfalls, der sich am Montagabend (28.12.) im Kreuzungsbereich der Bundesstraße 44 und der Gernsheimer Straße in Groß-Gerau ereignete. ... https://www. presseportal.de/blaulicht/pm/4 969/6417484 # Bilanz # Explosion # Invalidität # Personenkraftwagen # Transport # Transportnotfall # Unfall # Ve",
-      "url": "https://freie-re.de/@blaulicht/117867791807039057",
-      "platform": "mastodon",
-      "author": "blaulicht@freie-re.de",
-      "published": "2026-12-29T04:49:32.000Z",
-      "date": "2026-12-29",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-7d7c3276ef8d",
-      "text": "Groß-Gerau (ots) - Sechs Verletzte und ein Sachschaden von rund 20.000 Euro sind die Bilanz eines Verkehrsunfalls, der sich am Montagabend (28.12.) im Kreuzungsbereich der Bundesstraße 44 und der Gernsheimer Straße in Groß-Gerau ereignete. ... https://www. presseportal.de/blaulicht/pm/4 969/6417484 # Bilanz # Explosion # Invalidität # Personenkraftwagen # Transport # Transportnotfall # Unfall # Ve",
-      "url": "https://freie-re.de/@blaulicht/117867742715348829",
-      "platform": "mastodon",
-      "author": "blaulicht@freie-re.de",
-      "published": "2026-12-29T04:37:03.000Z",
-      "date": "2026-12-29",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
       "id": "s-02626a2de884",
       "text": "In Miami, protesters gather to condemn the recent strikes in Havana. # Miami # Cuba # Protest # Havana # BreakingNews Watch the full video: https://www. youtube.com/watch?v=Ztwrj8lmXPI # MiamiProtest # CubaStrike # HavanaNews # ForeignPolicy # OnTheGroundReporting # PoliticalDemonstration # U .S.CubaRelations December 28, 2026 at 09:59PM via Instagram https:// instagr.am/p/DhhKouqye2o/",
       "url": "https://mastodon.social/@ellars/117867609148099681",
@@ -1385,17 +1530,6 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-d84990951f06",
-      "text": "Aalen (ots) - Oberkochen: Zwei Schwerverletzte bei Unfall Am Montagnachmittag gegen 15:55 Uhr befuhr ein 18 -jähriger Fahrer mit seinem PKW-Hyundai die B19 von Aalen in Richtung Heidenheim. Kurz vor der Abfahrt Oberkochen-Süd kam er aus bislang ... https://www. presseportal.de/blaulicht/pm/1 10969/6417472 # Bahn # Bahnnotfall # Bahnunglück # Explosion # Fahrer # Feuerwehr # Hyundai # Invalidität #",
-      "url": "https://freie-re.de/@blaulicht/117866032208436051",
-      "platform": "mastodon",
-      "author": "blaulicht@freie-re.de",
-      "published": "2026-12-28T21:22:03.000Z",
-      "date": "2026-12-28",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
       "id": "s-f6a0d3737d2a",
       "text": "📰 Van blijdschap tot protest: Cubanen in Nederland reageren op aanval https:// nieuwsjunkies.nl/artikel/21QN 🕤 21:38 | RTL Nieuws 🔸 # Protest # Demonstratie # Betogers # Amsterdam # USA",
       "url": "https://mastodon.social/@NieuwsJunkies/117865879213240136",
@@ -1481,62 +1615,6 @@
         "lon": -78.943,
         "place": "Куба",
         "country": "CU",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-2947cfe6f221",
-      "text": "There are 680 days until the next theoretical Presidential Election and 754 days until the next optional Inauguration Day. Presidency/Regime progress: █████▒▒▒▒▒ 51% Until Next Inauguration : ████▒▒▒▒▒▒ 48% #protest Trump Action Tracker | Keeping...",
-      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:r73kjlwfdyge5x2laitip3pc/post/3n5qtde5rxx2l",
-      "platform": "mastodon",
-      "author": "uspol.skyfleet.blue@bsky.brid.gy",
-      "published": "2026-12-28T19:03:01.740Z",
-      "date": "2026-12-28",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-40739259d9cc",
-      "text": "Please, EVERYONE post a # Epsteinfiles hashtag if you post nothing else. Share the request to everyone you know, in network or out, friend or foe, relative or not, # worldwide or # nextdoor , every social network. Drill down. # Persist . # Resist . # Protest . # Activism",
-      "url": "https://mastodon.social/@donhawkins/117865396553979298",
-      "platform": "mastodon",
-      "author": "donhawkins",
-      "published": "2026-12-28T18:40:23.809Z",
-      "date": "2026-12-28",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-c8e7fcfa6178",
-      "text": "Saw this on the insta… EMERGENCY PROTEST NO WAR ON CUBA MONDAY, DECEMBER 28 5 PM MINNEAPOLIS FEDERAL BUILDING 300 S. 4th Street, Minneapolis Organized by the Solidarity Committee on the Americas (SCOTA) and the Minnesota Cuba Committee. # cuba # NoWar # MNastodon # Minneapolis # Minnesota # protest # StopTheWar # impeach # ImpeachConvictRemove # WriteYourRep # CallCongress",
-      "url": "https://universeodon.com/@MarkBrigham/117865360279300177",
-      "platform": "mastodon",
-      "author": "MarkBrigham@universeodon.com",
-      "published": "2026-12-28T18:31:10.000Z",
-      "date": "2026-12-28",
-      "geocode": {
-        "lat": 21.614,
-        "lon": -78.943,
-        "place": "Куба",
-        "country": "CU",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-b1c73a4348b1",
-      "text": "Brazilians gather outside US diplomatic missions after Havana attack, in Sao Paulo https://www. reutersconnect.com/item/brazil ians-gather-outside-us-diplomatic-missions-after-havana-attack-in-sao-paulo/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMjNIUEFaVDJMQw # Brazil # SaoPaulo # HandsOffCuba # yankeegohome # protest # cubanoestaSola",
-      "url": "https://todon.nl/@Persona/117865349396370635",
-      "platform": "mastodon",
-      "author": "Persona@todon.nl",
-      "published": "2026-12-28T18:28:24.000Z",
-      "date": "2026-12-28",
-      "geocode": {
-        "lat": -10.84,
-        "lon": -53.117,
-        "place": "Бразилія",
-        "country": "BR",
         "precision": "країна"
       },
       "confidence": "неперевірений сигнал"
