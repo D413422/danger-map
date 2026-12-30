@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T17:04:29.261Z",
+  "generatedAt": "2026-12-30T23:41:45.615Z",
   "windowDays": 7,
   "note": "Неофіційні сигнали з публічних сторінок. Кожен запис має мітку «неперевірений сигнал». Текст — уривок джерела, не переказ.",
   "sources": [
@@ -7,7 +7,7 @@
       "name": "Telegram @suspilnenews",
       "platform": "telegram",
       "ok": true,
-      "received": 1,
+      "received": 3,
       "error": null
     },
     {
@@ -126,7 +126,7 @@
       "name": "Telegram @radiosvoboda",
       "platform": "telegram",
       "ok": true,
-      "received": 0,
+      "received": 1,
       "error": null
     },
     {
@@ -196,7 +196,7 @@
       "name": "Mastodon #ukraine",
       "platform": "mastodon",
       "ok": true,
-      "received": 14,
+      "received": 4,
       "error": null
     },
     {
@@ -237,63 +237,85 @@
   ],
   "items": [
     {
-      "id": "s-4837cfd621fd",
-      "text": "⚠️🇪🇪Russia restores World War II-era runways near Estonia’s border, defense minister says (more) https:// english.nv.ua/nation/russia-re stores-wwii-era-runways-near-estonia-and-nato-borders-defense-minister-says-50672085.html # Ukraine # Press # Kyiv # Odesa # Lviv # Kharkiv # Vote2028 # Democrats # Kherson # Berlin # Brussels # USA # America # France # Germany # UK # US # PACE # CoE # Paris # ",
-      "url": "https://mastodon.online/@SocraticEthics/117876339108433618",
+      "id": "s-5c09442b8015",
+      "text": "📰 Amphibious \"Toni\" UGV to assist Ukrainian defenders with logistics and evacuation of wounded soldiers. VIDEO 🔗 https:// censor.net/en/news/4041449/amp hibious-toni-ugv-to-assist-ukrainian-defenders-with-logistics-and-evacuation-of-wounded-soldiers # News # RussianInvasion # RussianWar # Ukraine",
+      "url": "https://masto.ai/@ukraine/117877899113779838",
       "platform": "mastodon",
-      "author": "SocraticEthics@mastodon.online",
-      "published": "2026-12-30T17:03:13.000Z",
-      "date": "2026-12-30",
+      "author": "ukraine@masto.ai",
+      "published": "2026-12-30T23:39:57.000Z",
+      "date": "2026-12-31",
       "geocode": {
-        "lat": 50.8503,
-        "lon": 4.3517,
-        "place": "Брюссель",
-        "country": "BE",
-        "precision": "місто"
+        "lat": 49.16,
+        "lon": 31.253,
+        "place": "Україна",
+        "country": "UA",
+        "precision": "країна"
       },
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-cf2afb933166",
-      "text": "⚠️🇲🇩Moldova switches to Romanian electricity after US Government and SpaceX aided Russian mass strikes on Ukraine's energy sites (more) https:// english.nv.ua/nation/moldova-s witches-to-romanian-power-after-russian-strikes-on-ukraine-s-energy-sites-50672104.html # Ukraine # Press # Kyiv # Odesa # Lviv # Kharkiv # Vote2028 # Democrats # Kherson # Berlin # Brussels # USA # America # France # Germ",
-      "url": "https://mastodon.online/@SocraticEthics/117876326948662707",
+      "id": "s-39acf4d8982a",
+      "text": "📰 URCS assists in addressing aftermath of Russian air attack on Zaporizhia 🔗 https:// en.interfax.com.ua/news/genera l/1260164.html # News # RussianInvasion # RussianWar # Ukraine",
+      "url": "https://masto.ai/@ukraine/117877869817145897",
       "platform": "mastodon",
-      "author": "SocraticEthics@mastodon.online",
-      "published": "2026-12-30T17:00:08.000Z",
-      "date": "2026-12-30",
+      "author": "ukraine@masto.ai",
+      "published": "2026-12-30T23:32:30.000Z",
+      "date": "2026-12-31",
       "geocode": {
-        "lat": 50.8503,
-        "lon": 4.3517,
-        "place": "Брюссель",
-        "country": "BE",
-        "precision": "місто"
+        "lat": 49.16,
+        "lon": 31.253,
+        "place": "Україна",
+        "country": "UA",
+        "precision": "країна"
       },
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-ffbbfdeb74b8",
-      "text": "⚠️🇺🇦Ukraine can produce more weapons than its government can currently afford to buy, expert says (more) https:// english.nv.ua/business/ukraine -s-defense-industry-boosts-output-draws-international-interest-50671942.html # Ukraine # Press # Kyiv # Odesa # Lviv # Kharkiv # Vote2028 # Democrats # Kherson # Berlin # Brussels # USA # America # France # Germany # UK # US # PACE # CoE # Paris # Londo",
-      "url": "https://mastodon.online/@SocraticEthics/117876319056843150",
+      "id": "s-562c41bfe335",
+      "text": "На Херсонщині через російський удар загинув 67-річний чоловік, ще один постраждав – ОВА Російські війська 30 грудня вдарили FPV-дроном по селу Дудчани Милівської громади Херсонської області, внаслідок чого загинув 67-річний чоловік і постраждав 63-річний місцевий житель, Джерело: повідомив голова Херсонської обласної військової адміністрації Олександр Прокудін Пряма мова: \"Орієнтовно о 16:45 росія",
+      "url": "https://www.pravda.com.ua/news/2026/12/31/8070169/",
       "platform": "mastodon",
-      "author": "SocraticEthics@mastodon.online",
-      "published": "2026-12-30T16:58:07.000Z",
-      "date": "2026-12-30",
+      "author": "ukrpravda@rss.anyfeed.cc",
+      "published": "2026-12-30T23:08:00.000Z",
+      "date": "2026-12-31",
       "geocode": {
-        "lat": 50.8503,
-        "lon": 4.3517,
-        "place": "Брюссель",
-        "country": "BE",
-        "precision": "місто"
+        "lat": 61.699,
+        "lon": 99.728,
+        "place": "Росія",
+        "country": "RU",
+        "precision": "країна"
       },
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-80d0384b5627",
-      "text": "Ukraine says Russia uses North Korean missiles in attacks on energy infrastructure #Ukraine Ukraine says Russia uses North...",
-      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:yx2nfpytmmze4fau2qxw2c5a/post/d6pugnw5imlbc",
+      "id": "s-cc286b2cae35",
+      "text": "Chords are up for this. Reviewing คนนอกคอก (the Outsider) by คาราวาน. A very traditional piece. A very expressive tune. Shred it here. Breakdown: https:// chordyes.com/chord/the-outsider # guitarlove # guitarworld # thai # folk # malevocalist # protest # classic",
+      "url": "https://mastodon.social/@chordyes/117877769745303722",
+      "platform": "mastodon",
+      "author": "chordyes",
+      "published": "2026-12-30T23:07:03.712Z",
+      "date": "2026-12-31",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-5423424cbb30",
+      "text": "There are 678 days until the next theoretical Presidential Election and 752 days until the next optional Inauguration Day. Presidency/Regime progress: █████▒▒▒▒▒ 51% Until Next Inauguration : ████▒▒▒▒▒▒ 48% #protest Trump Action Tracker | Keeping...",
+      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:r73kjlwfdyge5x2laitip3pc/post/3n5wbodklas2h",
+      "platform": "mastodon",
+      "author": "uspol.skyfleet.blue@bsky.brid.gy",
+      "published": "2026-12-30T23:03:01.283Z",
+      "date": "2026-12-31",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-cd0422d2893c",
+      "text": "Russian governor claims Ukrainian attack on Kursk Oblast killed 18, injured 40 #Ukraine Russian governor claims Ukrain...",
+      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:yx2nfpytmmze4fau2qxw2c5a/post/dqwvncru3up4p",
       "platform": "mastodon",
       "author": "amplifyukraine.eu@bsky.brid.gy",
-      "published": "2026-12-30T16:57:33.925Z",
+      "published": "2026-12-30T22:55:45.493Z",
       "date": "2026-12-30",
       "geocode": {
         "lat": 49.16,
@@ -305,74 +327,73 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-e0a67cdb4b0c",
-      "text": "⛔️🇺🇸Iranian drones that attacked U.S. troops were running on 2022-2025 Nvidia processors acquired after Trump and MAGA took office (more) https:// english.nv.ua/nation/nvidia-pr ocessors-discovered-in-iranian-drones-50671972.html # Ukraine # Press # Kyiv # Odesa # Lviv # Kharkiv # Vote2028 # Democrats # Kherson # Berlin # Brussels # USA # America # France # Germany # UK # US # PACE # CoE # Paris",
-      "url": "https://mastodon.online/@SocraticEthics/117876314562445502",
+      "id": "s-b6710eadfb1e",
+      "text": "CW: Occasional Foul Language. Always Political. ICE unlawfully detained people for well over 3,800 collective years during the Mass Detention Surge. Call your Congressional representatives at the Capitol Switchboard to tell them to abolish ICE! Link: https:// bsky.app/profile/50501movement .bsky.social/post/3n5wa77dqk22h ---------------------------- Reposted from 50501: The People's Movement Join ",
+      "url": "https://hear-me.social/@alt50501/117877662921502286",
       "platform": "mastodon",
-      "author": "SocraticEthics@mastodon.online",
-      "published": "2026-12-30T16:56:59.000Z",
-      "date": "2026-12-30",
-      "geocode": {
-        "lat": 50.8503,
-        "lon": 4.3517,
-        "place": "Брюссель",
-        "country": "BE",
-        "precision": "місто"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-0c9a2ff45d83",
-      "text": "⚠️🇫🇮Finland to buy $85 million anti-drone radar system after Russian attack Finnish government refuses to acknowledge (more) https:// english.nv.ua/nation/finland-t o-buy-85-million-anti-drone-radar-system-after-violations-of-its-airspace-50671989.html # Ukraine # Finland # Helsinki # Espoo # Tampere # Vantaa # Oulu # Press # Kyiv # Odesa # Lviv # Kharkiv # Vote2028 # Democrats # Kherson # Berli",
-      "url": "https://mastodon.online/@SocraticEthics/117876294163146647",
-      "platform": "mastodon",
-      "author": "SocraticEthics@mastodon.online",
-      "published": "2026-12-30T16:51:48.000Z",
-      "date": "2026-12-30",
-      "geocode": {
-        "lat": 49.9935,
-        "lon": 36.2304,
-        "place": "Харків",
-        "country": "UA",
-        "precision": "місто"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-214e681f43bf",
-      "text": "LIVE | Crimea in a TRAP! FP-7 penetrated a Russian bunker. Is Moscow UNDER DRONE ATTACK? #Ukraine LIVE | Crimea in a TRAP! FP-7 ...",
-      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:yx2nfpytmmze4fau2qxw2c5a/post/2j5wmjm33dbvv",
-      "platform": "mastodon",
-      "author": "amplifyukraine.eu@bsky.brid.gy",
-      "published": "2026-12-30T16:51:33.525Z",
-      "date": "2026-12-30",
-      "geocode": {
-        "lat": 55.7558,
-        "lon": 37.6173,
-        "place": "Москва",
-        "country": "RU",
-        "precision": "місто"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-e7bcf2add3be",
-      "text": "Кількість загиблих зросла до 8: завершилася пошукова операція на місці зруйнованого будинку у німецькому місті Леверкузені.&nbsp; Рятувальники дістали з-під завалів тіла людей, які до того вважали зниклими безвісти, повідомляє dpa. Всього серед загиблих - четверо чоловіків віком 29, 44, 54 і 67 років, дві жінки віком 46 і 56 років та 7-річна дівчинка. Особу восьмого загиблого ще не встановили.&nbs",
-      "url": "https://tg.anyfeed.cc/post/dw_ukraina-53201",
-      "platform": "mastodon",
-      "author": "dw_ukraina@tg.anyfeed.cc",
-      "published": "2026-12-30T16:50:48.000Z",
+      "author": "alt50501@hear-me.social",
+      "published": "2026-12-30T22:39:53.000Z",
       "date": "2026-12-30",
       "geocode": null,
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-49c19c1e7d0b",
-      "text": "Вибух в офісному центрі в Києві: у поліції назвали попередню причину За попередньою інформацією, вибух в офісному центрі у Святошинському районі &nbsp; стався після загорання акумуляторів у підвальному приміщенні. Внаслідок вибуху медики госпіталізували чотирьох потерпілих, повідомила поліція Києва. “Перед цим у підвальному складському приміщенні шестиповерхової будівлі виникла пожежа акумуляторів",
-      "url": "https://zn.ua/ukr/UKRAINE/vibukh-v-ofisnomu-tsentri-v-kijevi-u-politsiji-nazvali-poperednju-prichinu.html",
+      "id": "s-1723633f9f23",
+      "text": "Bitburg (ots) - Bei einem Zusammenstoß zweier Autos auf der K42 nahe der Abfahrt B51 (BIT-Masholder) sind am Mittwochabend (30. Dezember) acht Menschen verletzt worden, zwei davon schwer. Gegen 19:54 Uhr kollidierten die beiden Fahrzeuge im ... https://www. presseportal.de/blaulicht/pm/1 17697/6418578 # Autos # B51 # Explosion # Feuerwehr # Invalidität # Personen # Personenkraftwagen # Transport #",
+      "url": "https://freie-re.de/@blaulicht/117877513509715452",
       "platform": "mastodon",
-      "author": "zn_ua@rss.anyfeed.cc",
-      "published": "2026-12-30T16:48:49.000Z",
+      "author": "blaulicht@freie-re.de",
+      "published": "2026-12-30T22:01:53.000Z",
+      "date": "2026-12-30",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-2bb89c64f0d3",
+      "text": "Bitburg (ots) - Bei einem Zusammenstoß zweier Autos auf der K42 nahe der Abfahrt B51 (BIT-Masholder) sind am Mittwochabend (30. Dezember) acht Menschen verletzt worden, zwei davon schwer. Gegen 19:54 Uhr kollidierten die beiden Fahrzeuge im ... https://www. presseportal.de/blaulicht/pm/1 17697/6418578 # Autos # B51 # Explosion # Feuerwehr # Invalidität # Personen # Personenkraftwagen # Transport #",
+      "url": "https://freie-re.de/@blaulicht/117877415789606498",
+      "platform": "mastodon",
+      "author": "blaulicht@freie-re.de",
+      "published": "2026-12-30T21:37:02.000Z",
+      "date": "2026-12-30",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-7fdefdc6f6f8",
+      "text": "Today would be Day 214 of the anti-corruption protest in Tirana, Albania News24 had been showing at least some of the protest since it started in late May, but the laste few days its online YouTube channel has not been showing it. I don't know if that's a voluntary policy change, just chasing ratings for the holiday (both major parties are having party gatherings this week), or what. If I can find",
+      "url": "https://beige.party/@ml/117877344271719716",
+      "platform": "mastodon",
+      "author": "ml@beige.party",
+      "published": "2026-12-30T21:18:51.000Z",
+      "date": "2026-12-30",
+      "geocode": {
+        "lat": 41.142,
+        "lon": 20.05,
+        "place": "Албанія",
+        "country": "AL",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-5e1f2d5a0b16",
+      "text": "Added this fan favorite. Here we have พงพนา (forest Wilderness) by คาราวาน. Good song to sing along to. A country staple. See the chorus guide. Lesson: https:// chordyes.com/chord/forest-wild erness # gretsch # stratocaster # thai # malevocalist # folk # protest # classic",
+      "url": "https://mastodon.social/@chordyes/117877317714874826",
+      "platform": "mastodon",
+      "author": "chordyes",
+      "published": "2026-12-30T21:12:06.288Z",
+      "date": "2026-12-30",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-c2b573c5ec03",
+      "text": "At 11:01 PM Kyiv time, the New Year truce began, which will end at 11:01 PM on January 1. This is the second of three stages of the planned ceasefire. At the same time, monitoring channels warn that after it ends, Russia may be preparing a new massive attack on Ukrainian energy infrastructure.",
+      "url": "https://t.me/wartranslated/21465",
+      "platform": "telegram",
+      "author": "WarTranslated",
+      "published": "2026-12-30T21:08:11.000Z",
       "date": "2026-12-30",
       "geocode": {
         "lat": 50.4501,
@@ -384,12 +405,12 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-19690e301f9e",
-      "text": "RE: https:// journa.host/@ScottLucas/117873 621485678361 # Zelensky on today's # Russia attacks across # Ukraine \"Putin does not want to allow even a single minute of relief in this war, and this shows his true intentions – to keep fighting for as long as he can. And it shows what needs to be done about it\" -- Air defense, sanctions, & global unity",
-      "url": "https://journa.host/@ScottLucas/117876281615285147",
-      "platform": "mastodon",
-      "author": "ScottLucas@journa.host",
-      "published": "2026-12-30T16:48:36.000Z",
+      "id": "s-c0efcc51351c",
+      "text": "Напередодні «перемир'я» через російські атаки в Україні загинули щонайменше двоє людей, понад 30 — поранені : 🔹 На Херсонщині загинув чоловік, 13 поранених. Під ударами були Комишани, Білозерка та Нововоронцовка. Зокрема дрон РФ поцілив у квартиру в Херсоні, у якій перебувало немовля. Дівчинка отримала вибухову та відкриту черепно-мозкову травми. Стан дитини тяжкий. 🔹 Унаслідок нічної атаки війс",
+      "url": "https://t.me/suspilnenews/81948",
+      "platform": "telegram",
+      "author": "СУСПІЛЬНЕ НОВИНИ",
+      "published": "2026-12-30T20:34:35.000Z",
       "date": "2026-12-30",
       "geocode": {
         "lat": 49.16,
@@ -401,46 +422,139 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-c526a612a570",
-      "text": "⚠️🇰🇵North Korea stole $6.9 billion in crypto assets in 2026, South Korean intelligence says (more) https:// english.nv.ua/nation/north-kor ea-stole-record-6-95-billion-in-crypto-in-2026-south-korea-says-50672002.html # Ukraine # Press # Kyiv # Odesa # Lviv # Kharkiv # Vote2028 # Democrats # Kherson # Berlin # Brussels # USA # America # France # Germany # UK # US # PACE # CoE # Paris # London # M",
-      "url": "https://mastodon.online/@SocraticEthics/117876278416086309",
+      "id": "s-f97f6ee5b8a0",
+      "text": "Last # victim recovered following # Leverkusen building # explosion https://www. youtube.com/shorts/ShehUH35ESY ?utm_source=dlvr.it&utm_medium=mastodon",
+      "url": "https://mas.corq.co/@rogue_corq/117877082827851222",
       "platform": "mastodon",
-      "author": "SocraticEthics@mastodon.online",
-      "published": "2026-12-30T16:47:47.000Z",
+      "author": "rogue_corq@mas.corq.co",
+      "published": "2026-12-30T20:12:22.000Z",
+      "date": "2026-12-30",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-30d4e89b633b",
+      "text": "Added this favorite. Vaulting to ฉันคือประชาชน (i Am The People) by คาราวาน. Sets a great mood. Great track to share. Play along here. Arrangement: https:// chordyes.com/chord/i-am-the-pe ople # guitarcommunity # guitarfamily # thai # malevocalist # folk # protest # social",
+      "url": "https://mastodon.social/@chordyes/117877054571209548",
+      "platform": "mastodon",
+      "author": "chordyes",
+      "published": "2026-12-30T20:05:11.038Z",
+      "date": "2026-12-30",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-042a9b7912c9",
+      "text": "Explosion beschädigt Rolltreppe an Bahnstation in Essen # Bahn # Bahnverkehr # Bundespolizei # Essen # Explosion # Frohnhausen # NRW # Pyrotechnik # Rolltreppe # Sachschaden # Zeugenaufruf https:// bahnblogstelle.com/268785/expl osion-beschaedigt-rolltreppe-an-bahnstation-in-essen/",
+      "url": "https://mastodon.social/@Bahnblogstelle/117877052320213983",
+      "platform": "mastodon",
+      "author": "Bahnblogstelle",
+      "published": "2026-12-30T20:04:36.681Z",
+      "date": "2026-12-30",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-bc7a6edadb34",
+      "text": "Here's a good one. Lobbing to ฉันคือประชาชน (i Am The People) by คาราวาน. A great storytelling country song. Get your breath ready. Right here: https:// chordyes.com/chord/i-am-the-pe ople # electricguitar # bassguitar # thai # malevocalist # folk # protest # social",
+      "url": "https://mastodon.social/@chordyes/117877038362795244",
+      "platform": "mastodon",
+      "author": "chordyes",
+      "published": "2026-12-30T20:01:03.695Z",
+      "date": "2026-12-30",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-3bd7c78303fe",
+      "text": "🔴 В центре Херсона в среду вечером в результате атаки российского беспилотника пострадала 12-дневная девочка , сообщил глава Херсонской областной военной администрации Александр Прокудин. По его данным, дрон ударил по квартире, в которой находился младенец. Ребёнок получил взрывную и открытую черепно-мозговую травмы. Состояние ребенка оценивается как крайне тяжёлое. 🔗 Сайт без ВПН | YouTube | Х ",
+      "url": "https://t.me/radiosvoboda/108973",
+      "platform": "telegram",
+      "author": "Radio Svoboda",
+      "published": "2026-12-30T19:57:03.000Z",
+      "date": "2026-12-30",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-266d2d444288",
+      "text": "Ruim 150.000 Russen tekenen satirisch executieprotest; maker gevlucht na bedreigingen https:// desnips.nl/7d719b1-rusland-pro test/ # Rusland # Gosrasstrel # Protest",
+      "url": "https://mastodon.social/@desnips/117876882478735131",
+      "platform": "mastodon",
+      "author": "desnips",
+      "published": "2026-12-30T19:21:25.092Z",
+      "date": "2026-12-30",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-1c2e98ccc4dc",
+      "text": "Just uploaded this cut. Heaving to ชาวนา (farmer) by คาราวาน. The key change is nice. The drums are punchy. The atmosphere of this song is spot on. See the arrangement. Page: https:// chordyes.com/chord/farmer # ibanez # prs # thai # band # folk # protest # peasantlife",
+      "url": "https://mastodon.social/@chordyes/117876873180049656",
+      "platform": "mastodon",
+      "author": "chordyes",
+      "published": "2026-12-30T19:19:03.201Z",
+      "date": "2026-12-30",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-ae1965400a26",
+      "text": "There are 678 days until the next theoretical Presidential Election and 752 days until the next optional Inauguration Day. Presidency/Regime progress: █████▒▒▒▒▒ 51% Until Next Inauguration : ████▒▒▒▒▒▒ 48% #protest Trump Action Tracker | Keeping...",
+      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:r73kjlwfdyge5x2laitip3pc/post/3n5vubalwsx2h",
+      "platform": "mastodon",
+      "author": "uspol.skyfleet.blue@bsky.brid.gy",
+      "published": "2026-12-30T19:03:03.334Z",
+      "date": "2026-12-30",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-4829fc52e293",
+      "text": "Hay muchos interesados en instalar la idea de que 2026 fue un año de adopción y resignación en cuanto a la IA generativa. Las redes antisociales, como X, instalan esa idea y la amplifican porque es parte de su negocio. Pero la verdad siempre se abre paso en las calles y en 2026 ¡las calles hablaron! 🔥 🔗 https:// arteesetica.org/2026-el-tiempo -de-las-protestas-contra-la-ia-generativa/ # AI # gen",
+      "url": "https://mastodon.social/@arteesetica/117876769835441777",
+      "platform": "mastodon",
+      "author": "arteesetica",
+      "published": "2026-12-30T18:52:46.349Z",
+      "date": "2026-12-30",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-f0096ba7d5af",
+      "text": "RE: https:// todon.eu/@autonomysolidarity/1 17876639212680478 Uff... # R94 # Rigaer94 # Rigaer94bleibt # MaWaRi94 # Berlin # Miethai # Mietmafia # Gentrifizierung # Protest # dePol",
+      "url": "https://muenchen.social/@drueckeberger/117876680090440292",
+      "platform": "mastodon",
+      "author": "drueckeberger@muenchen.social",
+      "published": "2026-12-30T18:29:56.000Z",
       "date": "2026-12-30",
       "geocode": {
-        "lat": 50.8503,
-        "lon": 4.3517,
-        "place": "Брюссель",
-        "country": "BE",
+        "lat": 52.52,
+        "lon": 13.405,
+        "place": "Берлін",
+        "country": "DE",
         "precision": "місто"
       },
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-dcae66e0013a",
-      "text": "‼️🇺🇦Corruption Crackdown: Five Ukrainian MPs face trial over cash-for-votes ring (more) https:// english.nv.ua/nation/nabu-brib ery-case-five-mps-charged-in-alleged-vote-buying-scheme-50672009.html # Ukraine # Press # Kyiv # Odesa # Lviv # Kharkiv # Vote2028 # Democrats # Kherson # Berlin # Brussels # USA # America # France # Germany # UK # US # PACE # CoE # Paris # London # Media # News # Headl",
-      "url": "https://mastodon.online/@SocraticEthics/117876275615253246",
+      "id": "s-640b744713bf",
+      "text": "Schutt im Morgengrau die Feuerwehr zählt zuletzt acht leere Stühle 🏷️ # Leverkusen # Hauseinsturz # Explosion 📰 30. Dezember 2026",
+      "url": "https://mastodon.world/@kurznachrichten/117876564252895449",
       "platform": "mastodon",
-      "author": "SocraticEthics@mastodon.online",
-      "published": "2026-12-30T16:47:05.000Z",
+      "author": "kurznachrichten@mastodon.world",
+      "published": "2026-12-30T18:00:29.000Z",
       "date": "2026-12-30",
-      "geocode": {
-        "lat": 50.8503,
-        "lon": 4.3517,
-        "place": "Брюссель",
-        "country": "BE",
-        "precision": "місто"
-      },
+      "geocode": null,
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-f67d4f691e46",
-      "text": "RE: https:// journa.host/@ScottLucas/117873 621485678361 # Zelensky : # Russia used 15 ballistic missiles, 44 cruise missiles, and around 350 attack drones, most of them jet-powered, in today's assault across # Ukraine 420,000+ families were w/o power, and difficulties with water supplies in # Kyiv and # Dnipropetrovsk and Donetsk regions # UkraineWar",
-      "url": "https://journa.host/@ScottLucas/117876275180548029",
-      "platform": "mastodon",
-      "author": "ScottLucas@journa.host",
-      "published": "2026-12-30T16:46:58.000Z",
+      "id": "s-da6041e29eb6",
+      "text": "Триває ліквідація пожежі у підвальному приміщенні офісної будівлі у Святошинському районі Києва, де через вибух постраждали четверо людей. Пожежу на другому поверсі вже загасили, рятувальники розбирають аварійні конструкції. Чи є люди під завалами, поки невідомо. У Державному науково-технічному центрі з ядерної та радіаційної безпеки повідомили, що серед їхніх працівників загиблих і поранених нема",
+      "url": "https://t.me/suspilnenews/81939",
+      "platform": "telegram",
+      "author": "СУСПІЛЬНЕ НОВИНИ",
+      "published": "2026-12-30T17:59:16.000Z",
       "date": "2026-12-30",
       "geocode": {
         "lat": 50.4501,
@@ -452,20 +566,48 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-23706d4ca311",
-      "text": "Explosion at Kyiv office center leaves four injured At least four people were injured in an explosion at an office center in Kyiv's Sviatoshynskyi district. ukrinform.net/rubric-emergencies/4200398-explosion-at-kyiv-office-center-leaves-four-injured.html #Ukraine #News #UkraineWar",
-      "url": "https://www.ukrinform.net/rubric-emergencies/4200398-explosion-at-kyiv-office-center-leaves-four-injured.html",
+      "id": "s-648cbcb310f5",
+      "text": "🚨National Day of Action STOP THE WAR ON CUBA! Events in # Oregon / # Washington Corvallis, OR RALLY + OUTREACH - Wed, Dec. 30 at 5:30 PM Benton County Courthouse Eugene, OR RALLY & MARCH - Wed, Dec. 30 at 6:00 pm Wayne Morse US Courthouse Portland, OR RALLY - Wed, Dec. 30 at 5:30 pm E Burnside & Couch (base of Burnside Bridge) Seattle, WA RALLY - Wed, Dec. 30 at 5:00 pm Seattle Central College Pl",
+      "url": "https://disabled.social/@ahimsa_pdx/117876481000486604",
       "platform": "mastodon",
-      "author": "Ukrinform@rss.anyfeed.cc",
-      "published": "2026-12-30T16:40:00.000Z",
+      "author": "ahimsa_pdx@disabled.social",
+      "published": "2026-12-30T17:39:19.000Z",
       "date": "2026-12-30",
       "geocode": {
-        "lat": 50.4501,
-        "lon": 30.5234,
-        "place": "Київ",
-        "country": "UA",
+        "lat": 38.9072,
+        "lon": -77.0369,
+        "place": "Вашингтон",
+        "country": "US",
         "precision": "місто"
       },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-fdf3fbd8e589",
+      "text": "У Литві наглядова рада суспільного мовника LRT звільнила гендиректорку Моніку Гарбачяускайте-Будрієне через «втрату довіри». За це проголосували 8 із 12 членів ради. Вона вважає звільнення незаконним і планує оскаржити його. Напередодні працівники LRT протестували проти відставки медійниці, а Європейська мовна спілка занепокоїлася незалежністю мовника. Ще у грудні 2025 року парламент Литви запропо",
+      "url": "https://t.me/suspilnenews/81938",
+      "platform": "telegram",
+      "author": "СУСПІЛЬНЕ НОВИНИ",
+      "published": "2026-12-30T17:22:05.000Z",
+      "date": "2026-12-30",
+      "geocode": {
+        "lat": 55.326,
+        "lon": 23.892,
+        "place": "Литва",
+        "country": "LT",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-716ee3d70ef9",
+      "text": "Nach der Explosion eines Einfamilienhauses an Heiligabend in Jülich ruft der Bürgermeister auf, dieses Jahr ohne Böller zu feiern. # WDR # Jülich # Explosion # Silvester # Feuerwerk # Böllern # Bürgermeister # NRW Nach tödlicher Hausexplosion in Jülich: Wieso viele Bürger an Silvester aufs Böllern verzichten",
+      "url": "https://squeet.me/display/962c3e10-c81ac08c-d7fde902aaf6efb8",
+      "platform": "mastodon",
+      "author": "wdr@squeet.me",
+      "published": "2026-12-30T17:10:18.000Z",
+      "date": "2026-12-30",
+      "geocode": null,
       "confidence": "неперевірений сигнал"
     },
     {
@@ -656,23 +798,6 @@
         "place": "Куба",
         "country": "CU",
         "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-d63ad39414dc",
-      "text": "Унаслідок вибуху в офісному центрі на Академмістечку в Києві постраждали четверо людей, усіх госпіталізували. Кількість потерпілих уточнюють, повідомили в поліції. Попередньо, вибух стався через пожежу акумуляторів у підвальному складському приміщенні. Він пролунав біля офісу Державного науково-технічного центру з ядерної та радіаційної безпеки. Там повідомили, що через пошкодження серверного обла",
-      "url": "https://t.me/suspilnenews/81923",
-      "platform": "telegram",
-      "author": "СУСПІЛЬНЕ НОВИНИ",
-      "published": "2026-12-30T14:58:42.000Z",
-      "date": "2026-12-30",
-      "geocode": {
-        "lat": 50.4501,
-        "lon": 30.5234,
-        "place": "Київ",
-        "country": "UA",
-        "precision": "місто"
       },
       "confidence": "неперевірений сигнал"
     },
@@ -1140,17 +1265,6 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-fb605df5e048",
-      "text": "It is reported that a massive fire broke out overnight in temporarily occupied Sevastopol. Following a drone attack, explosions rang out in the city, and a large blaze engulfed the Striletska Bay area. This is precisely where the Nakhimov Higher Naval School - equipped with a Pantsir air defense system - and several military units are located. The occupation authorities acknowledged that a private",
-      "url": "https://t.me/wartranslated/21441",
-      "platform": "telegram",
-      "author": "WarTranslated",
-      "published": "2026-12-30T09:04:07.000Z",
-      "date": "2026-12-30",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
       "id": "s-8751e015d3a5",
       "text": "Kreis Düren (ots) - Mit Wunderkerzen, Feuerwerk und lauten Böllern wird in der Nacht zu Freitag der Jahreswechsel gefeiert. Allerdings kann das auch brennende Balkone, Wohnungen oder gar Häuser, Rettungsdiensteinsätze und Unfälle mit sich ... https://www. presseportal.de/blaulicht/pm/8 /6418155 # Brand # Brandstiftung # Deutschland # Explosion # Feiertag # Feuer # Feuerlöscher # Feuerwehr # Feuerw",
       "url": "https://freie-re.de/@blaulicht/117874439923975240",
@@ -1179,39 +1293,6 @@
       "platform": "mastodon",
       "author": "uspol.skyfleet.blue@bsky.brid.gy",
       "published": "2026-12-30T07:03:01.036Z",
-      "date": "2026-12-30",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-e554255c7319",
-      "text": "The idea that there is anything especially bad about [a year] is temporal narcissism. We just live in an age of countless opinions. We are just starting to get used to it, this idea that we can document everything. We can document it but we can't begin to interpret or understand it. -- Paul Ford (Dear Kids in The Awl (2014)) ⬆ # Wisdom # Quotes # PaulFord # Life # Time ⬇ # Photography # Panorama #",
-      "url": "https://c.im/@wisdom/117873968194053506",
-      "platform": "mastodon",
-      "author": "wisdom@c.im",
-      "published": "2026-12-30T07:00:16.000Z",
-      "date": "2026-12-30",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-a59c6c5480d1",
-      "text": "Chords for this studio version. Rocking อเมริกันอันตราย (dangerous American) by คาราวาน. Has a very distinct feel to it. Give it a try. Lesson: https:// chordyes.com/chord/dangerous-a merican # guitaramp # guitarcabinet # thai # protest # folk # political # malevocalist",
-      "url": "https://mastodon.social/@chordyes/117873943917355540",
-      "platform": "mastodon",
-      "author": "chordyes",
-      "published": "2026-12-30T06:54:06.213Z",
-      "date": "2026-12-30",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-7cd295cd0313",
-      "text": "Chords for this cut. Starting with หมายเหตุจากหมู่บ้าน (notes From The Village) by คาราวาน. It has a certain aura to it. Start playing. Post: https:// chordyes.com/chord/notes-from- the-village # guitarporn # guitarsdaily # thai # folk # malevocalist # villagelife # protest",
-      "url": "https://mastodon.social/@chordyes/117873613411623477",
-      "platform": "mastodon",
-      "author": "chordyes",
-      "published": "2026-12-30T05:30:03.084Z",
       "date": "2026-12-30",
       "geocode": null,
       "confidence": "неперевірений сигнал"
@@ -1261,39 +1342,6 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-33742bee9084",
-      "text": "There are 678 days until the next theoretical Presidential Election and 752 days until the next optional Inauguration Day. Presidency/Regime progress: █████▒▒▒▒▒ 51% Until Next Inauguration : ████▒▒▒▒▒▒ 48% #protest Trump Action Tracker | Keeping...",
-      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:r73kjlwfdyge5x2laitip3pc/post/3n5u6mknj3l2h",
-      "platform": "mastodon",
-      "author": "uspol.skyfleet.blue@bsky.brid.gy",
-      "published": "2026-12-30T03:03:00.912Z",
-      "date": "2026-12-30",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-fae3ad5e9876",
-      "text": "A successful tool is one that was used to do something undreamt of by its author. -- Stephen C. Johnson ⬆ # Wisdom # Quotes # StephenCJohnson # Tools ⬇ # Photography # Panorama # Panopainting # Protest # MarchForOurLives # Florida",
-      "url": "https://c.im/@wisdom/117873024415308561",
-      "platform": "mastodon",
-      "author": "wisdom@c.im",
-      "published": "2026-12-30T03:00:15.000Z",
-      "date": "2026-12-30",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-7a0b8e80f0e8",
-      "text": "Added some new chords. Reviewing เมืองกาญจน์ (kanchanaburi) by เสก Loso. Really cool chord choices. Try the verse. See it here: https:// chordyes.com/chord/loso-kancha naburi # acousticguitar # learnmusic # thai # malevocalist # political # satire # protest",
-      "url": "https://mastodon.social/@chordyes/117872760366570146",
-      "platform": "mastodon",
-      "author": "chordyes",
-      "published": "2026-12-30T01:53:06.689Z",
-      "date": "2026-12-30",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
       "id": "s-0a355105348b",
       "text": "Üxheim-Niederehe (ots) - Am Montag, den 28.12.2026 gegen 16:30 Uhr ereignete sich auf der K59 zwischen Kerpen und Niederehe ein Verkehrsunfall mit unerlaubten Entfernen von der Unfallstelle. Ein bislang unbekannter Fahrzeugführer befuhr die K59 in ... https://www. presseportal.de/blaulicht/pm/1 17697/6418045 # Bahn # Bahnunglück # Explosion # Invalidität # Transport # Unfallflucht # Unfallstelle #",
       "url": "https://freie-re.de/@blaulicht/117872237557170402",
@@ -1316,34 +1364,6 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-c78506d2080c",
-      "text": "There are 679 days until the next theoretical Presidential Election and 753 days until the next optional Inauguration Day. Presidency/Regime progress: █████▒▒▒▒▒ 51% Until Next Inauguration : ████▒▒▒▒▒▒ 48% #protest Trump Action Tracker | Keeping...",
-      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:r73kjlwfdyge5x2laitip3pc/post/3n5tr7frgaf2n",
-      "platform": "mastodon",
-      "author": "uspol.skyfleet.blue@bsky.brid.gy",
-      "published": "2026-12-29T23:03:00.945Z",
-      "date": "2026-12-30",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-ec34bcb315c6",
-      "text": "CW: Occasional Foul Language. Always Political. Trump ordered illegal airstrikes on Cuba without asking Congress. The new Congress will be sworn in on January 3. We the People have three demands, and they can’t wait. Tell your members of Congress: 1. Public Hearings Now 2. Pass New War Powers Resolution 3. Cut Off Funding for Trump’s Wars Link: https:// bsky.app/profile/50501movement .bsky.social/",
-      "url": "https://hear-me.social/@alt50501/117871752841454492",
-      "platform": "mastodon",
-      "author": "alt50501@hear-me.social",
-      "published": "2026-12-29T21:36:53.000Z",
-      "date": "2026-12-29",
-      "geocode": {
-        "lat": 21.614,
-        "lon": -78.943,
-        "place": "Куба",
-        "country": "CU",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
       "id": "s-341b1ab18c3f",
       "text": "🔴 Ground Attack | 8/10 🇺🇦 Grenade explosions in central Dnipro - 1 killed, 5 wounded Two grenade explosions on a road in central Dnipro. Confirmed: 1 person killed, 5 wounded. Cause and circumstances being clarified. # OSINT # NewsGroup # Ukraine # Dnipro # Explosion # Casualties",
       "url": "https://social.vir.group/@analytics/117871601970348759",
@@ -1358,17 +1378,6 @@
         "country": "UA",
         "precision": "місто"
       },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-e6fce7f23474",
-      "text": "There are 679 days until the next theoretical Presidential Election and 753 days until the next optional Inauguration Day. Presidency/Regime progress: █████▒▒▒▒▒ 51% Until Next Inauguration : ████▒▒▒▒▒▒ 48% #protest Trump Action Tracker | Keeping...",
-      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:r73kjlwfdyge5x2laitip3pc/post/3n5tdsatpo22g",
-      "platform": "mastodon",
-      "author": "uspol.skyfleet.blue@bsky.brid.gy",
-      "published": "2026-12-29T19:03:00.929Z",
-      "date": "2026-12-29",
-      "geocode": null,
       "confidence": "неперевірений сигнал"
     },
     {
@@ -1391,40 +1400,6 @@
       "published": "2026-12-29T18:00:32.000Z",
       "date": "2026-12-29",
       "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-39b02212ff78",
-      "text": "\"Global protests rise over Cuba attacks\" https://www. usatoday.com/picture-gallery/n ews/world/2026/12/28/cuba-protests-worldwide-photos/93403792007/ Photos from protests being held all across the world. # Politics # Cuba # HandsOffCuba # Protest",
-      "url": "https://disabled.social/@ahimsa_pdx/117870728578277353",
-      "platform": "mastodon",
-      "author": "ahimsa_pdx@disabled.social",
-      "published": "2026-12-29T17:16:24.000Z",
-      "date": "2026-12-29",
-      "geocode": {
-        "lat": 21.614,
-        "lon": -78.943,
-        "place": "Куба",
-        "country": "CU",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-6a7962eb4519",
-      "text": "\"US strikes in Cuba draw criticism, spark protests across Oregon and Washington\" https://www. opb.org/article/2026/12/28/us- strikes-cuba-response-oregon-washington/ Not much protest coverage, just this line: \"Several rallies and protests are set to be held throughout the Northwest, including in Portland, Eugene, Corvallis and Seattle throughout Monday afternoon and evening\" Hope to see more cover",
-      "url": "https://disabled.social/@ahimsa_pdx/117870663119373174",
-      "platform": "mastodon",
-      "author": "ahimsa_pdx@disabled.social",
-      "published": "2026-12-29T16:59:45.000Z",
-      "date": "2026-12-29",
-      "geocode": {
-        "lat": 38.9072,
-        "lon": -77.0369,
-        "place": "Вашингтон",
-        "country": "US",
-        "precision": "місто"
-      },
       "confidence": "неперевірений сигнал"
     },
     {
@@ -1451,17 +1426,6 @@
       "platform": "mastodon",
       "author": "blaulicht@freie-re.de",
       "published": "2026-12-29T16:41:19.000Z",
-      "date": "2026-12-29",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-262e5ddcfd57",
-      "text": "There is a (possible) way out: https:// substack.com/inbox/post/225608 209?redirect=app-store-no-desktop&inbox=true&triedRedirect=true # Democracy # Protest # Politics",
-      "url": "https://mstdn.ca/@d_mayhood/117870553293740657",
-      "platform": "mastodon",
-      "author": "d_mayhood@mstdn.ca",
-      "published": "2026-12-29T16:31:49.000Z",
       "date": "2026-12-29",
       "geocode": null,
       "confidence": "неперевірений сигнал"
@@ -1525,89 +1489,6 @@
       "published": "2026-12-29T14:42:04.000Z",
       "date": "2026-12-29",
       "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-381b050d24fe",
-      "text": "Jülich (ots) - Auch fünf Tage nach der verheerenden Explosion in einem Wohnhaus im Ginsterweg (wir berichteten: https://www. presseportal.de/blaulicht/pm/8 /6416658 ) sind die polizeilichen Maßnahmen vor Ort nicht abgeschlossen. Es werden weiterhin ... https://www. presseportal.de/blaulicht/pm/8 /6417953 # Explosion # Gesetz # Kriminalität # Landeskriminalamt # Maßnahmen # Sicherheitskräfte # Upda",
-      "url": "https://freie-re.de/@blaulicht/117870057963856884",
-      "platform": "mastodon",
-      "author": "blaulicht@freie-re.de",
-      "published": "2026-12-29T14:25:51.000Z",
-      "date": "2026-12-29",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-fd6e10e9298e",
-      "text": "Weimar / Weimarer Land (ots) - Dienstagvormittag kam es auf der B87 zwischen Bad Berka und München zu einem tödlichen Verkehrsunfall. Nach bisherigen Erkenntnissen befuhr ein 21-jähriger PKW-Fahrer die B87 aus Richtung Bad Berka in Richtung ... https://www. presseportal.de/blaulicht/pm/1 26722/6417943 # Bahn # Bahnunglück # Explosion # Fahrzeugführer # Feuerwehr # Invalidität # Krankenhaus # Trans",
-      "url": "https://freie-re.de/@blaulicht/117870049046337306",
-      "platform": "mastodon",
-      "author": "blaulicht@freie-re.de",
-      "published": "2026-12-29T14:23:35.000Z",
-      "date": "2026-12-29",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-156c558bceec",
-      "text": "Weimar / Weimarer Land (ots) - Dienstagvormittag kam es auf der B87 zwischen Bad Berka und München zu einem tödlichen Verkehrsunfall. Nach bisherigen Erkenntnissen befuhr ein 21-jähriger PKW-Fahrer die B87 aus Richtung Bad Berka in Richtung ... https://www. presseportal.de/blaulicht/pm/1 26722/6417943 # Bahn # Bahnunglück # Explosion # Fahrzeugführer # Feuerwehr # Invalidität # Krankenhaus # Trans",
-      "url": "https://freie-re.de/@blaulicht/117870016030511077",
-      "platform": "mastodon",
-      "author": "blaulicht@freie-re.de",
-      "published": "2026-12-29T14:15:11.000Z",
-      "date": "2026-12-29",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-ad3f98a096db",
-      "text": "Kiel, Rendsburg, Mölln, Heiligenhafen, Puttgarden, Lübeck (ots) - Der Jahreswechsel steht vor der Tür - und für viele gehört ein Feuerwerk einfach dazu. Seit heute sind Raketen und Böller im deutschen Handel erhältlich. Doch gerade in den ... https://www. presseportal.de/blaulicht/pm/1 21233/6417938 # Ausland # BAM # Bürger # CEKennzeichnung # Deutschland # Explosion # Feuerwerk # Feuerwerkskörper",
-      "url": "https://freie-re.de/@blaulicht/117869996192078848",
-      "platform": "mastodon",
-      "author": "blaulicht@freie-re.de",
-      "published": "2026-12-29T14:10:08.000Z",
-      "date": "2026-12-29",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-64b8e7d48682",
-      "text": "Oberlahr (ots) - In den frühen Morgenstunden des 29.12.2026 kam es gegen 02:40 Uhr zu einem Verkehrsunfall in der Bahnhofstraße in Oberlahr. Hierbei kollidierte der Unfallverursacher mit einem geparkten PKW und entfernte sich anschließend ... https://www. presseportal.de/blaulicht/pm/1 17709/6417917 # Explosion # Flucht # Transport # Verkehrsunfall # Verkehrsunglück",
-      "url": "https://freie-re.de/@blaulicht/117869909361812064",
-      "platform": "mastodon",
-      "author": "blaulicht@freie-re.de",
-      "published": "2026-12-29T13:48:03.000Z",
-      "date": "2026-12-29",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-ff5db5b29342",
-      "text": "Niestetal (ots) - Niestetal (Landkreis Kassel): In der Nacht zum heutigen Dienstag kam es auf dem Parkplatz eines Discounters in Niestetal-Sandershausen zu einer Detonation durch das Abfeuern von mutmaßlich illegaler Pyrotechnik. Durch die Wucht ... https://www. presseportal.de/blaulicht/pm/4 4143/6417891 # Brandstiftung # Detonation # Einzelhandel # EssenundTrinken # Explosion # Feuerwerkskörper ",
-      "url": "https://freie-re.de/@blaulicht/117869765112311358",
-      "platform": "mastodon",
-      "author": "blaulicht@freie-re.de",
-      "published": "2026-12-29T13:11:22.000Z",
-      "date": "2026-12-29",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-e0003246dd37",
-      "text": "Hands off #Cuba Protest https:// theorkneynews.scot/2026/12/29/ hands-off-cuba-protest/",
-      "url": "https://theorkneynews.scot/2026/12/29/hands-off-cuba-protest/",
-      "platform": "mastodon",
-      "author": "theorkneynews.scot@web.brid.gy",
-      "published": "2026-12-29T07:15:00.000Z",
-      "date": "2026-12-29",
-      "geocode": {
-        "lat": 21.614,
-        "lon": -78.943,
-        "place": "Куба",
-        "country": "CU",
-        "precision": "країна"
-      },
       "confidence": "неперевірений сигнал"
     },
     {
