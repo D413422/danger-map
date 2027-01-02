@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T23:44:04.075Z",
+  "generatedAt": "2027-01-02T06:25:57.037Z",
   "windowDays": 7,
   "note": "Неофіційні сигнали з публічних сторінок. Кожен запис має мітку «неперевірений сигнал». Текст — уривок джерела, не переказ.",
   "sources": [
@@ -56,7 +56,7 @@
       "name": "Telegram @generalstaffzsu",
       "platform": "telegram",
       "ok": true,
-      "received": 1,
+      "received": 0,
       "error": null
     },
     {
@@ -105,7 +105,7 @@
       "name": "Telegram @bbcrussian",
       "platform": "telegram",
       "ok": true,
-      "received": 2,
+      "received": 3,
       "error": null
     },
     {
@@ -119,14 +119,14 @@
       "name": "Telegram @meduzalive",
       "platform": "telegram",
       "ok": true,
-      "received": 1,
+      "received": 2,
       "error": null
     },
     {
       "name": "Telegram @radiosvoboda",
       "platform": "telegram",
       "ok": true,
-      "received": 0,
+      "received": 1,
       "error": null
     },
     {
@@ -196,7 +196,7 @@
       "name": "Mastodon #ukraine",
       "platform": "mastodon",
       "ok": true,
-      "received": 3,
+      "received": 12,
       "error": null
     },
     {
@@ -237,12 +237,12 @@
   ],
   "items": [
     {
-      "id": "s-8b5d526a59ca",
-      "text": "📰 Ukraine’s energy sector withstood over 10,000 Russian attacks in 2026 🔗 https://www. ukrinform.net/rubric-economy/4 201037-ukraines-energy-sector-withstood-over-10000-russian-attacks-in-2026.html # News # RussianInvasion # RussianWar # Ukraine",
-      "url": "https://masto.ai/@ukraine/117889232402429351",
+      "id": "s-425547668984",
+      "text": "🎞️ ⚡️KREMLIN'S PLANS FALLING APART! UKRAINE LAUNCHES OVER 100 ATTACKS – RUSSIANS LEFT EXHAUSTED! 🔗 https://www. youtube.com/watch?v=0BXRpkwmo6U # Explainer # News # Report # RussianWar # TV # Ukraine # Video",
+      "url": "https://masto.ai/@ukraine/117890817348100135",
       "platform": "mastodon",
       "author": "ukraine@masto.ai",
-      "published": "2027-01-01T23:42:09.000Z",
+      "published": "2027-01-02T06:25:14.000Z",
       "date": "2027-01-02",
       "geocode": {
         "lat": 49.16,
@@ -254,18 +254,339 @@
       "confidence": "неперевірений сигнал"
     },
     {
-      "id": "s-cd0337a9f1f7",
-      "text": "👁️ Війна США-Іран. США та Ізраїль завдали ударив по Ірану. У відповідь Іран запустив балістику по Ізраїлю Трамп в своїй соцмережі: \"ЗАЯВА ДОНАЛЬДА ДЖ. ТРАМПА, ПРЕЗИДЕНТА СПОЛУЧЕНИХ ШТАТІВ АМЕРИКИ Сьогодні ввечері Сполучені Штати завдали удару по Ісламській Республіці Іран — атаки із застосуванням ракет, авіації та безпілотників, подібної до якої майже не доводилося бачити в сучасну військову епох",
-      "url": "https://tg.anyfeed.cc/post/Katimsya-21058",
+      "id": "s-297f9a0df9bc",
+      "text": "❗️ Главное к утру субботы &nbsp; 👉 США и Израиль нанесли серию ударов по Ирану после нескольких месяцев безрезультатных попыток добиться прогресса путем давления и дипломатии. В Тегеране и других районах страны были слышны взрывы. &nbsp; 👉 Пока удары продолжаются, полный масштаб причиненного ущерба остается неясным. Иранское государственное телевидение сообщило, что удар был нанесен по засекрече",
+      "url": "https://t.me/bbcrussian/103080",
+      "platform": "telegram",
+      "author": "BBC News Russian",
+      "published": "2027-01-02T06:20:05.000Z",
+      "date": "2027-01-02",
+      "geocode": {
+        "lat": 39.526,
+        "lon": -99.143,
+        "place": "США",
+        "country": "US",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-25e5b644f577",
+      "text": "США и&nbsp;Израиль возобновили удары по&nbsp;Ирану. Что известно ✹ США и&nbsp;Израиль в&nbsp;ночь на&nbsp;2&nbsp;января нанесли удары по&nbsp;Ирану. Государственные медиа Ирана сообщали о&nbsp;взрывах в&nbsp;Тегеране, Мешхеде (второй по&nbsp;величине город в&nbsp;стране), Куме, Исфахане, Кередже и&nbsp;других городах.&nbsp; ✹ Армия обороны Израиля (ЦАХАЛ) заявила, что удары по&nbsp;Ирану были возо",
+      "url": "https://t.me/meduzalive/152742",
+      "platform": "telegram",
+      "author": "Медуза — LIVE",
+      "published": "2027-01-02T06:16:06.000Z",
+      "date": "2027-01-02",
+      "geocode": {
+        "lat": 39.526,
+        "lon": -99.143,
+        "place": "США",
+        "country": "US",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-67e50dd61526",
+      "text": "Під час ударів по Ірану США застосували авіабомбу GBU-43, яку називають «матір'ю всіх бомб». Її скинули на базу Корпусу вартових ісламської революції (КВІР) на острові, який використовували для атак на судноплавство в Ормузькій протоці. Про це повідомило Центральне командування Збройних сил США. Бомба важить близько 9,8 тонни, з яких 8,5 тонни припадає на вибухову речовину (11 тонн у тротиловому е",
+      "url": "https://tg.anyfeed.cc/post/ssternenko-68018",
       "platform": "mastodon",
-      "author": "Katimsya@tg.anyfeed.cc",
-      "published": "2027-01-01T23:39:19.000Z",
+      "author": "ssternenko@tg.anyfeed.cc",
+      "published": "2027-01-02T06:03:02.000Z",
+      "date": "2027-01-02",
+      "geocode": {
+        "lat": 32.58,
+        "lon": 54.273,
+        "place": "Іран",
+        "country": "IR",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-fc48def23980",
+      "text": "Developing: Artillery Strike on Civilian Enterprise in Balakliia Russian forces attacked a civilian enterprise in Balakliia, resulting in a fire. Vitaliy Karabanov, head of the Balakliia military administration, reported that the strike hit a residential neighborhood. It is not yet known if there are any additional damages or if other areas were affected. global.eventmonitor.net/event/2027-01-02/a",
+      "url": "https://eventmonitor.social/@ukraine/artillery-strike-on-civilian-enterprise-in-balakliia-mye0kmpflxxjacjm2",
+      "platform": "mastodon",
+      "author": "ukraine@eventmonitor.social",
+      "published": "2027-01-02T06:01:38.547Z",
+      "date": "2027-01-02",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-14dd0aa03d2f",
+      "text": "​ ❗️ США та Ізраїль завдали ударів по Ірану. Вибухи пролунали в Тегерані та ще десяти містах, зокрема Мешхеді, Ісфагані й Кумі, повідомляє іранська державна телерадіокомпанія IRIB. Удари підтвердив президент США Дональд Трамп. Він звинуватив Тегеран у багаторічних атаках на США та інші країни, блокуванні Ормузької протоки, розробці ядерної зброї та \"вбивстві 75 тисяч протестувальників\". В Армії об",
+      "url": "https://tg.anyfeed.cc/post/dw_ukraina-53274",
+      "platform": "mastodon",
+      "author": "dw_ukraina@tg.anyfeed.cc",
+      "published": "2027-01-02T06:01:18.000Z",
+      "date": "2027-01-02",
+      "geocode": {
+        "lat": 35.6892,
+        "lon": 51.389,
+        "place": "Тегеран",
+        "country": "IR",
+        "precision": "місто"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-3dd107b2fb9a",
+      "text": "Manhattan’s East Village Rocked by Box Truck Explosion https:// charebellumnews.wordpress.com/ 2027/01/01/manhattans-box-truck-explosion/ # manhattan # boxtruck # explosion",
+      "url": "https://mastodon.social/@fromq/117890691323343948",
+      "platform": "mastodon",
+      "author": "fromq",
+      "published": "2027-01-02T05:53:11.347Z",
+      "date": "2027-01-02",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-e48edc1106a5",
+      "text": "Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf] https://www. csb.gov/assets/1/20/givaudan_i nvestigation_report_publication.pdf Comments: https:// news.ycombinator.com/item?id=5 1156396 # HackerNews # Givaudan # ChemicalSafety # Explosion # RunawayReaction # IndustrialSafety",
+      "url": "https://mastodon.social/@h4ckernews/117890584874986709",
+      "platform": "mastodon",
+      "author": "h4ckernews",
+      "published": "2027-01-02T05:26:07.069Z",
+      "date": "2027-01-02",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-18b3fd4535cc",
+      "text": "New Year passes without mass Russian attack, despite Moscow's 9,775 ceasefire violations, military says #Ukraine New Year passes without mass R...",
+      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:yx2nfpytmmze4fau2qxw2c5a/post/gla2fja2ulqje",
+      "platform": "mastodon",
+      "author": "amplifyukraine.eu@bsky.brid.gy",
+      "published": "2027-01-02T05:16:19.277Z",
+      "date": "2027-01-02",
+      "geocode": {
+        "lat": 55.7558,
+        "lon": 37.6173,
+        "place": "Москва",
+        "country": "RU",
+        "precision": "місто"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-cf6fb5787525",
+      "text": "⚡️США та Ізраїль відновили удари по Ірану. За словами Трампа, Тегеран планував «розпорошувати фентаніл над містами». Він також звинуватив Іран у новій спробі отримати ядерну зброю та заявив, що цю «ракову пухлину» необхідно знищити. Вибухи пролунали в низці іранських міст. Серед цілей був новий верховний лідер Хаменеї, але його ліквідація поки не підтверджена. Повідомляється про загибель екскандид",
+      "url": "https://tg.anyfeed.cc/post/ssternenko-68013",
+      "platform": "mastodon",
+      "author": "ssternenko@tg.anyfeed.cc",
+      "published": "2027-01-02T05:13:13.000Z",
+      "date": "2027-01-02",
+      "geocode": {
+        "lat": 35.6892,
+        "lon": 51.389,
+        "place": "Тегеран",
+        "country": "IR",
+        "precision": "місто"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-d84c645cdfe7",
+      "text": "Russia committed 9,775 violations during Ukraine's nationwide 48-hour ceasefire, including 8,068 drone attacks, shelling and assaults. Sixteen civilians died. Another 44 were injured. https:// t.me/GeneralStaffZSU/43354 # Ukraine # Russia",
+      "url": "https://mastodon.social/@hanse_mina/117890438074073304",
+      "platform": "mastodon",
+      "author": "hanse_mina",
+      "published": "2027-01-02T04:48:47.152Z",
+      "date": "2027-01-02",
+      "geocode": {
+        "lat": 49.16,
+        "lon": 31.253,
+        "place": "Україна",
+        "country": "UA",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-43162659b4c9",
+      "text": "❗️ Іран завдав ударів по Ізраїлю у відповідь на ізраїльські атаки. У деяких районах країни оголосили повітряну тривогу, повідомила Армія оборони Ізраїлю (ЦАХАЛ). Зокрема, сирени звучали в центрі та на півночі країни. Протягом ночі іранські ракетні атаки неодноразово загрожували Хайфі, Тель-Авіву та Єрусалиму. За даними Associated Press, вибухи також пролунали в Іраку та Об'єднаних Арабських Емірат",
+      "url": "https://t.me/suspilnenews/82059",
+      "platform": "telegram",
+      "author": "СУСПІЛЬНЕ НОВИНИ",
+      "published": "2027-01-02T04:45:54.000Z",
       "date": "2027-01-02",
       "geocode": {
         "lat": 31.461,
         "lon": 35.004,
         "place": "Ізраїль",
         "country": "IL",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-ec72338898af",
+      "text": "❗️Іран завдав ударів по Ізраїлю у відповідь на ізраїльські атаки. У деяких районах країни оголосили повітряну тривогу, повідомила Армія оборони Ізраїлю (ЦАХАЛ). Зокрема, сирени звучали в центрі та на півночі країни. Протягом ночі іранські ракетні атаки неодноразово загрожували Хайфі, Тель-Авіву та Єрусалиму. За даними Associated Press, вибухи також пролунали в Іраку та Об'єднаних Арабських Емірата",
+      "url": "https://tg.anyfeed.cc/post/suspilnenews-82059",
+      "platform": "mastodon",
+      "author": "suspilnenews@tg.anyfeed.cc",
+      "published": "2027-01-02T04:45:54.000Z",
+      "date": "2027-01-02",
+      "geocode": {
+        "lat": 31.461,
+        "lon": 35.004,
+        "place": "Ізраїль",
+        "country": "IL",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-0ecd8b7dcd48",
+      "text": "🤌 Stormy Night Solutions Listen to the Wind, while infiltrated 🥦 .. but remember : If your grandmother or any other member of the family Should die whilst in the shelter Put them outside, but remember to tag them first For identification purposes # gutenmorgen # klimaschutz # wetter # streaming # gesellschaft # zukunft # kultur # punk # fotovorschlag # apple # protest # tagesschau # party # musi",
+      "url": "https://wehavecookies.social/@dyskalkulie/117890327209074028",
+      "platform": "mastodon",
+      "author": "dyskalkulie@wehavecookies.social",
+      "published": "2027-01-02T04:20:35.000Z",
+      "date": "2027-01-02",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-776f82c2f202",
+      "text": "Agenzia Nova: Business news: Ucraina, crisi export agricolo, fino a 6,3 milioni di ettari rischiano di rimanere incolti nel 2027 02 gen 05:00 - (Agenzia Nova) - Il blocco delle esportazioni agricole attraverso i porti della Grande Odessa, provocato dagli attacchi russi,... (Kiu) Business news: Ukraine, agricultural export crisis, up to 6.3 million hectares risk remaining uncultivated by 2027. Jan ",
+      "url": "https://mastodon.ozioso.online/@ItalianNews/117890325513263595",
+      "platform": "mastodon",
+      "author": "ItalianNews@mastodon.ozioso.online",
+      "published": "2027-01-02T04:20:09.000Z",
+      "date": "2027-01-02",
+      "geocode": {
+        "lat": 46.4825,
+        "lon": 30.7233,
+        "place": "Одеса",
+        "country": "UA",
+        "precision": "місто"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-11f2b7512479",
+      "text": "Russian attacks killed six in Ukraine during new year ceasefire, Kyiv says https://www. bbc.co.uk/news/articles/ckq669 2g1yg4o?at_medium=RSS&at_campaign=rss # bbc # news # Ukraine # Kyiv",
+      "url": "https://twitoot.com/@bbcnews/117890239128161669",
+      "platform": "mastodon",
+      "author": "bbcnews@twitoot.com",
+      "published": "2027-01-02T03:58:11.000Z",
+      "date": "2027-01-02",
+      "geocode": {
+        "lat": 50.4501,
+        "lon": 30.5234,
+        "place": "Київ",
+        "country": "UA",
+        "precision": "місто"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-fa398c9278bc",
+      "text": "⚡️ Novomoskovskiy \"Azot\" in the Tula region was under attack by strikers of the SOU for several hours this night. #Ukraine #UkraineWar #OSINT",
+      "url": "https://en.tg.anyfeed.cc/post/exilenova_plus-36647",
+      "platform": "mastodon",
+      "author": "exilenova_plus@en.tg.anyfeed.cc",
+      "published": "2027-01-02T03:53:32.000Z",
+      "date": "2027-01-02",
+      "geocode": {
+        "lat": 49.16,
+        "lon": 31.253,
+        "place": "Україна",
+        "country": "UA",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-36d53fedf25d",
+      "text": "🇦🇪🔹Sound of explosion heard in UAE ▪️ Some sources report that the sound of an explosion was heard in the United Arab Emirates. # UAE # Explosion # MiddleEast",
+      "url": "https://mastodon.social/@multipolar_report/117890054292680946",
+      "platform": "mastodon",
+      "author": "multipolar_report",
+      "published": "2027-01-02T03:11:11.032Z",
+      "date": "2027-01-02",
+      "geocode": {
+        "lat": 23.903,
+        "lon": 54.307,
+        "place": "ОАЕ",
+        "country": "AE",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-f11ebb1c08c7",
+      "text": "There are 675 days until the next theoretical Presidential Election and 749 days until the next optional Inauguration Day. Presidency/Regime progress: █████▒▒▒▒▒ 51% Until Next Inauguration : ████▒▒▒▒▒▒ 48% #protest Trump Action Tracker | Keeping...",
+      "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:r73kjlwfdyge5x2laitip3pc/post/3n63pzd3zl42g",
+      "platform": "mastodon",
+      "author": "uspol.skyfleet.blue@bsky.brid.gy",
+      "published": "2027-01-02T03:03:00.984Z",
+      "date": "2027-01-02",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-2a2c0100a291",
+      "text": "👁️ Військові операції. США скинули на Іран найбільшу неядерну авіабомбу GBU-43/B Massive Ordnance Air Blast. Удар завдано по базі Корпусу вартових ісламської революції. 8 тон вибухівки (це як 20 іскандерів чи сапсанів в одну точку). [ магазин артефактів ] [ канал інсайдів та історій ] #Ukraine #UkraineWar #Україна #OSINT",
+      "url": "https://tg.anyfeed.cc/post/Katimsya-21065",
+      "platform": "mastodon",
+      "author": "Katimsya@tg.anyfeed.cc",
+      "published": "2027-01-02T02:59:00.000Z",
+      "date": "2027-01-02",
+      "geocode": {
+        "lat": 49.16,
+        "lon": 31.253,
+        "place": "Україна",
+        "country": "UA",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-cafc7cf2b2d5",
+      "text": "США и Израиль нанесли воздушные удары по Ирану Иранские государственные СМИ сообщили поздно вечером 1 января о взрывах в ряде городов страны – Тегеране, Мешхеде, Куме, Исфахане и других. Двое американских высокопоставленных чиновников сообщили Радио Свобода на условиях анонимности, что США возобновили \"упреждающие удары\" по Ирану, однако отказались раскрыть дополнительные подробности, поскольку оп",
+      "url": "https://t.me/radiosvoboda/109063",
+      "platform": "telegram",
+      "author": "Radio Svoboda",
+      "published": "2027-01-01T23:54:08.000Z",
+      "date": "2027-01-02",
+      "geocode": {
+        "lat": 39.526,
+        "lon": -99.143,
+        "place": "США",
+        "country": "US",
+        "precision": "країна"
+      },
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-9202954635f3",
+      "text": "State Argues Police Exercised Restraint in Protest Handling, Could Have Used More Force 📰 Original title: State tells High Court police showed restraint and could have used stronger measures 🤖 IA: It's not clickbait ✅ 👥 Users: It's not clickbait ✅ 👇👇👇 https:// en.killbait.com/state-argues-p olice-exercised-restraint-in-protest-handling-could-have-used-more-force.html?utm_source=mastodon_soci",
+      "url": "https://mastodon.social/@killbait/117889246757303872",
+      "platform": "mastodon",
+      "author": "killbait",
+      "published": "2027-01-01T23:45:49.029Z",
+      "date": "2027-01-02",
+      "geocode": null,
+      "confidence": "неперевірений сигнал"
+    },
+    {
+      "id": "s-59c9333f8388",
+      "text": "❗️ США и&nbsp;Израиль нанесли авиаудары по&nbsp;нескольким городам Ирана. Тот в&nbsp;ответ запустил баллистические ракеты. В&nbsp;Израиле закрыто воздушное пространство Вооруженные силы США и&nbsp;Израиля нанесли удары по&nbsp;Ирану. Взрывы были слышны как минимум в&nbsp;Тегеране и&nbsp;втором по&nbsp;величине городе в&nbsp;стране, Мешхеде. Axios пишет, что операция получила название «Истинный сою",
+      "url": "https://t.me/meduzalive/152741",
+      "platform": "telegram",
+      "author": "Медуза — LIVE",
+      "published": "2027-01-01T23:44:30.000Z",
+      "date": "2027-01-02",
+      "geocode": {
+        "lat": 39.526,
+        "lon": -99.143,
+        "place": "США",
+        "country": "US",
         "precision": "країна"
       },
       "confidence": "неперевірений сигнал"
@@ -283,27 +604,10 @@
     },
     {
       "id": "s-0182c1128235",
-      "text": "У Тегерані та ще кількох містах Ірану пролунали вибухи. У різних районах міста запрацювала протиповітряна оборона, повідомляють державний мовник Ірану IRIB і напівофіційна агенція Tasnim. За інформацією Tasnim, спершу три вибухи пролунали в місті Мешхед, що на північному сході країни, там є постраждалі. Пізніше мовник IRIB повідомив, що кілька вибухів чули в Тегерані та однойменній провінції. За й",
+      "text": "У Тегерані та ще кількох містах Ірану пролунали вибухи. У різних районах міста запрацювала протиповітряна оборона, повідомляють державний мовник Ірану IRIB і напівофіційна агенція Tasnim. За інформацією Tasnim, спершу три вибухи пролунали в місті Мешхед, що на північному сході країни, там є постраждалі. Пізніше мовник IRIB повідомив, що кілька вибухів чули в Тегерані та однойменній провінції. Тако",
       "url": "https://t.me/suspilnenews/82052",
       "platform": "telegram",
       "author": "СУСПІЛЬНЕ НОВИНИ",
-      "published": "2027-01-01T23:10:50.000Z",
-      "date": "2027-01-02",
-      "geocode": {
-        "lat": 35.6892,
-        "lon": 51.389,
-        "place": "Тегеран",
-        "country": "IR",
-        "precision": "місто"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-3d630f82f278",
-      "text": "У Тегерані та ще кількох містах Ірану пролунали вибухи. У різних районах міста запрацювала протиповітряна оборона, повідомляють державний мовник Ірану IRIB і напівофіційна агенція Tasnim. За інформацією Tasnim, спершу три вибухи пролунали в місті Мешхед, що на північному сході країни, там є постраждалі. Пізніше мовник IRIB повідомив, що кілька вибухів чули в Тегерані та однойменній провінції. За й",
-      "url": "https://tg.anyfeed.cc/post/suspilnenews-82052",
-      "platform": "mastodon",
-      "author": "suspilnenews@tg.anyfeed.cc",
       "published": "2027-01-01T23:10:50.000Z",
       "date": "2027-01-02",
       "geocode": {
@@ -494,23 +798,6 @@
         "lon": 20.05,
         "place": "Албанія",
         "country": "AL",
-        "precision": "країна"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-c6b6628f8e3f",
-      "text": "🇵🇱 МЗС Польщі направило Росії ноту протесту через падіння дрона на території країни 26 грудня. До неї додали фото уламків, які, за даними міністерства, підтверджують походження безпілотника, передає видання TVP. «Ми рішуче засуджуємо дії Росії, які порушують міжнародне право і загрожують безпеці Польщі та її громадян. Ми вимагаємо, щоб такі дії були припинені. Ми залишаємо за собою право вжити в",
-      "url": "https://t.me/suspilnenews/82037",
-      "platform": "telegram",
-      "author": "СУСПІЛЬНЕ НОВИНИ",
-      "published": "2027-01-01T17:39:34.000Z",
-      "date": "2027-01-01",
-      "geocode": {
-        "lat": 52.128,
-        "lon": 19.39,
-        "place": "Польща",
-        "country": "PL",
         "precision": "країна"
       },
       "confidence": "неперевірений сигнал"
@@ -1319,100 +1606,6 @@
         "place": "Вашингтон",
         "country": "US",
         "precision": "місто"
-      },
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-22e92af11f40",
-      "text": "Nach der Hausexplosion in Jülich wird bei einem Gottesdienst dem 18-Jährigen gedacht, der vermutlich ums Leben gekommen ist. # WDR # Jülich # Explosion # Gottesdienst # Gedenken # NRW Explosion an Heiligabend: Jülich gedenkt 18-Jährigem bei Gottesdienst",
-      "url": "https://squeet.me/display/962c3e10-e42de705-12ab8b88958f63f0",
-      "platform": "mastodon",
-      "author": "wdr@squeet.me",
-      "published": "2026-12-31T17:11:56.000Z",
-      "date": "2026-12-31",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-d55b6ad78cdd",
-      "text": "Added this classic track. Vibing to เสียงเพลงแห่งเสรีภาพ (song Of Freedom) by คาราบาว. Great rock and roll feel. Check the progression. Right here: https:// chordyes.com/chord/song-of-fre edom # sg # acousticcover # thai # freedom # folkrock # malevocalist # protest",
-      "url": "https://mastodon.social/@chordyes/117881966035114060",
-      "platform": "mastodon",
-      "author": "chordyes",
-      "published": "2026-12-31T16:54:14.014Z",
-      "date": "2026-12-31",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-07cfb6fdcb48",
-      "text": "Just added this piece. Hurling to ชนะภัย (victory Over Danger) by คาราบาว. The verses are catchy. Start strumming. Arrangement: https:// chordyes.com/chord/victory-ove r-danger # guitarcommunity # guitarfamily # thai # political # folkrock # malevocalist # protest",
-      "url": "https://mastodon.social/@chordyes/117881871692440491",
-      "platform": "mastodon",
-      "author": "chordyes",
-      "published": "2026-12-31T16:30:14.485Z",
-      "date": "2026-12-31",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-b33fd2fbb07b",
-      "text": "Viernheim (ots) - Viernheim - Am (23.12.) zwischen 14:15 und 15:15 Uhr wurde ein grüner Audi A5 an der Beifahrertür beschädigt. Das Fahrzeug war ordnungsgemäß auf dem Parkplatz des Rhein-Neckar-Zentrum (F2) vor dem Hugendubel in Viernheim ... https://www. presseportal.de/blaulicht/pm/4 969/6418700 # Audi # AudiA5 # Explosion # Hugendubel # Invalidität # Personenkraftwagen # Rhein -Neckar-Zentrum #",
-      "url": "https://freie-re.de/@blaulicht/117881451071433406",
-      "platform": "mastodon",
-      "author": "blaulicht@freie-re.de",
-      "published": "2026-12-31T14:43:16.000Z",
-      "date": "2026-12-31",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-d1d10549f449",
-      "text": "Amazon will im brandenburgischen Baruth ein großes Rechenzentrum bauen, teils in einem Wasserschutzgebiet. Die Stadt sieht Grundwasser im Überfluss, eine lokale Initiative und Umweltschützer:innen haben Zweifel. Wichtige Daten fehlen. # Protest # Aktivismus # Bewegungen # Brandenburg # Digitalisierung # Wasser Nach Red Bull kommt Amazon",
-      "url": "https://libranet.de/display/0b6b25a8-8693f31b-6bd3b022e0189e1d",
-      "platform": "mastodon",
-      "author": "klimareporter_rss@libranet.de",
-      "published": "2026-12-31T14:40:04.000Z",
-      "date": "2026-12-31",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-b9fc518b99fe",
-      "text": "Viernheim (ots) - Viernheim - Am (23.12.) zwischen 14:15 und 15:15 Uhr wurde ein grüner Audi A5 an der Beifahrertür beschädigt. Das Fahrzeug war ordnungsgemäß auf dem Parkplatz des Rhein-Neckar-Zentrum (F2) vor dem Hugendubel in Viernheim ... https://www. presseportal.de/blaulicht/pm/4 969/6418700 # Audi # AudiA5 # Explosion # Hugendubel # Invalidität # Personenkraftwagen # RheinNeckarZentrum # Sp",
-      "url": "https://freie-re.de/@blaulicht/117881338155270461",
-      "platform": "mastodon",
-      "author": "blaulicht@freie-re.de",
-      "published": "2026-12-31T14:14:33.000Z",
-      "date": "2026-12-31",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-e2762971c3ee",
-      "text": "Телекомпании Латвии, Литвы и Эстонии, а также украинский вещатель «Суспільне» не будут транслировать ежегодный концерт Венского филармонического оркестра, который традиционно идет в прямом эфире 1 января. Таким способом европейские вещатели выразили протест против участия в концерте бывшего главного дирижера Большого театра Тугана Сохиева. @meduza_news Открыть сайт | зеркало | телеграм ↓",
-      "url": "https://t.me/meduzalive/152721",
-      "platform": "telegram",
-      "author": "Медуза — LIVE",
-      "published": "2026-12-31T14:07:01.000Z",
-      "date": "2026-12-31",
-      "geocode": null,
-      "confidence": "неперевірений сигнал"
-    },
-    {
-      "id": "s-5d2b42d504f1",
-      "text": "Захисники і захисниці України! Дякую вам за цей рік. За хоробрість, майстерність і за те, як підтримуєте одне одного. За те, що у 2026-му завдавали ворогу рекордних втрат і берегли своїх. Били окупантів на землі, у небі, на морі та в кіберпросторі, рятували життя у шпиталях і під час евакуації. Усе, чого Сили оборони досягли цього року, зробили ви. Для мене честь служити разом із вами. Дякую вашим",
-      "url": "https://t.me/GeneralStaffZSU/43334",
-      "platform": "telegram",
-      "author": "Генеральний штаб ЗСУ",
-      "published": "2026-12-31T07:50:28.000Z",
-      "date": "2026-12-31",
-      "geocode": {
-        "lat": 49.16,
-        "lon": 31.253,
-        "place": "Україна",
-        "country": "UA",
-        "precision": "країна"
       },
       "confidence": "неперевірений сигнал"
     },
